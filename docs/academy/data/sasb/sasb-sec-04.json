@@ -1,0 +1,550 @@
+{
+ "id": "sasb-sec-04",
+ "title": "食品与饮料板块（Food & Beverage）",
+ "eyebrow": "SICS 板块 · 8 个行业",
+ "summary": "覆盖 食品与饮料板块 8 个行业（FB-AP, FB-AB, FB-FR, FB-MP, FB-NB, FB-PF, FB-RS, FB-TB）；逐行业列出披露主题、会计指标代码与活动指标。本板块行业标准版本：2023-12。",
+ "tags": [
+  "SASB",
+  "行业标准"
+ ],
+ "group": "11 个板块",
+ "status": "",
+ "officialUrl": "https://sasb.ifrs.org/standards/download/",
+ "sourceNote": "IFRS 基金会 ISSB《SASB Standards》（SICS 行业标准）；本页为官方文件的结构化整理，请以 ISSB 现行文件为准。",
+ "learningLayers": [
+  "original"
+ ],
+ "sections": [
+  {
+   "id": "ind-1",
+   "title": "农产品（Agricultural Products）",
+   "groupTitle": "食品与饮料",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FB-AP · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "温室气体排放",
+       "content": "原文 Greenhouse Gas Emissions；会计指标 17 项：FB-AG-110a.1、FB-AG-110a.2、FB-AG-110a.3、FB-AG-130a.1…",
+       "titleEn": "Greenhouse Gas Emissions"
+      },
+      {
+       "title": "能源管理",
+       "content": "原文 Energy Management；会计指标 14 项：FB-AG-130a.1、FB-AG-140a.1、FB-AG-140a.2、FB-AG-140a.3…",
+       "titleEn": "Energy Management"
+      },
+      {
+       "title": "水资源管理",
+       "content": "原文 Water Management；会计指标 13 项：FB-AG-140a.1、FB-AG-140a.2、FB-AG-140a.3、FB-AG-250a.1…",
+       "titleEn": "Water Management"
+      },
+      {
+       "title": "食品安全",
+       "content": "原文 Food Safety；会计指标 10 项：FB-AG-250a.1、FB-AG-250a.2、FB-AG-250a.3、FB-AG-320a.1…",
+       "titleEn": "Food Safety"
+      },
+      {
+       "title": "员工健康与安全",
+       "content": "原文 Workforce Health & Safety；会计指标 7 项：FB-AG-320a.1、FB-AG-430a.1、FB-AG-430a.2、FB-AG-430a.3…",
+       "titleEn": "Workforce Health & Safety"
+      },
+      {
+       "title": "原料供应链环境与社会影响",
+       "content": "原文 Environmental & Social Impacts of Ingredient Supply Chain；披露主题（指标见原件）",
+       "titleEn": "Environmental & Social Impacts of Ingredient Supply Chain"
+      },
+      {
+       "title": "转基因生物管理",
+       "content": "原文 GMO Management；会计指标 3 项：FB-AG-430b.1、FB-AG-440a.1、FB-AG-440a.2",
+       "titleEn": "GMO Management"
+      },
+      {
+       "title": "原料采购",
+       "content": "原文 Ingredient Sourcing；会计指标 2 项：FB-AG-440a.1、FB-AG-440a.2",
+       "titleEn": "Ingredient Sourcing"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FB-AP Agricultural Products 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-2",
+   "title": "酒精饮料（Alcoholic Beverages）",
+   "groupTitle": "食品与饮料",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FB-AB · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "能源管理",
+       "content": "原文 Energy Management；会计指标 12 项：FB-AB-130a.1、FB-AB-140a.1、FB-AB-140a.2、FB-AB-270a.1…",
+       "titleEn": "Energy Management"
+      },
+      {
+       "title": "水资源管理",
+       "content": "原文 Water Management；会计指标 11 项：FB-AB-140a.1、FB-AB-140a.2、FB-AB-270a.1、FB-AB-270a.2…",
+       "titleEn": "Water Management"
+      },
+      {
+       "title": "理性饮酒与营销",
+       "content": "原文 Responsible Drinking & Marketing；会计指标 9 项：FB-AB-270a.1、FB-AB-270a.2、FB-AB-270a.3、FB-AB-270a.4…",
+       "titleEn": "Responsible Drinking & Marketing"
+      },
+      {
+       "title": "包装全生命周期管理",
+       "content": "原文 Packaging Lifecycle Management；会计指标 5 项：FB-AB-410a.1、FB-AB-410a.2、FB-AB-430a.1、FB-AB-440a.1…",
+       "titleEn": "Packaging Lifecycle Management"
+      },
+      {
+       "title": "原料供应链环境与社会影响",
+       "content": "原文 Environmental & Social Impacts of Ingredient Supply Chain；披露主题（指标见原件）",
+       "titleEn": "Environmental & Social Impacts of Ingredient Supply Chain"
+      },
+      {
+       "title": "原料采购",
+       "content": "原文 Ingredient Sourcing；会计指标 2 项：FB-AB-440a.1、FB-AB-440a.2",
+       "titleEn": "Ingredient Sourcing"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FB-AB Alcoholic Beverages 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-3",
+   "title": "食品零售商与分销商（Food Retailers & Distributors）",
+   "groupTitle": "食品与饮料",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FB-FR · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "车队燃料管理",
+       "content": "原文 Fleet Fuel Management；会计指标 23 项：FB-FR-110a.1、FB-FR-110b.1、FB-FR-110b.2、FB-FR-110b.3…",
+       "titleEn": "Fleet Fuel Management"
+      },
+      {
+       "title": "制冷系统空气排放",
+       "content": "原文 Air Emissions from Refrigeration；会计指标 22 项：FB-FR-110b.1、FB-FR-110b.2、FB-FR-110b.3、FB-FR-130a.1…",
+       "titleEn": "Air Emissions from Refrigeration"
+      },
+      {
+       "title": "能源管理",
+       "content": "原文 Energy Management；会计指标 19 项：FB-FR-130a.1、FB-FR-150a.1、FB-FR-230a.1、FB-FR-230a.2…",
+       "titleEn": "Energy Management"
+      },
+      {
+       "title": "食物浪费管理",
+       "content": "原文 Food Waste Management；会计指标 18 项：FB-FR-150a.1、FB-FR-230a.1、FB-FR-230a.2、FB-FR-250a.1…",
+       "titleEn": "Food Waste Management"
+      },
+      {
+       "title": "数据安全",
+       "content": "原文 Data Security；会计指标 17 项：FB-FR-230a.1、FB-FR-230a.2、FB-FR-250a.1、FB-FR-250a.2…",
+       "titleEn": "Data Security"
+      },
+      {
+       "title": "食品安全",
+       "content": "原文 Food Safety；会计指标 15 项：FB-FR-250a.1、FB-FR-250a.2、FB-FR-260a.1、FB-FR-260a.2…",
+       "titleEn": "Food Safety"
+      },
+      {
+       "title": "产品健康与营养",
+       "content": "原文 Product Health & Nutrition；会计指标 13 项：FB-FR-260a.1、FB-FR-260a.2、FB-FR-270a.1、FB-FR-270a.2…",
+       "titleEn": "Product Health & Nutrition"
+      },
+      {
+       "title": "产品标识与营销",
+       "content": "原文 Product Labelling & Marketing；会计指标 11 项：FB-FR-270a.1、FB-FR-270a.2、FB-FR-270a.3、FB-FR-310a.1…",
+       "titleEn": "Product Labelling & Marketing"
+      },
+      {
+       "title": "劳工实践",
+       "content": "原文 Labour Practices；会计指标 8 项：FB-FR-310a.1、FB-FR-310a.2、FB-FR-310a.3、FB-FR-310a.4…",
+       "titleEn": "Labour Practices"
+      },
+      {
+       "title": "供应链环境与社会影响管理",
+       "content": "原文 Management of Environmental & Social Impacts in the Supply Chain；披露主题（指标见原件）",
+       "titleEn": "Management of Environmental & Social Impacts in the Supply Chain"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FB-FR Food Retailers & Distributors 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-4",
+   "title": "肉类、家禽与乳制品（Meat, Poultry & Dairy）",
+   "groupTitle": "食品与饮料",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FB-MP · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "温室气体排放",
+       "content": "原文 Greenhouse Gas Emissions；会计指标 24 项：FB-MP-110a.1、FB-MP-110a.2、FB-MP-130a.1、FB-MP-140a.1…",
+       "titleEn": "Greenhouse Gas Emissions"
+      },
+      {
+       "title": "能源管理",
+       "content": "原文 Energy Management；会计指标 22 项：FB-MP-130a.1、FB-MP-140a.1、FB-MP-140a.2、FB-MP-140a.3…",
+       "titleEn": "Energy Management"
+      },
+      {
+       "title": "水资源管理",
+       "content": "原文 Water Management；会计指标 21 项：FB-MP-140a.1、FB-MP-140a.2、FB-MP-140a.3、FB-MP-160a.1…",
+       "titleEn": "Water Management"
+      },
+      {
+       "title": "土地利用与生态影响",
+       "content": "原文 Land Use & Ecological Impacts；会计指标 18 项：FB-MP-160a.1、FB-MP-160a.2、FB-MP-160a.3、FB-MP-250a.1…",
+       "titleEn": "Land Use & Ecological Impacts"
+      },
+      {
+       "title": "食品安全",
+       "content": "原文 Food Safety；会计指标 15 项：FB-MP-250a.1、FB-MP-250a.2、FB-MP-250a.3、FB-MP-250a.4…",
+       "titleEn": "Food Safety"
+      },
+      {
+       "title": "养殖中抗生素使用",
+       "content": "原文 Antibiotic Use in Animal Production；会计指标 11 项：FB-MP-260a.1、FB-MP-320a.1、FB-MP-320a.2、FB-MP-410a.1…",
+       "titleEn": "Antibiotic Use in Animal Production"
+      },
+      {
+       "title": "员工健康与安全",
+       "content": "原文 Workforce Health & Safety；会计指标 10 项：FB-MP-320a.1、FB-MP-320a.2、FB-MP-410a.1、FB-MP-410a.2…",
+       "titleEn": "Workforce Health & Safety"
+      },
+      {
+       "title": "动物照料与福利",
+       "content": "原文 Animal Care & Welfare；会计指标 8 项：FB-MP-410a.1、FB-MP-410a.2、FB-MP-410a.3、FB-MP-430a.1…",
+       "titleEn": "Animal Care & Welfare"
+      },
+      {
+       "title": "动物供应链环境与社会影响",
+       "content": "原文 Environmental & Social Impacts of Animal Supply Chain；会计指标 5 项：FB-MP-430a.1、FB-MP-430a.2、FB-MP-440a.1、FB-MP-440a.2…",
+       "titleEn": "Environmental & Social Impacts of Animal Supply Chain"
+      },
+      {
+       "title": "动物与饲料采购",
+       "content": "原文 Animal & Feed Sourcing；会计指标 3 项：FB-MP-440a.1、FB-MP-440a.2、FB-MP-440a.3",
+       "titleEn": "Animal & Feed Sourcing"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FB-MP Meat, Poultry & Dairy 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-5",
+   "title": "非酒精饮料（Non-Alcoholic Beverages）",
+   "groupTitle": "食品与饮料",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FB-NB · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "车队燃料管理",
+       "content": "原文 Fleet Fuel Management；会计指标 15 项：FB-NB-110a.1、FB-NB-130a.1、FB-NB-140a.1、FB-NB-140a.2…",
+       "titleEn": "Fleet Fuel Management"
+      },
+      {
+       "title": "能源管理",
+       "content": "原文 Energy Management；会计指标 14 项：FB-NB-130a.1、FB-NB-140a.1、FB-NB-140a.2、FB-NB-260a.1…",
+       "titleEn": "Energy Management"
+      },
+      {
+       "title": "水资源管理",
+       "content": "原文 Water Management；会计指标 13 项：FB-NB-140a.1、FB-NB-140a.2、FB-NB-260a.1、FB-NB-260a.2…",
+       "titleEn": "Water Management"
+      },
+      {
+       "title": "健康与营养",
+       "content": "原文 Health & Nutrition；会计指标 11 项：FB-NB-260a.1、FB-NB-260a.2、FB-NB-270a.1、FB-NB-270a.2…",
+       "titleEn": "Health & Nutrition"
+      },
+      {
+       "title": "产品标识与营销",
+       "content": "原文 Product Labelling & Marketing；会计指标 9 项：FB-NB-270a.1、FB-NB-270a.2、FB-NB-270a.3、FB-NB-270a.4…",
+       "titleEn": "Product Labelling & Marketing"
+      },
+      {
+       "title": "包装全生命周期管理",
+       "content": "原文 Packaging Lifecycle Management；会计指标 5 项：FB-NB-410a.1、FB-NB-410a.2、FB-NB-430a.1、FB-NB-440a.1…",
+       "titleEn": "Packaging Lifecycle Management"
+      },
+      {
+       "title": "原料供应链环境与社会影响",
+       "content": "原文 Environmental & Social Impacts of Ingredient Supply Chain；披露主题（指标见原件）",
+       "titleEn": "Environmental & Social Impacts of Ingredient Supply Chain"
+      },
+      {
+       "title": "原料采购",
+       "content": "原文 Ingredient Sourcing；会计指标 2 项：FB-NB-440a.1、FB-NB-440a.2",
+       "titleEn": "Ingredient Sourcing"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FB-NB Non-Alcoholic Beverages 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-6",
+   "title": "加工食品（Processed Foods）",
+   "groupTitle": "食品与饮料",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FB-PF · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "能源管理",
+       "content": "原文 Energy Management；会计指标 20 项：FB-PF-130a.1、FB-PF-140a.1、FB-PF-140a.2、FB-PF-140a.3…",
+       "titleEn": "Energy Management"
+      },
+      {
+       "title": "水资源管理",
+       "content": "原文 Water Management；会计指标 19 项：FB-PF-140a.1、FB-PF-140a.2、FB-PF-140a.3、FB-PF-250a.1…",
+       "titleEn": "Water Management"
+      },
+      {
+       "title": "食品安全",
+       "content": "原文 Food Safety；会计指标 16 项：FB-PF-250a.1、FB-PF-250a.2、FB-PF-250a.3、FB-PF-250a.4…",
+       "titleEn": "Food Safety"
+      },
+      {
+       "title": "健康与营养",
+       "content": "原文 Health & Nutrition；会计指标 12 项：FB-PF-260a.1、FB-PF-260a.2、FB-PF-270a.1、FB-PF-270a.2…",
+       "titleEn": "Health & Nutrition"
+      },
+      {
+       "title": "产品标识与营销",
+       "content": "原文 Product Labelling & Marketing；会计指标 10 项：FB-PF-270a.1、FB-PF-270a.2、FB-PF-270a.3、FB-PF-270a.4…",
+       "titleEn": "Product Labelling & Marketing"
+      },
+      {
+       "title": "包装全生命周期管理",
+       "content": "原文 Packaging Lifecycle Management；会计指标 6 项：FB-PF-410a.1、FB-PF-410a.2、FB-PF-430a.1、FB-PF-430a.2…",
+       "titleEn": "Packaging Lifecycle Management"
+      },
+      {
+       "title": "原料供应链环境与社会影响",
+       "content": "原文 Environmental & Social Impacts of Ingredient Supply Chain；披露主题（指标见原件）",
+       "titleEn": "Environmental & Social Impacts of Ingredient Supply Chain"
+      },
+      {
+       "title": "原料采购",
+       "content": "原文 Ingredient Sourcing；会计指标 2 项：FB-PF-440a.1、FB-PF-440a.2",
+       "titleEn": "Ingredient Sourcing"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FB-PF Processed Foods 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-7",
+   "title": "餐厅（Restaurants）",
+   "groupTitle": "食品与饮料",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FB-RS · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "能源管理",
+       "content": "原文 Energy Management；会计指标 16 项：FB-RN-130a.1、FB-RN-140a.1、FB-RN-150a.1、FB-RN-150a.2…",
+       "titleEn": "Energy Management"
+      },
+      {
+       "title": "水资源管理",
+       "content": "原文 Water Management；会计指标 15 项：FB-RN-140a.1、FB-RN-150a.1、FB-RN-150a.2、FB-RN-250a.1…",
+       "titleEn": "Water Management"
+      },
+      {
+       "title": "食品与包装废弃物管理",
+       "content": "原文 Food & Packaging Waste Management；会计指标 14 项：FB-RN-150a.1、FB-RN-150a.2、FB-RN-250a.1、FB-RN-250a.2…",
+       "titleEn": "Food & Packaging Waste Management"
+      },
+      {
+       "title": "食品安全",
+       "content": "原文 Food Safety；会计指标 12 项：FB-RN-250a.1、FB-RN-250a.2、FB-RN-250a.3、FB-RN-260a.1…",
+       "titleEn": "Food Safety"
+      },
+      {
+       "title": "营养成分",
+       "content": "原文 Nutritional Content；会计指标 9 项：FB-RN-260a.1、FB-RN-260a.2、FB-RN-260a.3、FB-RN-310a.1…",
+       "titleEn": "Nutritional Content"
+      },
+      {
+       "title": "劳工实践",
+       "content": "原文 Labour Practices；会计指标 6 项：FB-RN-310a.1、FB-RN-310a.2、FB-RN-310a.3、FB-RN-430a.1…",
+       "titleEn": "Labour Practices"
+      },
+      {
+       "title": "供应链管理与食材采购",
+       "content": "原文 Supply Chain Management & Food Sourcing；会计指标 3 项：FB-RN-430a.1、FB-RN-430a.2、FB-RN-430a.3",
+       "titleEn": "Supply Chain Management & Food Sourcing"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FB-RS Restaurants 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-8",
+   "title": "烟草（Tobacco）",
+   "groupTitle": "食品与饮料",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FB-TB · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "公共卫生",
+       "content": "原文 Public Health；会计指标 4 项：FB-TB-260a.1、FB-TB-260a.2、FB-TB-270a.1、FB-TB-270a.2",
+       "titleEn": "Public Health"
+      },
+      {
+       "title": "营销实践",
+       "content": "原文 Marketing Practices；会计指标 2 项：FB-TB-270a.1、FB-TB-270a.2",
+       "titleEn": "Marketing Practices"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FB-TB Tobacco 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  }
+ ],
+ "relations": {
+  "internal": [],
+  "external": []
+ }
+}

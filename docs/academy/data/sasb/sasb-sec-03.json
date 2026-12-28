@@ -1,0 +1,381 @@
+{
+ "id": "sasb-sec-03",
+ "title": "金融板块（Financials）",
+ "eyebrow": "SICS 板块 · 7 个行业",
+ "summary": "覆盖 金融板块 7 个行业（FN-AC, FN-CB, FN-CF, FN-IN, FN-IB, FN-MF, FN-SC）；逐行业列出披露主题、会计指标代码与活动指标。本板块行业标准版本：2023-12、2025-12。",
+ "tags": [
+  "SASB",
+  "行业标准"
+ ],
+ "group": "11 个板块",
+ "status": "",
+ "officialUrl": "https://sasb.ifrs.org/standards/download/",
+ "sourceNote": "IFRS 基金会 ISSB《SASB Standards》（SICS 行业标准）；本页为官方文件的结构化整理，请以 ISSB 现行文件为准。",
+ "learningLayers": [
+  "original"
+ ],
+ "sections": [
+  {
+   "id": "ind-1",
+   "title": "资产管理与托管活动（Asset Management & Custody Activities）",
+   "groupTitle": "金融",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FN-AC · 原件版本页标注 Version 2025-12 · 自 1 January 2027 起适用",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "客户信息透明与公平建议",
+       "content": "原文 Transparent Information & Fair Advice for Customers；会计指标 13 项：FN-AC-270a.1、FN-AC-270a.2、FN-AC-270a.3、FN-AC-330a.1…",
+       "titleEn": "Transparent Information & Fair Advice for Customers"
+      },
+      {
+       "title": "员工多元与包容",
+       "content": "原文 Employee Diversity & Inclusion；会计指标 11 项：FN-AC-270a.2、FN-AC-330a.1、FN-AC-410a.1、FN-AC-410a.2…",
+       "titleEn": "Employee Diversity & Inclusion"
+      },
+      {
+       "title": "投资管理与咨询中纳入 ESG 因素",
+       "content": "原文 Incorporation of Environmental, Social, and Governance Factors in Investment Management & Advisory；披露主题（指标见原件）",
+       "titleEn": "Incorporation of Environmental, Social, and Governance Factors in Investment Management & Advisory"
+      },
+      {
+       "title": "投融资碳排放",
+       "content": "原文 Financed Emissions；会计指标 7 项：FN-AC-270a.2、FN-AC-410b.1、FN-AC-410b.2、FN-AC-410b.3…",
+       "titleEn": "Financed Emissions"
+      },
+      {
+       "title": "商业道德",
+       "content": "原文 Business Ethics；会计指标 3 项：FN-AC-270a.2、FN-AC-510a.1、FN-AC-510a.2",
+       "titleEn": "Business Ethics"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FN-AC Asset Management & Custody Activities 行业标准原件（Version 2025-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-2",
+   "title": "商业银行（Commercial Banks）",
+   "groupTitle": "金融",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FN-CB · 原件版本页标注 Version 2025-12 · 自 1 January 2027 起适用",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "数据安全",
+       "content": "原文 Data Security；会计指标 15 项：FN-CB-230a.1、FN-CB-230a.2、FN-CB-240a.1、FN-CB-240a.2…",
+       "titleEn": "Data Security"
+      },
+      {
+       "title": "普惠金融与能力建设",
+       "content": "原文 Financial Inclusion & Capacity Building；会计指标 13 项：FN-CB-240a.1、FN-CB-240a.2、FN-CB-240a.3、FN-CB-240a.4…",
+       "titleEn": "Financial Inclusion & Capacity Building"
+      },
+      {
+       "title": "信用分析中纳入 ESG 因素",
+       "content": "原文 Incorporation of Environmental, Social, and Governance Factors in Credit Analysis；披露主题（指标见原件）",
+       "titleEn": "Incorporation of Environmental, Social, and Governance Factors in Credit Analysis"
+      },
+      {
+       "title": "投融资碳排放",
+       "content": "原文 Financed Emissions；会计指标 8 项：FN-CB-410b.1、FN-CB-410b.2、FN-CB-410b.3、FN-CB-410b.4…",
+       "titleEn": "Financed Emissions"
+      },
+      {
+       "title": "商业道德",
+       "content": "原文 Business Ethics；会计指标 4 项：FN-CB-510a.1、FN-CB-510a.2、FN-CB-550a.1、FN-CB-550a.2",
+       "titleEn": "Business Ethics"
+      },
+      {
+       "title": "系统性风险管理",
+       "content": "原文 Systemic Risk Management；会计指标 2 项：FN-CB-550a.1、FN-CB-550a.2",
+       "titleEn": "Systemic Risk Management"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FN-CB Commercial Banks 行业标准原件（Version 2025-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-3",
+   "title": "消费金融（Consumer Finance）",
+   "groupTitle": "金融",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FN-CF · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "客户隐私",
+       "content": "原文 Customer Privacy；会计指标 10 项：FN-CF-220a.1、FN-CF-220a.2、FN-CF-230a.1、FN-CF-230a.2…",
+       "titleEn": "Customer Privacy"
+      },
+      {
+       "title": "数据安全",
+       "content": "原文 Data Security；会计指标 8 项：FN-CF-230a.1、FN-CF-230a.2、FN-CF-230a.3、FN-CF-270a.1…",
+       "titleEn": "Data Security"
+      },
+      {
+       "title": "销售实践",
+       "content": "原文 Selling Practices；会计指标 5 项：FN-CF-270a.1、FN-CF-270a.2、FN-CF-270a.3、FN-CF-270a.4…",
+       "titleEn": "Selling Practices"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FN-CF Consumer Finance 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-4",
+   "title": "保险（Insurance）",
+   "groupTitle": "金融",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FN-IN · 原件版本页标注 Version 2025-12 · 自 1 January 2027 起适用",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "客户信息透明与公平建议",
+       "content": "原文 Transparent Information & Fair Advice for Customers；会计指标 17 项：FN-IN-270a.1、FN-IN-270a.2、FN-IN-270a.3、FN-IN-270a.4…",
+       "titleEn": "Transparent Information & Fair Advice for Customers"
+      },
+      {
+       "title": "投资管理中纳入 ESG 因素",
+       "content": "原文 Incorporation of Environmental, Social and Governance Factors in Investment Management；披露主题（指标见原件）",
+       "titleEn": "Incorporation of Environmental, Social and Governance Factors in Investment Management"
+      },
+      {
+       "title": "负责任行为激励政策",
+       "content": "原文 Policies Designed to Incentivise Responsible Behaviour；会计指标 12 项：FN-IN-410b.1、FN-IN-410b.2、FN-IN-410c.1、FN-IN-410c.2…",
+       "titleEn": "Policies Designed to Incentivise Responsible Behaviour"
+      },
+      {
+       "title": "投融资碳排放",
+       "content": "原文 Financed Emissions；会计指标 10 项：FN-IN-410c.1、FN-IN-410c.2、FN-IN-410c.3、FN-IN-410c.4…",
+       "titleEn": "Financed Emissions"
+      },
+      {
+       "title": "物理风险敞口",
+       "content": "原文 Physical Risk Exposure；会计指标 6 项：FN-IN-450a.1、FN-IN-450a.2、FN-IN-450a.3、FN-IN-550a.1…",
+       "titleEn": "Physical Risk Exposure"
+      },
+      {
+       "title": "系统性风险管理",
+       "content": "原文 Systemic Risk Management；会计指标 3 项：FN-IN-550a.1、FN-IN-550a.2、FN-IN-550a.3",
+       "titleEn": "Systemic Risk Management"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FN-IN Insurance 行业标准原件（Version 2025-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-5",
+   "title": "投资银行与经纪（Investment Banking & Brokerage）",
+   "groupTitle": "金融",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FN-IB · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "员工多元与包容",
+       "content": "原文 Employee Diversity & Inclusion；会计指标 15 项：FN-IB-330a.1、FN-IB-410a.1、FN-IB-410a.2、FN-IB-410a.3…",
+       "titleEn": "Employee Diversity & Inclusion"
+      },
+      {
+       "title": "商业道德",
+       "content": "原文 Business Ethics；会计指标 11 项：FN-IB-510a.1、FN-IB-510a.2、FN-IB-510b.1、FN-IB-510b.2…",
+       "titleEn": "Business Ethics"
+      },
+      {
+       "title": "职业操守",
+       "content": "原文 Professional Integrity；会计指标 10 项：FN-IB-510a.1、FN-IB-510b.1、FN-IB-510b.2、FN-IB-510b.3…",
+       "titleEn": "Professional Integrity"
+      },
+      {
+       "title": "系统性风险管理",
+       "content": "原文 Systemic Risk Management；会计指标 5 项：FN-IB-550a.1、FN-IB-550a.2、FN-IB-550b.1、FN-IB-550b.2…",
+       "titleEn": "Systemic Risk Management"
+      },
+      {
+       "title": "员工激励与风险承担",
+       "content": "原文 Employee Incentives & Risk-taking；会计指标 3 项：FN-IB-550b.1、FN-IB-550b.2、FN-IB-550b.3",
+       "titleEn": "Employee Incentives & Risk-taking"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FN-IB Investment Banking & Brokerage 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-6",
+   "title": "抵押金融（Mortgage Finance）",
+   "groupTitle": "金融",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FN-MF · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "放贷实践",
+       "content": "原文 Lending Practices；会计指标 10 项：FN-MF-270a.1、FN-MF-270a.2、FN-MF-270a.3、FN-MF-270a.4…",
+       "titleEn": "Lending Practices"
+      },
+      {
+       "title": "歧视性放贷",
+       "content": "原文 Discriminatory Lending；会计指标 6 项：FN-MF-270b.1、FN-MF-270b.2、FN-MF-270b.3、FN-MF-450a.1…",
+       "titleEn": "Discriminatory Lending"
+      },
+      {
+       "title": "抵押物业环境风险",
+       "content": "原文 Environmental Risk to Mortgaged Properties；会计指标 3 项：FN-MF-450a.1、FN-MF-450a.2、FN-MF-450a.3",
+       "titleEn": "Environmental Risk to Mortgaged Properties"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FN-MF Mortgage Finance 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-7",
+   "title": "证券与商品交易所（Security & Commodity Exchanges）",
+   "groupTitle": "金融",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "FN-SC · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "促进资本市场透明与高效",
+       "content": "原文 Promoting Transparent & Efficient Capital Markets；会计指标 9 项：FN-EX-410a.1、FN-EX-410a.2、FN-EX-410a.3、FN-EX-410a.4…",
+       "titleEn": "Promoting Transparent & Efficient Capital Markets"
+      },
+      {
+       "title": "利益冲突管理",
+       "content": "原文 Managing Conflicts of Interest；会计指标 6 项：FN-EX-410a.1、FN-EX-510a.1、FN-EX-510a.2、FN-EX-550a.1…",
+       "titleEn": "Managing Conflicts of Interest"
+      },
+      {
+       "title": "业务连续性与技术风险管理",
+       "content": "原文 Managing Business Continuity & Technology Risks；会计指标 4 项：FN-EX-410a.1、FN-EX-550a.1、FN-EX-550a.2、FN-EX-550a.3",
+       "titleEn": "Managing Business Continuity & Technology Risks"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB FN-SC Security & Commodity Exchanges 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  }
+ ],
+ "relations": {
+  "internal": [],
+  "external": []
+ }
+}

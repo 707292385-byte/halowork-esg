@@ -1,0 +1,808 @@
+(function () {
+  'use strict';
+
+  const communityForms = {
+    question: 'https://my.feishu.cn/share/base/shrcnnchBl28MlLU22mTkhafOQg'
+  };
+  const counterApi = 'https://aiesg-community-counters.aiesg-beta-feedback-worker.workers.dev';
+  const viewKey = 'aiesg-community-view-v1';
+  const likeKey = 'aiesg-community-author-like-v1';
+  let viewSubmitted = false;
+  let viewPending = false;
+  let likedInMemory = false;
+  let likePending = false;
+  let knownLikes = null;
+  const iconPaths = {
+    assess: '<path d="M4 19h16M6 15v-4m6 4V7m6 8V4"/>',
+    document: '<path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/>',
+    checklist: '<path d="m3 7 2 2 3-4m-5 11 2 2 3-4m3-7h9m-9 9h9"/>',
+    tools: '<path d="M13 5a5 5 0 0 0-6 6l-4 4a3 3 0 0 0 4 4l4-4a5 5 0 0 0 6-6l-3 3-3-3 4-4z"/>',
+    methods: '<path d="M4 5.5c2.7-1.2 5.1-1.2 8 0v13c-2.9-1.2-5.3-1.2-8 0z"/><path d="M12 5.5c2.9-1.2 5.3-1.2 8 0v13c-2.7-1.2-5.1-1.2-8 0z"/><path d="M12 5.5v13"/>',
+    news: '<path d="M4 17.5h16"/><path d="m5 13 4-4 3 2 6-6"/><path d="M15 5h3v3"/>',
+    search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+    map: '<path d="m3.5 6 5.7-2.2 5.6 2.2 5.7-2.2v14.4l-5.7 2.2-5.6-2.2-5.7 2.2z"/><path d="M9.2 3.8v14.4M14.8 6v14.4"/>',
+    person: '<circle cx="12" cy="8" r="3.2"/><path d="M5.3 20c.6-3.5 3-5.2 6.7-5.2s6.1 1.7 6.7 5.2"/>',
+    support: '<path d="M12 3 20 6v6c0 4.8-3 7.9-8 9-5-1.1-8-4.2-8-9V6z"/><path d="m8.5 12 2.4 2.4 4.8-4.8"/>',
+    ai: '<path d="m12 3 1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5z"/><path d="m19 17 .6 1.4L21 19l-1.4.6L19 21l-.6-1.4L17 19l1.4-.6z"/>',
+    cooperate: '<path d="M3 9.5 7 6l4.2 2.1 3.4-1.5L21 9.5l-6.8 7.2a2 2 0 0 1-2.8.1l-4.7-4.1"/><path d="m9.5 10.2 2.9-2.6"/><path d="m5.7 13.2-2.4-2.5"/><path d="m18.3 13.2 2.4-2.5"/>'
+  };
+  const svgIcon = name => '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + iconPaths[name] + '</svg>';
+  const embedded = new URLSearchParams(location.search).get('embed') === '1';
+  let lastActivitySignal = 0;
+  function notifyActivity() {
+    if (!embedded || window.parent === window || !window.parent?.postMessage) return;
+    const now = Date.now();
+    if (now - lastActivitySignal < 5000) return;
+    lastActivitySignal = now;
+    window.parent.postMessage({ type: 'aiesg:community-activity' }, '*');
+  }
+  ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(name =>
+    document.addEventListener(name, notifyActivity, { passive: true, capture: true })
+  );
+  function pageHref(page, values = {}) {
+    const url = new URL(page, location.href);
+    if (page === 'profile.html') url.searchParams.set('build', '20261225-actions');
+    if (page === 'ai.html') url.searchParams.set('build', '20261027-account-risk-v1');
+    Object.entries(values).forEach(([key, value]) => url.searchParams.set(key, value));
+    if (embedded) url.searchParams.set('embed', '1');
+    return url.pathname.split('/').pop() + url.search;
+  }
+  const publicReportsUrl = 'https://707292385-byte.github.io/aiesg-workbench-downloads/academy/reports.html';
+  function reportPageHref(values = {}) {
+    const localPreview = location.protocol === 'file:';
+    const url = new URL(localPreview ? publicReportsUrl : 'reports.html', location.href);
+    Object.entries(values).forEach(([key, value]) => url.searchParams.set(key, value));
+    if (embedded) url.searchParams.set('embed', '1');
+    return localPreview ? url.href : url.pathname.split('/').pop() + url.search;
+  }
+  const standards = [
+    { id: 'msci', type: '评级方法', title: 'MSCI ESG评级方法论', detail: '行业权重 · 关键议题 · 评级流程', summary: '围绕行业关键议题，了解企业面临的环境、社会与治理风险及其管理能力，梳理议题权重、评分逻辑与评级流程。' },
+    { id: 'csa', type: '可持续评估', title: '标普全球CSA企业可持续发展评估', detail: '62行业问卷 · 34标准 · 三大维度', summary: '以行业问卷为入口，了解标普全球企业可持续发展评估的环境、社会与治理维度，梳理评估标准、填报要点和支持材料。' },
+    { id: 'ecovadis', type: '评级方法', title: 'EcoVadis 可持续评级方法学', detail: '奖牌徽章 · 碳评级 · 供应链', summary: '从环境、劳工与人权、商业道德和可持续采购四大主题，了解企业可持续管理体系的评估思路，以及政策、行动和结果的证据要求。' },
+    { id: 'guozheng', type: '评级方法', title: '国证ESG评价体系', detail: 'E/S/G三维度 · 15主题 · 本土指标' },
+    { id: 'gri', type: '披露规则', title: 'GRI 可持续发展报告标准', detail: '通用标准 · 33项议题标准 · 行业标准' },
+    { id: 'ifrs', type: '披露规则', title: 'ISSB准则（IFRS S1/S2）', detail: '一般要求 · 气候披露 · 四支柱' },
+    { id: 'sasb', type: '披露规则', title: 'SASB 行业可持续会计标准', detail: '11板块 · 77行业 · 财务重要性' },
+    { id: 'ashare', type: '披露规则', title: 'A股可持续发展报告指引', detail: '三所指引 · 25项议题 · 编制指南' },
+    { id: 'mof', type: '披露规则', title: '财政部企业可持续披露准则体系', detail: '基本准则 · 气候准则 · 行业指南' },
+    { id: 'hkex', type: '披露规则', title: '港交所ESG披露体系', detail: '报告守则 · KPI体系 · 气候披露' }
+  ];
+
+  // 直接双击本地页面时，浏览器会阻止读取相邻 JSON；仅保留首页所需的行业与三条近期资讯作为回退。
+  const localFallbackData = {"reports":{"companyCount":8282,"reportCount":42235,"industryOptions":[["恒生","公用事业(HS)"],["恒生","医疗保健业(HS)"],["恒生","原材料业(HS)"],["恒生","地产建筑业(HS)"],["恒生","工业(HS)"],["恒生","必需性消费(HS)"],["恒生","电讯业(HS)"],["恒生","综合企业(HS)"],["恒生","能源业(HS)"],["恒生","资讯科技业(HS)"],["恒生","金融业(HS)"],["恒生","非必需性消费(HS)"],["申万","交通运输"],["申万","传媒"],["申万","公用事业"],["申万","农林牧渔"],["申万","医药生物"],["申万","商贸零售"],["申万","国防军工"],["申万","基础化工"],["申万","家用电器"],["申万","建筑材料"],["申万","建筑装饰"],["申万","房地产"],["申万","有色金属"],["申万","机械设备"],["申万","汽车"],["申万","煤炭"],["申万","环保"],["申万","电力设备"],["申万","电子"],["申万","石油石化"],["申万","社会服务"],["申万","纺织服饰"],["申万","综合"],["申万","美容护理"],["申万","计算机"],["申万","轻工制造"],["申万","通信"],["申万","钢铁"],["申万","银行"],["申万","非银金融"],["申万","食品饮料"]]},"observations":[{"id":"efrag-agenda-consultation-2026","category":"国际标准","title":"EFRAG启动2027–2029可持续报告议程咨询","summary":"EFRAG于10月16日发布意见征集（RFI），就2027–2029年可持续报告工作优先级公开征求意见，反馈截止2027年2月15日；前提是除欧委会要求的紧急修订外，该期间不安排新的准则制定活动，工作重心转向实施支持、自愿报告与全球互操作，工作计划拟2027年二季度发布。","date":"2026-10-16"},{"id":"us-ca-sb253-initial-regulation-2026","category":"国际监管","title":"加州SB 253/261初始法规获批并生效：首期温室气体报告截止日确定为11月10日","summary":"加州行政法办公室（OAL）于2026年10月12日批准加州空气资源委员会（CARB）就SB 253与SB 261制定的《加州企业温室气体报告与气候相关财务风险披露初始法规》，该法规当日生效，编入加州法规第17篇第96070至96077节。首期范围一、范围二温室气体报告截止日就此确定为2026年11月10日；SB 261仍因法院禁令暂停执行。","date":"2026-10-12"},{"id":"singapore-acra-roadmap-2026","category":"国际标准","title":"新加坡ACRA更新气候报告路线图：鉴证强制时点明确，准则草案咨询10月25日截止","summary":"新加坡会计与企业管制局（ACRA）10月初更新气候报告路线图运行参数：上市发行人范围一/二有限鉴证自FY2029起，大型非上市企业FY2030起报告、FY2032起鉴证。配套的《新加坡可持续披露准则》草案公开咨询将于2026年10月25日截止，草案仅将气候准则SFRS S2设为强制。","date":"2026-10-05"}]};
+
+  const socialProfiles = [
+    { name: '小红书', image: 'assets/community/qr-xiaohongshu-source.jpg', crop: 'xhs' },
+    { name: '微信公众号', image: 'assets/community/qr-wechat-official-tight.jpg', crop: 'official' },
+    { name: '抖音', image: 'assets/community/qr-douyin-source.jpg', crop: 'douyin' },
+    { name: '微信号', image: 'assets/community/qr-wechat-source.jpg', crop: 'wechat' }
+  ];
+  const projectTools = [
+    {key:'reports', title:'ESG 报告批量下载', status:'便携版', description:'按企业、行业和年度筛选上市公司报告，在线查看原文，或将选中的报告批量保存到电脑。', features:['按企业与行业筛选','批量下载与断点继续'], tool:'reports.html'},
+    {
+      key: 'workbench',
+      title: 'HaloWork 工作台',
+      label: 'PROJECT 01',
+      status: '可下载体验',
+      description: '面向 ESG 咨询与企业实践的本地工作平台，把项目、任务、客户、知识和 AI 工具放进同一套工作流程。',
+      features: ['项目与任务协同', '客户与项目资料', '知识学堂与报告查询', '可扩展的 AI Skill'],
+      help: 'https://707292385-byte.github.io/aiesg-workbench-downloads/',
+      download: 'https://github.com/707292385-byte/aiesg-workbench-downloads/releases'
+    },
+    {
+      key: 'materiality',
+      title: '双重重要性评估',
+      label: 'PROJECT 02',
+      status: '在线可用',
+      description: '从议题识别、问卷收集到双维评分和动态矩阵，形成可调整、可导出的双重重要性评估底稿。',
+      features: ['行业与标准议题库', '问卷包与答卷回导', '双阈值与动态矩阵'],
+      tool: 'materiality.html',
+      skillDownload: 'https://github.com/707292385-byte/double-materiality-assessment'
+    },
+    {
+      key: 'todo',
+      title: '待办清单',
+      label: 'TOOL 03',
+      status: '可自行部署',
+      description: '个人待办应用：中文一句话录入自动解析日期时间，桌面端是可增删组件的看板，手机端是随时记录的标签页。每人一套独立部署，数据不共享。',
+      features: ['一句话录入自动解析时间', '桌面组件看板', '手机标签页', '一人一实例数据隔离'],
+      repo: 'https://github.com/707292385-byte/personal-todo-app',
+      guide: 'https://github.com/707292385-byte/personal-todo-app#readme-ov-file'
+    },
+    {
+      key: 'research',
+      title: '公司 ESG 调研 Skill',
+      label: 'SKILL 04',
+      status: 'Skill 可安装',
+      description: '对智能体说「帮我整理某公司的 ESG 资料」，自动采集报告披露、各家机构评级与同业对比、治理制度、新闻奖项和负面舆情，生成逐条可溯源的调研报告。',
+      features: ['正文上标溯源，点击回到原文', '多机构评级与同业排名对照', '近三年 ESG 报告 PDF 一并下载'],
+      skill: 'https://github.com/707292385-byte/esg-company-research'
+    }
+  ];
+
+  const escapeHtml = value => String(value == null ? '' : value).replace(/[&<>"']/g, char => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[char]);
+  const safeCount = value => Number.isFinite(Number(value)) && Number(value) >= 0 ? Math.floor(Number(value)) : 0;
+  const validCounter = value => Number.isSafeInteger(value) && value >= 0 ? value : null;
+  function stored(kind, key) {
+    try { return window[kind].getItem(key) === '1'; } catch (_) { return false; }
+  }
+  function remember(kind, key) {
+    try { window[kind].setItem(key, '1'); } catch (_) {}
+  }
+  function countText(selector, label, count) {
+    const node = document.querySelector(selector);
+    if (node) node.textContent = count == null ? label + '暂不可用' : label + count + ' 次';
+  }
+  function countStatus(message = '') {
+    const node = document.querySelector('[data-count-status]');
+    if (node) node.textContent = message;
+  }
+  async function counterRequest(path, method = 'GET') {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 8000);
+    try {
+      const response = await fetch(counterApi + path, {
+        method, cache: 'no-store', credentials: 'omit', signal: controller.signal
+      });
+      if (!response.ok) throw new Error('计数服务返回 ' + response.status);
+      const data = await response.json();
+      if (!data || data.ok !== true) throw new Error('计数结果无效');
+      return data;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  function showLiked(button) {
+    likedInMemory = true;
+    renderLikeButton(button);
+  }
+  function renderLikeButton(button) {
+    if (!button) return;
+    const label = likedInMemory ? '♥ 已点赞' : '♡ 给作者点赞';
+    const count = knownLikes == null ? '' : '<small>' + knownLikes + ' 次</small>';
+    button.innerHTML = label + count;
+    button.setAttribute('aria-pressed', String(likedInMemory));
+    button.disabled = likedInMemory;
+  }
+  async function recordView() {
+    if (viewSubmitted || viewPending || stored('sessionStorage', viewKey)) return;
+    viewPending = true;
+    try {
+      const data = await counterRequest('/v1/community/view', 'POST');
+      const total = validCounter(data.total);
+      if (data.metric !== 'view' || total == null) throw new Error('浏览计数结果无效');
+      viewSubmitted = true;
+      remember('sessionStorage', viewKey);
+      countText('[data-community-views]', '页面浏览 ', total);
+    } catch (_) {
+      countStatus('本次浏览暂未记录，稍后刷新可重试。');
+    } finally {
+      viewPending = false;
+    }
+  }
+  async function initializeCounters() {
+    const button = document.querySelector('[data-author-like]');
+    if (likedInMemory || stored('localStorage', likeKey)) {
+      likedInMemory = true;
+      showLiked(button);
+    }
+    try {
+      const data = await counterRequest('/v1/community/stats');
+      const views = validCounter(data.views);
+      const likes = validCounter(data.likes);
+      if (views == null || likes == null) throw new Error('统计数据无效');
+      countText('[data-community-views]', '页面浏览 ', views);
+      knownLikes = likes;
+      renderLikeButton(button);
+    } catch (_) {
+      countText('[data-community-views]', '页面浏览次数', null);
+      renderLikeButton(button);
+      countStatus('统计暂不可用，仍可阅读社区内容。');
+    }
+    await recordView();
+  }
+  async function recordLike(button) {
+    if (!button || likedInMemory || likePending || stored('localStorage', likeKey)) return;
+    likePending = true;
+    button.disabled = true;
+    button.textContent = '正在提交…';
+    countStatus('');
+    try {
+      const data = await counterRequest('/v1/community/like', 'POST');
+      const total = validCounter(data.total);
+      if (data.metric !== 'like' || total == null) throw new Error('点赞计数结果无效');
+      knownLikes = total;
+      likedInMemory = true;
+      remember('localStorage', likeKey);
+      showLiked(button);
+    } catch (_) {
+      button.disabled = false;
+      button.textContent = '♡ 给作者点赞';
+      countStatus('点赞暂未保存，请稍后再试。');
+    } finally {
+      likePending = false;
+    }
+  }
+
+  async function loadPublicData(strict = false) {
+    if (location.protocol !== 'file:') {
+      try {
+        const response = await fetch('assets/community-public.json', { cache: 'no-store', signal: strict ? AbortSignal.timeout?.(15000) : undefined });
+        if (response.ok) return await response.json();
+        if (strict) throw new Error('HTTP ' + response.status);
+      } catch (error) {
+        if (strict) throw error;
+      }
+    }
+    return { observations: localFallbackData.observations };
+  }
+
+  function renderMap(publicData) {
+    const regions = Array.isArray(publicData.regions) ? publicData.regions.filter(item => item && item.name && safeCount(item.count) > 0) : [];
+    const partners = Array.isArray(publicData.partners) ? publicData.partners.filter(item => item && item.alias) : [];
+    const total = regions.reduce((sum, item) => sum + safeCount(item.count), 0);
+    const map = publicData.standard_map || {};
+    const mapImage = typeof map.image === 'string' && /^assets\/community\/[\w./-]+\.(jpg|jpeg|png)$/i.test(map.image) && map.approval_no;
+    const visual = mapImage
+      ? '<img src="' + escapeHtml(map.image) + '" alt="已核对审图号的标准地图" />'
+      : '<div class="co-map-number" aria-hidden="true">〇<small>共创伙伴 · 地区分布</small></div>';
+    const source = mapImage ? '<span class="co-map-source">标准地图 ' + escapeHtml(map.approval_no) + '</span>' : '';
+    const regionsHtml = regions.map(item => '<span>' + escapeHtml(item.name) + ' · ' + safeCount(item.count) + '</span>').join('');
+    const partnersHtml = partners.map(item => '<span>' + escapeHtml(item.alias) + '</span>').join('');
+    return '<div class="co-map-panel"><div class="co-map-stage"><div class="co-map-header"><div class="co-map-icon">' + svgIcon('map') + '</div><div><h3>共创伙伴地区分布</h3><p>只展示伙伴愿意公开的地区汇总。</p></div></div>' + visual + source + '</div>'
+      + '<div class="co-map-copy"><span class="co-kicker">THANK YOU · CO-CREATORS</span><h3>感谢一起测试的共创伙伴</h3><p>从真实工作出发，一起试用、提出问题、完善体验。每一份反馈都让工作台更接近使用者的需要。</p>'
+      + (regionsHtml ? '<div class="co-region-list" aria-label="公开地区分布">' + regionsHtml + '</div>' : '')
+      + (partnersHtml ? '<div class="co-region-list" aria-label="公开共创代称">' + partnersHtml + '</div>' : '')
+      + (total ? '<small>已公开的地区汇总：' + total + ' 人；未公开地区的伙伴不计入。</small>' : '<small>代称与地区只在伙伴愿意公开时展示。</small>')
+      + '</div></div>';
+  }
+
+  function renderQuestion(item) {
+    const category = escapeHtml(item.category || '共创问题');
+    const title = escapeHtml(item.title || '');
+    const summary = escapeHtml(item.summary || '');
+    const detail = escapeHtml(item.detail || '');
+    const submissions = safeCount(item.similar_submission_count);
+    const views = safeCount(item.detail_views);
+    const hasCounts = item.similar_submission_count != null || item.detail_views != null;
+    return '<article class="co-question-card"><small>' + category + '</small><h4>' + title + '</h4><p>' + summary + '</p>'
+      + (hasCounts ? '<div class="co-heat"><span>同类提问 <b>' + submissions + ' 条</b></span><span>阅读 <b>' + views + ' 次</b></span></div>' : '')
+      + (detail ? '<details><summary>查看问题</summary><p>' + detail + '</p></details>' : '')
+      + '</article>';
+  }
+
+  function socialIcon(kind) {
+    const shapes = {
+      xhs: '<path fill="currentColor" stroke="none" d="M22.405 9.879c.002.016.01.02.07.019h.725a.797.797 0 0 0 .78-.972.794.794 0 0 0-.884-.618.795.795 0 0 0-.692.794c0 .101-.002.666.001.777zm-11.509 4.808c-.203.001-1.353.004-1.685.003a2.528 2.528 0 0 1-.766-.126.025.025 0 0 0-.03.014L7.7 16.127a.025.025 0 0 0 .01.032c.111.06.336.124.495.124.66.01 1.32.002 1.981 0 .01 0 .02-.006.023-.015l.712-1.545a.025.025 0 0 0-.024-.036zM.477 9.91c-.071 0-.076.002-.076.01a.834.834 0 0 0-.01.08c-.027.397-.038.495-.234 3.06-.012.24-.034.389-.135.607-.026.057-.033.042.003.112.046.092.681 1.523.787 1.74.008.015.011.02.017.02.008 0 .033-.026.047-.044.147-.187.268-.391.371-.606.306-.635.44-1.325.486-1.706.014-.11.021-.22.03-.33l.204-2.616.022-.293c.003-.029 0-.033-.03-.034zm7.203 3.757a1.427 1.427 0 0 1-.135-.607c-.004-.084-.031-.39-.235-3.06a.443.443 0 0 0-.01-.082c-.004-.011-.052-.008-.076-.008h-1.48c-.03.001-.034.005-.03.034l.021.293c.076.982.153 1.964.233 2.946.05.4.186 1.085.487 1.706.103.215.223.419.37.606.015.018.037.051.048.049.02-.003.742-1.642.804-1.765.036-.07.03-.055.003-.112zm3.861-.913h-.872a.126.126 0 0 1-.116-.178l1.178-2.625a.025.025 0 0 0-.023-.035l-1.318-.003a.148.148 0 0 1-.135-.21l.876-1.954a.025.025 0 0 0-.023-.035h-1.56c-.01 0-.02.006-.024.015l-.926 2.068c-.085.169-.314.634-.399.938a.534.534 0 0 0-.02.191.46.46 0 0 0 .23.378.981.981 0 0 0 .46.119h.59c.041 0-.688 1.482-.834 1.972a.53.53 0 0 0-.023.172.465.465 0 0 0 .23.398c.15.092.342.12.475.12l1.66-.001c.01 0 .02-.006.023-.015l.575-1.28a.025.025 0 0 0-.024-.035zm-6.93-4.937H3.1a.032.032 0 0 0-.034.033c0 1.048-.01 2.795-.01 6.829 0 .288-.269.262-.28.262h-.74c-.04.001-.044.004-.04.047.001.037.465 1.064.555 1.263.01.02.03.033.051.033.157.003.767.009.938-.014.153-.02.3-.06.438-.132.3-.156.49-.419.595-.765.052-.172.075-.353.075-.533.002-2.33 0-4.66-.007-6.991a.032.032 0 0 0-.032-.032zm11.784 6.896c0-.014-.01-.021-.024-.022h-1.465c-.048-.001-.049-.002-.05-.049v-4.66c0-.072-.005-.07.07-.07h.863c.08 0 .075.004.075-.074V8.393c0-.082.006-.076-.08-.076h-3.5c-.064 0-.075-.006-.075.073v1.445c0 .083-.006.077.08.077h.854c.075 0 .07-.004.07.07v4.624c0 .095.008.084-.085.084-.37 0-1.11-.002-1.304 0-.048.001-.06.03-.06.03l-.697 1.519s-.014.025-.008.036c.006.01.013.008.058.008 1.748.003 3.495.002 5.243.002.03-.001.034-.006.035-.033v-1.539zm4.177-3.43c0 .013-.007.023-.02.024-.346.006-.692.004-1.037.004-.014-.002-.022-.01-.022-.024-.005-.434-.007-.869-.01-1.303 0-.072-.006-.071.07-.07l.733-.003c.041 0 .081.002.12.015.093.025.16.107.165.204.006.431.002 1.153.001 1.153zm2.67.244a1.953 1.953 0 0 0-.883-.222h-.18c-.04-.001-.04-.003-.042-.04V10.21c0-.132-.007-.263-.025-.394a1.823 1.823 0 0 0-.153-.53 1.533 1.533 0 0 0-.677-.71 2.167 2.167 0 0 0-1-.258c-.153-.003-.567 0-.72 0-.07 0-.068.004-.068-.065V7.76c0-.031-.01-.041-.046-.039H17.93s-.016 0-.023.007c-.006.006-.008.012-.008.023v.546c-.008.036-.057.015-.082.022h-.95c-.022.002-.028.008-.03.032v1.481c0 .09-.004.082.082.082h.913c.082 0 .072.128.072.128V11.19s.003.117-.06.117h-1.482c-.068 0-.06.082-.06.082v1.445s-.01.068.064.068h1.457c.082 0 .076-.006.076.079v3.225c0 .088-.007.081.082.081h1.43c.09 0 .082.007.082-.08v-3.27c0-.029.006-.035.033-.035l2.323-.003c.098 0 .191.02.28.061a.46.46 0 0 1 .274.407c.008.395.003.79.003 1.185 0 .259-.107.367-.33.367h-1.218c-.023.002-.029.008-.028.033.184.437.374.871.57 1.303a.045.045 0 0 0 .04.026c.17.005.34.002.51.003.15-.002.517.004.666-.01a2.03 2.03 0 0 0 .408-.075c.59-.18.975-.698.976-1.313v-1.981c0-.128-.01-.254-.034-.38 0 .078-.029-.641-.724-.998z"/>',
+      official: '<circle cx="7" cy="17" r="2" fill="currentColor" stroke="none"/><path d="M6 10a8 8 0 0 1 8 8M6 4a14 14 0 0 1 14 14"/>',
+      douyin: '<path d="M14 3v12.5a4.5 4.5 0 1 1-4-4.47V15a1.5 1.5 0 1 0 1 1.5V3h3c.7 3 2.4 4.5 5 4.8v3.1a9 9 0 0 1-5-2" fill="currentColor" stroke="none"/>',
+      wechat: '<path d="M14 12c0 3-2.7 5-6 5l-3 2 .7-3C3.4 15 2 13.3 2 11c0-3 2.7-5 6-5s6 2 6 6Z"/><path d="M13 10c4-1 8 1 8 4 0 1.7-1 3-2.5 4l.5 2-2.5-1.5c-3 .5-5.5-1-6-3"/><path d="M6 10h.01M10 10h.01M15 14h.01M18 14h.01" stroke-width="2.5"/>'
+    };
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + shapes[kind] + '</svg>';
+  }
+
+  function renderSocial() {
+    return '<section class="co-footer-social" aria-label="在这些平台找到 Xiao〇"><h3>联系 Xiao〇</h3><div class="co-footer-platforms">'
+      + socialProfiles.map(item => '<div class="co-social-link"><button type="button" class="co-social-trigger" aria-expanded="false">' + socialIcon(item.crop) + '<span>' + item.name + '</span></button><div class="co-social-code"><div class="co-qr-window co-qr-window--' + item.crop + '"><img src="' + item.image + '" alt="' + item.name + '二维码" loading="eager" decoding="async"></div><small>扫码关注 · ' + item.name + '</small><a class="co-qr-original" href="' + item.image + '" target="_blank" rel="noopener">查看原图</a></div></div>').join('')
+      + '</div></section>';
+  }
+
+  function mountActions() {
+    document.body.insertAdjacentHTML('beforeend', `<dialog id="form" aria-labelledby="form-title">
+  <div class="action-head">
+    <button type="button" class="dismiss" aria-label="关闭表单"><svg class="ic" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    <h2 id="form-title"></h2><a target="_blank" rel="noopener noreferrer">单独打开<svg class="ic" aria-hidden="true"><use href="#up"/></svg></a>
+  </div>
+  <div class="frame"></div>
+</dialog>
+<dialog id="co-support-dialog" aria-labelledby="support-title">
+  <header class="action-head"><h2 id="support-title">打赏作者</h2><button class="dismiss" aria-label="关闭"><svg class="ic"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header>
+  <img src="assets/community/qr-support-wechat.jpg" loading="lazy" alt="微信收款码">
+</dialog>
+<dialog id="co-wechat-dialog" aria-labelledby="wechat-title">
+  <header class="action-head"><h2 id="wechat-title">我的微信</h2><button class="dismiss" aria-label="关闭"><svg class="ic"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header>
+  <img src="assets/community/qr-wechat-source.jpg" loading="lazy" alt="Xiao〇 的个人微信二维码">
+</dialog>`);
+    const form = document.getElementById('form');
+    const frame = form.querySelector('.frame');
+    const support = document.getElementById('co-support-dialog');
+    const wechat = document.getElementById('co-wechat-dialog');
+    const hosted = window.parent !== window && (embedded || self.origin === 'null');
+    let formPort;
+    if (hosted) {
+      // The workbench opens Feishu outside the community's opaque frame.
+      window.addEventListener('message', event => {
+        if (event.source !== window.parent || event.data !== 'halowork:community-forms-v1' || !event.ports[0]) return;
+        formPort?.close();
+        formPort = event.ports[0];
+        if (form.open) {
+          formPort.postMessage(form.dataset.kind);
+          form.close();
+        }
+      });
+    }
+
+    function openForm(kind) {
+      if (kind !== 'question' && kind !== 'feedback') return;
+      if (formPort) {
+        formPort.postMessage(kind);
+        return;
+      }
+      const title = kind === 'question' ? '向我提问' : '纠错与反馈';
+      form.dataset.kind = kind;
+      form.querySelector('h2').textContent = title;
+      form.querySelector('a').href = communityForms.question;
+      if (hosted) {
+        // Older hosts have no form channel. Offer a top-level, user-initiated link.
+        const link = document.createElement('a');
+        link.href = communityForms.question;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = '打开飞书表单';
+        form.classList.add('external');
+        frame.replaceChildren(link);
+      } else {
+        const iframe = document.createElement('iframe');
+        const status = document.createElement('p');
+        status.textContent = '正在打开表单…';
+        iframe.title = title;
+        iframe.referrerPolicy = 'no-referrer';
+        iframe.src = communityForms.question;
+        iframe.addEventListener('load', () => status.remove(), {once: true});
+        frame.replaceChildren(status, iframe);
+      }
+      form.showModal();
+    }
+    form.addEventListener('close', () => { if (!form.open) frame.replaceChildren(); });
+    for (const dialog of [form, support, wechat, document.getElementById('service')]) {
+      if (!dialog) continue;
+      if (dialog.id !== 'service') dialog.querySelector('.dismiss').addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', event => {
+        if (event.target !== dialog) return;
+        const r = dialog.getBoundingClientRect();
+        if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();
+      });
+    }
+    for (const button of document.querySelectorAll('[data-form]')) {
+      button.addEventListener('click', () => openForm(button.dataset.form));
+    }
+    for (const button of document.querySelectorAll('[data-open-wechat]')) {
+      button.addEventListener('click', () => wechat.showModal());
+    }
+    document.querySelector('[data-open-support]').addEventListener('click', () => support.showModal());
+    if (new URLSearchParams(location.search).get('open-form') === 'question') openForm('question');
+  }
+
+  function publicQuestions(publicData) {
+    return Array.isArray(publicData.questions)
+      ? publicData.questions.filter(item => item && typeof item.title === 'string' && item.title.trim())
+      : [];
+  }
+
+  function publicObservations(publicData) {
+    return (Array.isArray(publicData.observations) ? publicData.observations : [])
+      .filter(item => item && typeof item.title === 'string' && item.title.trim())
+      .slice()
+      .sort((left, right) => String(right.date || '').localeCompare(String(left.date || ''), 'zh-CN'));
+  }
+
+  function emptyState(message) {
+    return '<div class="co-empty-state"><span aria-hidden="true">·</span><p>' + escapeHtml(message) + '</p></div>';
+  }
+
+  function publicInsights(publicData) {
+    return (Array.isArray(publicData.insights) ? publicData.insights : [])
+      .filter(item => item && typeof item.title === 'string' && item.title.trim() && typeof item.url === 'string' && /^https:\/\//.test(item.url))
+      .slice()
+      .sort((left, right) => String(right.date || '').localeCompare(String(left.date || ''), 'zh-CN'));
+  }
+
+  function cardPublisher(item) {
+    if (item.org || item.publisher) return String(item.org || item.publisher);
+    const facts = (item.content || []).filter(block => block.type === 'facts').flatMap(block => block.items || []);
+    const publisher = facts.find(fact => /^(发布机构|发布单位|发布方)$/.test(fact.label));
+    return publisher ? String(publisher.value).replace(/[，,]\s*20\d{2}年.*$/, '') : '';
+  }
+  const obsState = { query: '', page: 1, perPage: 8 };
+  let cachedPublicData = {};
+
+  function filteredObservations(publicData) {
+    const list = publicObservations(publicData);
+    const query = obsState.query.trim().toLowerCase();
+    if (!query) return list;
+    return list.filter(item =>
+      [item.title, item.summary, item.category, item.date].some(field =>
+        String(field || '').toLowerCase().includes(query)
+      )
+    );
+  }
+
+  function renderObservationRow(item, index) {
+    const category = escapeHtml(item.category || '观察');
+    const title = escapeHtml(item.title || '');
+    const summary = escapeHtml(item.summary || '');
+    const date = escapeHtml(item.date || '');
+    const meta = [category, date].filter(Boolean).join(' · ');
+    const number = String(index).padStart(2, '0');
+    const body = '<span class="co-obs-card-body"><small>' + meta + '</small><strong>' + title + '</strong>'
+      + (summary ? '<p>' + summary + '</p>' : '') + '</span>';
+    if (item.id) {
+      return '<a class="co-observation-row" href="' + pageHref('observation.html', { id: item.id }) + '">'
+        + '<span class="co-obs-index">' + number + '</span>' + body + '</a>';
+    }
+    return '<article class="co-observation-row">' + '<span class="co-obs-index">' + number + '</span>' + body + '</article>';
+  }
+
+  function pageNumbers(page, pageCount) {
+    if (pageCount <= 7) return Array.from({ length: pageCount }, (_, i) => i + 1);
+    const pages = [];
+    for (let i = 1; i <= pageCount; i++) {
+      if (i === 1 || i === pageCount || Math.abs(i - page) <= 1) pages.push(i);
+    }
+    return pages;
+  }
+
+  function renderPagination(page, pageCount, total) {
+    if (!total) return '';
+    let buttons = '';
+    let last = 0;
+    pageNumbers(page, pageCount).forEach(number => {
+      if (number - last > 1) buttons += '<span class="co-page-ellipsis">…</span>';
+      buttons += '<button type="button" class="co-page-btn' + (number === page ? ' is-active' : '') + '" data-page="' + number + '"'
+        + (number === page ? ' aria-current="page"' : '') + '>' + number + '</button>';
+      last = number;
+    });
+    return '<nav class="co-pagination" aria-label="观察分页">'
+      + '<button type="button" class="co-page-btn' + (page <= 1 ? ' is-disabled' : '') + '" data-page="' + (page - 1) + '"' + (page <= 1 ? ' disabled' : '') + '>上一页</button>'
+      + buttons
+      + '<button type="button" class="co-page-btn' + (page >= pageCount ? ' is-disabled' : '') + '" data-page="' + (page + 1) + '"' + (page >= pageCount ? ' disabled' : '') + '>下一页</button>'
+      + '<span class="co-pagination-total">共 ' + total + ' 条 · 第 ' + page + ' / ' + pageCount + ' 页</span>'
+      + '</nav>';
+  }
+
+  function renderObservationsContent(publicData) {
+    const container = document.getElementById('co-observations-content');
+    if (!container) return;
+    const filtered = filteredObservations(publicData);
+    const pageCount = Math.max(1, Math.ceil(filtered.length / obsState.perPage));
+    obsState.page = Math.min(Math.max(1, obsState.page), pageCount);
+    const start = (obsState.page - 1) * obsState.perPage;
+    const pageItems = filtered.slice(start, start + obsState.perPage);
+    const resultCount = obsState.query.trim()
+      ? '<p class="co-obs-result-count">搜索“' + escapeHtml(obsState.query.trim()) + '”找到 ' + filtered.length + ' 条</p>'
+      : '';
+    container.innerHTML = resultCount
+      + '<div class="co-observations-list">'
+      + (pageItems.length
+          ? pageItems.map((item, i) => renderObservationRow(item, start + i + 1)).join('')
+          : emptyState('没有找到匹配的观察，换个关键词试试。'))
+      + '</div>'
+      + renderPagination(obsState.page, pageCount, filtered.length);
+  }
+
+  function updateObservationsTotal(publicData) {
+    const node = document.querySelector('[data-obs-total]');
+    if (!node) return;
+    const total = filteredObservations(publicData).length;
+    node.textContent = total ? total + ' 条' : '暂无内容';
+  }
+
+  function renderObservationsPage(publicData) {
+    const root = document.getElementById('observations-page');
+    if (!root) return;
+    root.innerHTML = '<main class="co-observations-page"><a class="co-observations-back" href="' + pageHref('community.html') + '">返回 Xiao〇 ESG社区</a><header><span class="co-eyebrow">XIAO〇 · OBSERVATIONS</span><h1>资讯动态</h1><p>只收录完成整理、适合公开阅读的内容。</p></header><section><div class="co-observations-head"><h2>全部观察</h2><small data-obs-total>加载中…</small></div><div class="co-observations-toolbar"><span class="co-obs-search-icon">' + svgIcon('search') + '</span><input type="search" data-obs-search placeholder="搜索标题、摘要或分类…" aria-label="搜索观察"><button type="button" class="co-obs-search-clear" data-obs-clear hidden>清除</button></div><div id="co-observations-content"></div></section></main>';
+    const search = root.querySelector('[data-obs-search]');
+    const clear = root.querySelector('[data-obs-clear]');
+    const refresh = () => {
+      obsState.query = search ? search.value : '';
+      obsState.page = 1;
+      if (clear) clear.hidden = !obsState.query;
+      renderObservationsContent(publicData);
+      updateObservationsTotal(publicData);
+    };
+    if (search) {
+      search.addEventListener('input', refresh);
+      search.addEventListener('search', refresh);
+    }
+    if (clear) {
+      clear.addEventListener('click', () => {
+        if (search) { search.value = ''; search.focus(); }
+        refresh();
+      });
+    }
+    updateObservationsTotal(publicData);
+    renderObservationsContent(publicData);
+  }
+
+  function observationById(publicData, id) {
+    return publicObservations(publicData).find(item => item && item.id === id) || null;
+  }
+
+  const insState = { query: '', page: 1, perPage: 12 };
+
+  function filteredInsights(publicData) {
+    const list = publicInsights(publicData);
+    const query = insState.query.trim().toLowerCase();
+    if (!query) return list;
+    return list.filter(item =>
+      [item.title, item.summary, item.org, item.category, item.date].some(field =>
+        String(field || '').toLowerCase().includes(query)
+      )
+    );
+  }
+
+  function renderInsightRow(item, index) {
+    const meta = [item.category, item.org, item.date].map(value => String(value || '').trim()).filter(Boolean).map(escapeHtml).join(' · ');
+    const number = String(index).padStart(2, '0');
+    return '<a class="co-observation-row" href="' + escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer">'
+      + '<span class="co-obs-index">' + number + '</span>'
+      + '<span class="co-obs-card-body"><small>' + meta + '</small><strong>' + escapeHtml(item.title) + '</strong>'
+      + (item.summary ? '<p>' + escapeHtml(item.summary) + '</p>' : '') + '</span></a>';
+  }
+
+  function renderInsPagination(page, pageCount, total) {
+    if (!total) return '';
+    let buttons = '';
+    let last = 0;
+    pageNumbers(page, pageCount).forEach(number => {
+      if (number - last > 1) buttons += '<span class="co-page-ellipsis">…</span>';
+      buttons += '<button type="button" class="co-page-btn' + (number === page ? ' is-active' : '') + '" data-page="' + number + '"'
+        + (number === page ? ' aria-current="page"' : '') + '>' + number + '</button>';
+      last = number;
+    });
+    return '<nav class="co-pagination" aria-label="研究洞察分页">'
+      + '<button type="button" class="co-page-btn' + (page <= 1 ? ' is-disabled' : '') + '" data-page="' + (page - 1) + '"' + (page <= 1 ? ' disabled' : '') + '>上一页</button>'
+      + buttons
+      + '<button type="button" class="co-page-btn' + (page >= pageCount ? ' is-disabled' : '') + '" data-page="' + (page + 1) + '"' + (page >= pageCount ? ' disabled' : '') + '>下一页</button>'
+      + '<span class="co-pagination-total">共 ' + total + ' 条 · 第 ' + page + ' / ' + pageCount + ' 页</span>'
+      + '</nav>';
+  }
+
+  function renderInsightsContent(publicData) {
+    const container = document.getElementById('co-insights-content');
+    if (!container) return;
+    const filtered = filteredInsights(publicData);
+    const pageCount = Math.max(1, Math.ceil(filtered.length / insState.perPage));
+    insState.page = Math.min(Math.max(1, insState.page), pageCount);
+    const start = (insState.page - 1) * insState.perPage;
+    const pageItems = filtered.slice(start, start + insState.perPage);
+    const resultCount = insState.query.trim()
+      ? '<p class="co-obs-result-count">搜索“' + escapeHtml(insState.query.trim()) + '”找到 ' + filtered.length + ' 条</p>'
+      : '';
+    container.innerHTML = resultCount
+      + '<div class="co-observations-list">'
+      + (pageItems.length
+          ? pageItems.map((item, i) => renderInsightRow(item, start + i + 1)).join('')
+          : emptyState('没有找到匹配的研究报告，换个关键词试试。'))
+      + '</div>'
+      + renderInsPagination(insState.page, pageCount, filtered.length);
+  }
+
+  function updateInsightsTotal(publicData) {
+    const node = document.querySelector('[data-ins-total]');
+    if (!node) return;
+    const total = filteredInsights(publicData).length;
+    node.textContent = total ? total + ' 条' : '暂无内容';
+  }
+
+  function renderInsightsPage(publicData) {
+    const root = document.getElementById('insights-page');
+    if (!root) return;
+    root.innerHTML = '<main class="co-observations-page"><a class="co-observations-back" href="' + pageHref('community.html') + '">返回 Xiao〇 ESG社区</a><header><span class="co-eyebrow">XIAO〇 · RESEARCH INSIGHTS</span><h1>研究洞察</h1><p>收录研究机构持续发布的 ESG 研究报告，点击直达官方页面。</p></header><section><div class="co-observations-head"><h2>全部收录</h2><small data-ins-total>加载中…</small></div><div class="co-observations-toolbar"><span class="co-obs-search-icon">' + svgIcon('search') + '</span><input type="search" data-ins-search placeholder="搜索机构、报告名或分类…" aria-label="搜索研究洞察"><button type="button" class="co-obs-search-clear" data-ins-clear hidden>清除</button></div><div id="co-insights-content"></div></section></main>';
+    const search = root.querySelector('[data-ins-search]');
+    const clear = root.querySelector('[data-ins-clear]');
+    const refresh = () => {
+      insState.query = search ? search.value : '';
+      insState.page = 1;
+      if (clear) clear.hidden = !insState.query;
+      renderInsightsContent(publicData);
+      updateInsightsTotal(publicData);
+    };
+    if (search) {
+      search.addEventListener('input', refresh);
+      search.addEventListener('search', refresh);
+    }
+    if (clear) {
+      clear.addEventListener('click', () => {
+        if (search) { search.value = ''; search.focus(); }
+        refresh();
+      });
+    }
+    updateInsightsTotal(publicData);
+    renderInsightsContent(publicData);
+  }
+
+  function renderObservationBlocks(item) {
+    const blocks = Array.isArray(item.content) ? item.content : [];
+    return blocks.map(block => {
+      const type = block && typeof block.type === 'string' ? block.type : '';
+      switch (type) {
+        case 'lead':
+          return '<p class="co-obs-lead">' + escapeHtml(block.text) + '</p>';
+        case 'heading':
+          return '<h2 class="co-obs-heading">' + escapeHtml(block.text) + '</h2>';
+        case 'facts':
+          return '<div class="co-obs-facts">' + (Array.isArray(block.items) ? block.items.map(fact =>
+            '<div class="co-obs-fact"><span>' + escapeHtml(fact.label) + '</span><strong>' + escapeHtml(fact.value) + '</strong></div>'
+          ).join('') : '') + '</div>';
+        case 'timeline':
+          return '<ol class="co-obs-timeline">' + (Array.isArray(block.items) ? block.items.map((step, index) =>
+            '<li><span class="co-tl-date">' + escapeHtml(step.date) + '</span><span class="co-tl-line" aria-hidden="true"><i>' + (index + 1) + '</i></span><div class="co-tl-copy"><strong>' + escapeHtml(step.title) + '</strong><p>' + escapeHtml(step.detail) + '</p></div></li>'
+          ).join('') : '') + '</ol>';
+        case 'table':
+          return '<div class="co-obs-table-wrap"><table class="co-obs-table"><thead><tr>' + (Array.isArray(block.headers) ? block.headers.map(header => '<th>' + escapeHtml(header) + '</th>').join('') : '') + '</tr></thead><tbody>' + (Array.isArray(block.rows) ? block.rows.map(row =>
+            '<tr>' + (Array.isArray(row) ? row.map(cell => '<td>' + escapeHtml(cell) + '</td>').join('') : '<td></td>') + '</tr>'
+          ).join('') : '') + '</tbody></table></div>'
+            + (block.note ? '<p class="co-obs-table-note">' + escapeHtml(block.note) + '</p>' : '');
+        case 'list':
+          return '<ul class="co-obs-list">' + (Array.isArray(block.items) ? block.items.map(text => '<li>' + escapeHtml(text) + '</li>').join('') : '') + '</ul>';
+        case 'note':
+          return '<aside class="co-obs-note">' + escapeHtml(block.text) + '</aside>';
+        case 'source':
+          return '<p class="co-obs-source">' + escapeHtml(block.label || '来源') + '：<a href="' + escapeHtml(block.url || '#') + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(block.text) + '</a></p>';
+        default:
+          return '';
+      }
+    }).join('');
+  }
+
+  function renderObservationDetail(publicData) {
+    const root = document.getElementById('observation-page');
+    if (!root) return;
+    const id = new URLSearchParams(location.search).get('id') || '';
+    const item = observationById(publicData, id);
+    if (!item) {
+      root.innerHTML = '<main class="co-observation-page"><a class="co-observation-back" href="' + pageHref('observations.html') + '">返回资讯动态</a>' + emptyState('未找到该资讯，可能已被移除。') + '</main>';
+      return;
+    }
+    const category = escapeHtml(item.category || '观察');
+    const title = escapeHtml(item.title || '');
+    const summary = escapeHtml(item.summary || '');
+    const date = escapeHtml(item.date || '');
+    root.innerHTML = '<main class="co-observation-page"><a class="co-observation-back" href="' + pageHref('observations.html') + '">返回资讯动态</a>'
+      + '<header class="co-observation-hero"><span class="co-eyebrow">' + category + (date ? ' · ' + date : '') + '</span><h1>' + title + '</h1>'
+      + (summary ? '<p>' + summary + '</p>' : '') + '</header>'
+      + '<div class="co-obs-body">' + renderObservationBlocks(item) + '</div>'
+      + '<footer class="co-observation-foot"><a class="co-observation-back" href="' + pageHref('community.html') + '">返回 Xiao〇 ESG社区</a></footer></main>';
+  }
+
+  function notifyHost(page) {
+    if (embedded && window.parent !== window) window.parent.postMessage({ type: 'aiesg-community-navigation', page }, '*');
+  }
+
+  async function mount() {
+    if (document.getElementById('cases-page')) {
+      window.HaloCases({embedded, pageHref, reportPageHref, escapeHtml});
+      notifyHost('cases.html');
+      return;
+    }
+    if (document.getElementById('profile-page')) {
+      window.HaloCommunityProfile({ embedded, pageHref, reportPageHref });
+      mountActions();
+      notifyHost('profile.html');
+      return;
+    }
+    const home = document.getElementById('community-page');
+    if (home) {
+      mountActions();
+      window.HaloCommunityHome({
+        embedded, standards, projectTools, pageHref, reportPageHref, escapeHtml, cardPublisher,
+        async readNews() {
+          const data = await loadPublicData(true);
+          return {observations: publicObservations(data), insights: publicInsights(data)};
+        }
+      });
+      void window.CommunityAccount?.mount();
+      void initializeCounters();
+      notifyHost('community.html');
+      return;
+    }
+    const data = await loadPublicData();
+    cachedPublicData = data;
+    if (document.getElementById('observation-page')) {
+      renderObservationDetail(data);
+    } else if (document.getElementById('insights-page')) {
+      renderInsightsPage(data);
+    } else {
+      renderObservationsPage(data);
+    }
+    notifyHost(location.pathname.split('/').pop() || 'community.html');
+  }
+
+  function showSocial(link, open) {
+    if (!link) return;
+    link.classList.toggle('is-open', open);
+    link.querySelector('.co-social-trigger').setAttribute('aria-expanded', String(open));
+  }
+  document.addEventListener('pointerover', event => {
+    if (event.pointerType !== 'mouse') return;
+    showSocial(event.target.closest('.co-social-link'), true);
+  });
+  document.addEventListener('pointerout', event => {
+    if (event.pointerType !== 'mouse') return;
+    const link = event.target.closest('.co-social-link');
+    if (link && !link.contains(event.relatedTarget)) showSocial(link, false);
+  });
+  document.addEventListener('focusin', event => {
+    const button = event.target.closest('.co-social-trigger');
+    if (button && button.matches(':focus-visible')) showSocial(button.closest('.co-social-link'), true);
+  });
+  document.addEventListener('focusout', event => {
+    const link = event.target.closest('.co-social-link');
+    if (link && !link.contains(event.relatedTarget)) showSocial(link, false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') document.querySelectorAll('.co-social-link.is-open').forEach(link => showSocial(link, false));
+  });
+  const communityInfo = {
+    about: {title:'网站说明', html:'<p>这里分享 ESG 知识、资讯与实践工具，供学习和交流。</p><h4>使用内容前</h4><p>部分内容与配图由 AI 辅助生成，可能存在疏漏。内容仅供学习交流，业务应用请核对官方最新文件。</p><h4>联系与反馈</h4><p>联系表单用于回复与沟通，请勿提交客户或其他敏感信息。</p>'},
+    copyright: {title:'内容来源与版权', html:'<h4>内容来源</h4><p>引用资料的来源以内容标注及原文链接为准。建议优先查阅发布机构的官方文件。</p><h4>权利归属</h4><p>引用资料权利归原权利人。转载、下载和使用请遵守原来源的许可要求。</p><h4>AI 辅助内容与配图</h4><p>部分内容由 AI 辅助整理，配图为主题示意，不代表新闻现场。</p><h4>纠错与联系</h4><p>如发现来源、署名或版权问题，请通过“纠错与反馈”提供相关页面和说明。</p>'}
+  };
+  document.addEventListener('click', event => {
+    const infoButton = event.target.closest('[data-community-info]');
+    if (infoButton) {
+      const info = communityInfo[infoButton.dataset.communityInfo];
+      const dialog = document.getElementById('co-info-dialog');
+      if (info && dialog) {
+        dialog.querySelector('#co-info-title').textContent = info.title;
+        dialog.querySelector('#co-info-body').innerHTML = info.html;
+        dialog.showModal();
+      }
+      return;
+    }
+    if (event.target.closest('[data-close-community-info]')) {
+      document.getElementById('co-info-dialog')?.close(); return;
+    }
+    if (event.target.id === 'co-info-dialog') {
+      const rect = event.target.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) event.target.close();
+      return;
+    }
+    const socialButton = event.target.closest('.co-social-trigger');
+    if (socialButton) {
+      const link = socialButton.closest('.co-social-link');
+      showSocial(link, !link.classList.contains('is-open'));
+      return;
+    }
+    document.querySelectorAll?.('.co-social-link.is-open').forEach(link => {
+      if (!link.contains(event.target)) showSocial(link, false);
+    });
+    const insPageBtn = event.target.closest('#insights-page .co-page-btn');
+    if (insPageBtn && !insPageBtn.disabled) {
+      const page = Number(insPageBtn.dataset.page);
+      if (Number.isFinite(page) && page > 0) {
+        insState.page = page;
+        renderInsightsContent(cachedPublicData);
+        const head = document.querySelector('#insights-page .co-observations-head');
+        if (head) head.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      }
+      return;
+    }
+    const pageBtn = event.target.closest('#observations-page .co-page-btn');
+    if (pageBtn && !pageBtn.disabled) {
+      const page = Number(pageBtn.dataset.page);
+      if (Number.isFinite(page) && page > 0) {
+        obsState.page = page;
+        renderObservationsContent(cachedPublicData);
+        const head = document.querySelector('.co-observations-head');
+        if (head) head.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      }
+      return;
+    }
+    const internalLink = event.target.closest('#community-page a[href], #profile-page a[href], #observation-page a[href]');
+    if (internalLink) {
+      const destination = new URL(internalLink.href, location.href);
+      if (destination.origin === location.origin && /\.html$/.test(destination.pathname)) notifyHost(destination.pathname.split('/').pop());
+    }
+    const like = event.target.closest('#community-page [data-author-like]');
+    if (like) {
+      void recordLike(like);
+      return;
+    }
+  });
+
+  document.addEventListener('DOMContentLoaded', mount);
+  window.CommunityPage = { mount, pageHref, reportPageHref, renderMap, renderQuestion, communityForms, notifyActivity, localFallbackData };
+})();

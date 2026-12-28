@@ -1,0 +1,347 @@
+{
+ "id": "sasb-sec-07",
+ "title": "可再生资源与替代能源板块（Renewable Resources & Alternative Energy）",
+ "eyebrow": "SICS 板块 · 6 个行业",
+ "summary": "覆盖 可再生资源与替代能源板块 6 个行业（RR-BF, RR-FM, RR-FC, RR-PP, RR-ST, RR-WT）；逐行业列出披露主题、会计指标代码与活动指标。本板块行业标准版本：2023-12。",
+ "tags": [
+  "SASB",
+  "行业标准"
+ ],
+ "group": "11 个板块",
+ "status": "",
+ "officialUrl": "https://sasb.ifrs.org/standards/download/",
+ "sourceNote": "IFRS 基金会 ISSB《SASB Standards》（SICS 行业标准）；本页为官方文件的结构化整理，请以 ISSB 现行文件为准。",
+ "learningLayers": [
+  "original"
+ ],
+ "sections": [
+  {
+   "id": "ind-1",
+   "title": "生物燃料（Biofuels）",
+   "groupTitle": "可再生资源与替代能源",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "RR-BF · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "空气质量",
+       "content": "原文 Air Quality；会计指标 11 项：RR-BI-120a.1、RR-BI-120a.2、RR-BI-140a.1、RR-BI-140a.2…",
+       "titleEn": "Air Quality"
+      },
+      {
+       "title": "制造环节水资源管理",
+       "content": "原文 Water Management in Manufacturing；会计指标 9 项：RR-BI-140a.1、RR-BI-140a.2、RR-BI-140a.3、RR-BI-410a.1…",
+       "titleEn": "Water Management in Manufacturing"
+      },
+      {
+       "title": "全生命周期排放平衡",
+       "content": "原文 Lifecycle Emissions Balance；会计指标 6 项：RR-BI-410a.1、RR-BI-430a.1、RR-BI-430a.2、RR-BI-530a.1…",
+       "titleEn": "Lifecycle Emissions Balance"
+      },
+      {
+       "title": "原料生产采购与环境影响",
+       "content": "原文 Sourcing & Environmental Impacts of Feedstock Production；披露主题（指标见原件）",
+       "titleEn": "Sourcing & Environmental Impacts of Feedstock Production"
+      },
+      {
+       "title": "法律与监管环境管理",
+       "content": "原文 Management of the Legal & Regulatory Environment；会计指标 3 项：RR-BI-530a.1、RR-BI-530a.2、RR-BI-540a.1",
+       "titleEn": "Management of the Legal & Regulatory Environment"
+      },
+      {
+       "title": "运营安全、应急准备与响应",
+       "content": "原文 Operational Safety, Emergency Preparedness & Response；会计指标 1 项：RR-BI-540a.1",
+       "titleEn": "Operational Safety, Emergency Preparedness & Response"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB RR-BF Biofuels 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-2",
+   "title": "林业管理（Forestry Management）",
+   "groupTitle": "可再生资源与替代能源",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "RR-FM · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "生态系统服务与影响",
+       "content": "原文 Ecosystem Services & Impacts；会计指标 7 项：RR-FM-160a.1、RR-FM-160a.2、RR-FM-160a.3、RR-FM-160a.4…",
+       "titleEn": "Ecosystem Services & Impacts"
+      },
+      {
+       "title": "原住民权利",
+       "content": "原文 Rights of Indigenous Peoples；会计指标 3 项：RR-FM-210a.1、RR-FM-210a.2、RR-FM-450a.1",
+       "titleEn": "Rights of Indigenous Peoples"
+      },
+      {
+       "title": "气候变化适应",
+       "content": "原文 Climate Change Adaptation；会计指标 1 项：RR-FM-450a.1",
+       "titleEn": "Climate Change Adaptation"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB RR-FM Forestry Management 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-3",
+   "title": "燃料电池与工业电池（Fuel Cells & Industrial Batteries）",
+   "groupTitle": "可再生资源与替代能源",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "RR-FC · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "能源管理",
+       "content": "原文 Energy Management；会计指标 12 项：RR-FC-130a.1、RR-FC-320a.1、RR-FC-320a.2、RR-FC-410a.1…",
+       "titleEn": "Energy Management"
+      },
+      {
+       "title": "员工健康与安全",
+       "content": "原文 Workforce Health & Safety；会计指标 11 项：RR-FC-320a.1、RR-FC-320a.2、RR-FC-410a.1、RR-FC-410a.2…",
+       "titleEn": "Workforce Health & Safety"
+      },
+      {
+       "title": "产品能效",
+       "content": "原文 Product Efficiency；会计指标 9 项：RR-FC-410a.1、RR-FC-410a.2、RR-FC-410a.3、RR-FC-410a.4…",
+       "titleEn": "Product Efficiency"
+      },
+      {
+       "title": "产品报废管理",
+       "content": "原文 Product End-of-life Management；会计指标 4 项：RR-FC-410b.1、RR-FC-410b.2、RR-FC-410b.3、RR-FC-440a.1",
+       "titleEn": "Product End-of-life Management"
+      },
+      {
+       "title": "材料采购",
+       "content": "原文 Materials Sourcing；会计指标 1 项：RR-FC-440a.1",
+       "titleEn": "Materials Sourcing"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB RR-FC Fuel Cells & Industrial Batteries 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-4",
+   "title": "纸浆与纸制品（Pulp & Paper Products）",
+   "groupTitle": "可再生资源与替代能源",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "RR-PP · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "温室气体排放",
+       "content": "原文 Greenhouse Gas Emissions；会计指标 8 项：RR-PP-110a.1、RR-PP-110a.2、RR-PP-120a.1、RR-PP-130a.1…",
+       "titleEn": "Greenhouse Gas Emissions"
+      },
+      {
+       "title": "空气质量",
+       "content": "原文 Air Quality；会计指标 6 项：RR-PP-120a.1、RR-PP-130a.1、RR-PP-140a.1、RR-PP-140a.2…",
+       "titleEn": "Air Quality"
+      },
+      {
+       "title": "能源管理",
+       "content": "原文 Energy Management；会计指标 5 项：RR-PP-130a.1、RR-PP-140a.1、RR-PP-140a.2、RR-PP-430a.1…",
+       "titleEn": "Energy Management"
+      },
+      {
+       "title": "水资源管理",
+       "content": "原文 Water Management；会计指标 4 项：RR-PP-140a.1、RR-PP-140a.2、RR-PP-430a.1、RR-PP-430a.2",
+       "titleEn": "Water Management"
+      },
+      {
+       "title": "供应链管理",
+       "content": "原文 Supply Chain Management；会计指标 2 项：RR-PP-430a.1、RR-PP-430a.2",
+       "titleEn": "Supply Chain Management"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB RR-PP Pulp & Paper Products 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-5",
+   "title": "太阳能技术与项目开发商（Solar Technology & Project Developers）",
+   "groupTitle": "可再生资源与替代能源",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "RR-ST · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "制造环节能源管理",
+       "content": "原文 Energy Management in Manufacturing；会计指标 15 项：RR-ST-130a.1、RR-ST-140a.1、RR-ST-140a.2、RR-ST-150a.1…",
+       "titleEn": "Energy Management in Manufacturing"
+      },
+      {
+       "title": "制造环节水资源管理",
+       "content": "原文 Water Management in Manufacturing；会计指标 14 项：RR-ST-140a.1、RR-ST-140a.2、RR-ST-150a.1、RR-ST-150a.2…",
+       "titleEn": "Water Management in Manufacturing"
+      },
+      {
+       "title": "危险废弃物管理",
+       "content": "原文 Hazardous Waste Management；会计指标 12 项：RR-ST-150a.1、RR-ST-150a.2、RR-ST-160a.1、RR-ST-160a.2…",
+       "titleEn": "Hazardous Waste Management"
+      },
+      {
+       "title": "项目开发的生态影响",
+       "content": "原文 Ecological Impacts of Project Development；会计指标 10 项：RR-ST-160a.1、RR-ST-160a.2、RR-ST-410a.1、RR-ST-410a.2…",
+       "titleEn": "Ecological Impacts of Project Development"
+      },
+      {
+       "title": "能源基础设施整合与相关监管",
+       "content": "原文 Management of Energy Infrastructure Integration & Related Regulations；披露主题（指标见原件）",
+       "titleEn": "Management of Energy Infrastructure Integration & Related Regulations"
+      },
+      {
+       "title": "产品报废管理",
+       "content": "原文 Product End-of-life Management；会计指标 6 项：RR-ST-410b.1、RR-ST-410b.2、RR-ST-410b.3、RR-ST-410b.4…",
+       "titleEn": "Product End-of-life Management"
+      },
+      {
+       "title": "材料采购",
+       "content": "原文 Materials Sourcing；会计指标 2 项：RR-ST-440a.1、RR-ST-440a.2",
+       "titleEn": "Materials Sourcing"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB RR-ST Solar Technology & Project Developers 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-6",
+   "title": "风能技术与项目开发商（Wind Technology & Project Developers）",
+   "groupTitle": "可再生资源与替代能源",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "RR-WT · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "员工健康与安全",
+       "content": "原文 Workforce Health & Safety；会计指标 8 项：RR-WT-320a.1、RR-WT-410a.1、RR-WT-410a.2、RR-WT-410a.3…",
+       "titleEn": "Workforce Health & Safety"
+      },
+      {
+       "title": "项目开发的生态影响",
+       "content": "原文 Ecological Impacts of Project Development；会计指标 7 项：RR-WT-410a.1、RR-WT-410a.2、RR-WT-410a.3、RR-WT-440a.1…",
+       "titleEn": "Ecological Impacts of Project Development"
+      },
+      {
+       "title": "材料采购",
+       "content": "原文 Materials Sourcing；会计指标 4 项：RR-WT-440a.1、RR-WT-440b.1、RR-WT-440b.2、RR-WT-440b.3",
+       "titleEn": "Materials Sourcing"
+      },
+      {
+       "title": "材料效率",
+       "content": "原文 Materials Efficiency；会计指标 3 项：RR-WT-440b.1、RR-WT-440b.2、RR-WT-440b.3",
+       "titleEn": "Materials Efficiency"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB RR-WT Wind Technology & Project Developers 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  }
+ ],
+ "relations": {
+  "internal": [],
+  "external": []
+ }
+}

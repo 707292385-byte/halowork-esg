@@ -1,0 +1,928 @@
+{
+ "id": "eco-vitals",
+ "title": "EcoVadis Vitals 方法学",
+ "eyebrow": "公开方法学披露文件",
+ "summary": "EcoVadis Vitals 方法学披露：评级目标与重要性方法、四大主题、0–60 分评分、数据来源与质量、AI 应用、局限性与方法学修订。",
+ "tags": [
+  "EcoVadis",
+  "专项方法学"
+ ],
+ "group": "专项方法学",
+ "status": "",
+ "officialUrl": "https://ecovadis.com/",
+ "sourceNote": "EcoVadis Methodology Disclosure Documents（公开方法学披露文件）；本页为官方文件的结构化整理，请以 EcoVadis 现行文件为准。",
+ "learningLayers": [
+  "original"
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "title": "引言（披露目的）",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "EcoVadis Vitals\n面向公众、评级用户（rating users）与被评级对象（rated items）的方法学披露文件\n\n本披露文件旨在确保符合欧盟第 2024/3005 号法规（关于环境、社会和治理（ESG）评级活动的透明度与完整性）附件三，以及补充第 (EU) 2024/3005 号法规的授权法规的要求。\n\n1. 评级产品披露",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "1.1 重要性的目标与方法",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "Vitals 评级的目标，是评估被评级公司应对其对利益相关方实质性可持续影响的能力。该评级是 EcoVadis 自身的独立意见，可能不同于其他 ESG 评级机构所提供的评估。\n\nVitals 评级被设计为用户将 ESG 因素纳入其采购决策、开展供应链尽职调查的工具。Vitals 评分并非由被评级公司（供应商）主动申请；而是由采购方为评估其供应商而发起。被评级公司（供应商）参与此过程，并同意接受评估。公司始终可以拒绝接受评估。\n\n为评估公司管理体系的质量，EcoVadis 基于影响重要性（impact materiality）方法识别实质性议题（即\"由内而外\"的视角，识别公司运营、产品和服务对环境与社会产生的外部影响）。Vitals 评级不包含财务重要性（financial materiality，即\"由外而内\"的视角），因此不衡量外部 ESG 因素对公司构成的财务风险。\n\n评估所涵盖的具体影响归为 4 个主题：环境（Environment）、劳工与人权（Labor & Human Rights）、商业行为（Ethics）与可持续采购（Sustainable Procurement），它们共同涵盖 15 项具体标准（详见\"1.2 评级范围\"）。",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "1.2 评级范围",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "Vitals 评级是一项综合评级，涵盖四个核心主题：环境（Environment）、劳工与人权（Labor & Human Rights）、商业行为（Ethics）与可持续采购（Sustainable Procurement）。这四个主题涵盖以下可持续议题：",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "numbered": false,
+     "cards": [
+      {
+       "title": "",
+       "content": "",
+       "items": [
+        "环境",
+        "空气污染",
+        "水",
+        "生物多样性",
+        "材料、化学品与废弃物",
+        "劳工与人权",
+        "员工健康与安全",
+        "工作条件",
+        "社会对话",
+        "童工、强迫劳动与人口贩卖",
+        "多元、公平与包容",
+        "外部利益相关方人权",
+        "商业行为",
+        "腐败",
+        "负责任的信息管理",
+        "可持续采购",
+        "供应商环境实践",
+        "供应商社会实践"
+       ]
+      }
+     ],
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "standard",
+     "content_cn": "Vitals 评级范围因行业而异，涵盖上述议题的全部或子集。因此，对于归类为\"制造业（Manufacturing）\"\"批发业（Wholesaler）\"或\"其他及办公服务（Other & Office Services）\"的公司，其评级及相应问卷各不相同。各行业中被视为相关的议题如下表所示：",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "标准",
+       "制造业",
+       "批发业",
+       "其他及办公服务"
+      ],
+      [
+       "空气污染",
+       "X",
+       "X"
+      ],
+      [
+       "水",
+       "X",
+       ""
+      ],
+      [
+       "生物多样性",
+       "X",
+       "X"
+      ],
+      [
+       "材料、化学品与废弃物",
+       "X",
+       "X"
+      ],
+      [
+       "员工健康与安全",
+       "X",
+       "X",
+       "X"
+      ],
+      [
+       "工作条件",
+       "X",
+       "X",
+       "X"
+      ],
+      [
+       "社会对话",
+       "X",
+       "X",
+       "X"
+      ],
+      [
+       "童工、强迫劳动与人口贩卖",
+       "X",
+       "",
+       "X"
+      ],
+      [
+       "多元、公平与包容",
+       "X",
+       "X",
+       "X"
+      ],
+      [
+       "外部利益相关方人权",
+       "X",
+       ""
+      ],
+      [
+       "腐败",
+       "X",
+       "X",
+       "X"
+      ],
+      [
+       "负责任的信息管理",
+       "X",
+       "X",
+       "X"
+      ],
+      [
+       "供应商环境实践",
+       "X",
+       "X",
+       "X"
+      ],
+      [
+       "供应商社会实践",
+       "X",
+       "X",
+       "X"
+      ]
+     ],
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "standard",
+     "content_cn": "上述议题与第 2013/34/EU 号会计准则指令（Accounting Directive，经第 2022/2464 号《企业可持续报告指令》（CSRD）修订，并在《欧洲可持续报告准则》（ESRS）中详述）的主题并不完全对应。但二者存在一定程度的重叠，可以进行比较。\n\n尽管 Vitals 评级确实涵盖环境议题，但其与第 (EU) 2020/852 号法规（《分类法条例》，Taxonomy Regulation）下的分类法对齐百分比并不相关。\n\n每个主题的风险等级均以六级风险等级呈现，范围从\"极低\"到\"极高\"风险，便于各主题之间进行比较，并基于各管理体系指标（management indicator）所获点数而定（详见第 2.3 节\"管理体系指标与评分\"），这些指标用于评估公司在四个主题上管理方法的成熟度。\n\n整体风险等级基于四个主题风险等级的平均值，同样以从\"极低\"到\"极高\"风险的六级风险等级呈现。",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "1.3 评分等级类型",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "Vitals 评级结果以绝对值表示。评分范围为 0 至 60 分，为每个风险等级设定预定义区间，点数越高对应风险等级越低。",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "numbered": false,
+     "cards": [
+      {
+       "title": "",
+       "content": "",
+       "items": [
+        "高风险（High Risk）：0 至 13 分",
+        "中风险（Medium Risk）：14 至 28 分",
+        "低风险（Low Risk）：29 至 60 分"
+       ]
+      }
+     ],
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "standard",
+     "content_cn": "风险等级在单个主题层面计算（环境、劳工与人权、商业行为与可持续采购主题），整体得分（Overall Score）为所有主题的平均值。\nVitals 评级既提供全局综合风险等级，也提供四个主题各自的细分风险等级。有关评分计算方式及 ESG 得分因素权重公式的更多细节，请参阅第 2.3 节（b）。",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "1.4 国际协议的覆盖",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "Vitals 方法学考虑了以下国际协议的目标",
+       "content": "",
+       "items": [
+        "国际劳工组织（ILO）公约：该方法学与公约促进体面劳动、保护工作基本人权、平衡国际竞争环境的目标保持一致。",
+        "《巴塞尔公约》（Basel Convention）：该方法学与公约保护人类健康与环境免受危险废弃物及其他废弃物不利影响的目标保持一致。",
+        "《斯德哥尔摩公约》（Stockholm Convention）：该方法学与公约保护人类健康与环境免受持久性有机污染物（POPs）风险的目标保持一致。但评级不会系统性核查企业是否符合《斯德哥尔摩公约》的淘汰目标。",
+        "《水俣公约》（Minamata Convention）：该方法学与公约保护人类健康与环境免受人为汞及汞化合物排放与释放影响的目标保持一致。但评级不会系统性核查企业是否符合《斯德哥尔摩公约》的淘汰目标。"
+       ],
+       "after": "这些公约影响了环境（Environment）与劳工与人权（Labor & Human Rights）主题的结构与议题覆盖，公司的管理体系根据其与这些目标的一致性进行评估。\n尽管会询问被评级公司是否设有碳减排目标，Vitals 方法学并未具体提及《巴黎协定》（Paris Agreement）的目标与宗旨。"
+      }
+     ],
+     "numbered": false,
+     "cols": "1",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "2.1 方法学概述",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "Vitals 方法学一贯适用于所有符合条件的实体，并会根据公司概况（尤其是所在行业）进行调整。Vitals 评级方法学的最新版本为 V2.0，自 2025 年 1 月起适用。方法学的任何变更都将通过电子邮件告知。\n为以最高质量和诚信交付 Vitals 评级，EcoVadis 设计了一套方法学治理框架，确保我们的方法学遵循以下核心原则：",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "严谨（Rigorous）",
+       "content": "我们的方法学通过严谨的流程制定，包括研究、影响评估以及对拟议变更的公开咨询，以确保该框架能够捕捉复杂的可持续风险，并准确反映被评级实体的可持续表现。",
+       "items": []
+      },
+      {
+       "title": "系统化（Systematic）",
+       "content": "我们采用结构化、可重复的方法学框架，确保每个实体都按照一套与其特定背景相一致的、统一的原则和要求进行评估。这种系统化的方法消除了临时性的主观判断，并确保方法学为被评级实体之间的比较提供稳定的基础。",
+       "items": []
+      },
+      {
+       "title": "独立（Independent）",
+       "content": "我们方法学的制定与审批由一个在结构和职能上均独立于商业与销售活动的内部职能负责。这确保评级框架的设计完全由分析诚信驱动，不受外部业务压力影响。",
+       "items": []
+      },
+      {
+       "title": "可论证（Capable of justification）",
+       "content": "该方法学建立在清晰、基于证据的论证基础之上，明确各可持续议题的具体权重与相关性。框架的每个组成部分均有文档记录以便追溯，确保底层理论假设在技术审查下经得起推敲。",
+       "items": []
+      },
+      {
+       "title": "跨期可比（Comparable over time）",
+       "content": "我们的方法学旨在通过长期保持一致的评估标准来提供稳定的基准。通过确保框架保持稳定，我们使评级用户能够准确比较年度同比表现。",
+       "items": []
+      },
+      {
+       "title": "透明（Transparent）",
+       "content": "为符合欧盟 ESG 评级法规设定的透明度标准，我们就方法学范围、分级体系、关键假设与模型、数据来源与流程及其固有局限性提供全面的公开披露。",
+       "items": []
+      }
+     ],
+     "title": "方法学治理原则",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "评估资格",
+       "content": "该方法学允许对企业实体进行评估。要获得 Vitals 评级资格，实体必须具有法定实体名称。法定实体名称是指公司在运营所在国合法注册并开展业务所用的名称。\n\n以下组织和运营结构及项目不具备评估资格：企业集团（指提供多种业务各异的部门的集团）、无任何法定实体名称的业务部门或分部、产品名称与商业品牌、非政府组织、国有或政府组织、无任何运营子公司的控股公司，以及合作社。",
+       "items": []
+      },
+      {
+       "title": "有效期与时间范围",
+       "content": "Vitals 评级方法学是向后看（backward-looking）的，因为它主要评估过往表现与历史数据。该方法学通常分析最多 8 年的历史数据，其默认有效期为管理……（原文在此处截断）",
+       "items": []
+      }
+     ],
+     "cols": "2",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "2.2 方法学假设与模型",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "Vitals 评级基于以下假设：",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "拥有规范化管理体系的公司更有能力预防并应对不利影响",
+       "content": "Vitals 评级假设，实施规范化管理体系的公司更有能力预防并应对对地球与社会的不利影响。因此，评分方法学会对实质性可持续议题上政策规范化及取得认证给予奖励。提供规范化政策与证书的公司会获得更多点数，并达到更低的可持续风险等级。",
+       "items": []
+      },
+      {
+       "title": "缺乏文件证据即意味着缺乏管理方法",
+       "content": "若被评级公司无法提供规范化的管理体系证据（如政策与证书），Vitals 评级将此视为管理体系未有效实施的迹象，并表明该公司可能未做好充分准备来应对实质性可持续议题。缺乏规范化证据会导致更高的风险评分。",
+       "items": []
+      }
+     ],
+     "cols": "2",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "2.3 管理体系指标与评分",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "",
+       "content": "Vitals 评级方法学认为，有效的可持续管理体系应具备以下特征：制定政策、落实行动，并取得其管理方法的外审认证。该方法学考量以下管理体系指标（management system indicators）：",
+       "items": [
+        "政策（Policy）：该指标评估公司缓解可持续影响的目标与承诺。内部价值声明与目标使公司能够为其活动建立框架，并为达成可持续目标奠定长期问责基础。",
+        "措施（Measures）：该指标涵盖公司为确保其可持续政策与目标得到有效落实所实施的行动。",
+        "认证（Certifications）：该指标指确认公司符合国际可持续标准的有效认证。由独立且获得认可的机构颁发有效证书，可证明管理体系的高质量。"
+       ]
+      },
+      {
+       "title": "",
+       "content": "四个主题（环境、劳工与人权、商业行为与可持续采购）各自的得分，由被评级公司在 Vitals 问卷三大问题类别中所获总点数决定。",
+       "items": [
+        "政策（Policies）类问题最多计 15 分，并要求提交配套政策文件作为证据。",
+        "措施（Measures）类问题同样最多计 15 分，但问题为声明式，无需提交文件证据。",
+        "认证（Certifications）类问题最多计 30 分，并要求提交配套认证文件作为证据。"
+       ],
+       "after": "公司基于其声明及所提交文件证据的核验，最高可获得 60 分。若某一具体问题或类别被认为与被评级公司的特定行业无关，则该被评级公司在该部分获得满分。这确保最终得分只真实反映与其实际业务运营相关的环境与社会影响的表现。\n相应的主题层面风险与特定分数区间挂钩：\n2. 低（Low）：29 分\n3. 中低（Medium Low）：15–28 分\n4. 中高（Medium High）：14 分\n5. 高（High）：1–13 分\n6. 极高（Very High）：0 分\nVitals 整体风险等级基于四个主题得分的平均值确定。\n已接受过 EcoVadis 可持续评级（Sustainability Rating）评估的公司，将自动获得其 Vitals 评级结果。此转换无需单独的 Vitals 评级流程。EcoVadis 通过映射可持续评级中的既有发现，来确定特定管理体系要素的存在与否，从而实现转换。这些映射后的发现随后套用与标准 Vitals 方法学相同的评分逻辑，以计算主题层面及整体的 Vitals 风险。"
+      }
+     ],
+     "title": "基于管理体系指标的整体与主题风险等级",
+     "cols": "1",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "standard",
+     "content_cn": "Vitals 区分六个反映被评级公司管理体系成熟度的风险等级：",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "E、S 与 G 得分",
+       "content": "鉴于四个 Vitals 主题与 E、S、G 主题并非完全对应，为让关注 ESG 因素的用户获得可见性，方法学基于以下公式从主题风险等级中推导出额外的 E、S、G 得分：\n\nE 得分 =（2 × Vitals 环境风险 + Vitals 可持续采购风险）/ 3。\nS 得分 =（2 × Vitals 劳工与人权风险 + Vitals 可持续采购风险）/ 3。\nG 得分 = Vitals 商业行为风险。",
+       "items": []
+      }
+     ],
+     "cols": "2",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "极低（Very Low）：表明成熟可持续管理体系，在大多数或全部主题上均有卓越实践与认证证据。",
+       "content": "",
+       "items": []
+      },
+      {
+       "title": "低（Low）：表明稳健可持续管理体系，具备明确政策、具体行动，并在若干主题上有认证证据。",
+       "content": "",
+       "items": []
+      },
+      {
+       "title": "中低（Medium Low）：表明令人满意的可持续管理体系，在部分主题上有政策，且实际行动覆盖大部分议题。",
+       "content": "",
+       "items": []
+      },
+      {
+       "title": "中高（Medium High）：表明基础性的可持续管理体系，包含具体行动，但在多数主题上缺乏既定政策与认证。",
+       "content": "",
+       "items": []
+      },
+      {
+       "title": "高（High）：表明在政策、行动与认证方面存在显著缺口的可持续管理体系。",
+       "content": "",
+       "items": []
+      },
+      {
+       "title": "极高（Very High）：表明高风险，其特征是存在重大缺陷或完全缺乏结构化管理体系。",
+       "content": "",
+       "items": []
+      }
+     ],
+     "title": "分级体系",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "2.4 行业分类",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "Vitals 评级以联合国《所有经济活动的国际标准行业分类》（ISIC）第 4 修订版为基础，对被评级公司的经济活动进行分类。\n\n该官方完整文件可在联合国统计司（United Nations Statistic Division）网站上获取。",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "2.5 数据来源",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "Vitals 评级使用多种类型的数据来源。",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "EcoVadis 用于确定可持续议题重要性的数据",
+       "content": "EcoVadis 使用基于数据的框架，根据公司所在行业来确定可持续议题的重要性（Materiality）。\n行业的重要性评估基于定性研究开展，使用的来源广泛，包括国际组织、公共机构、非政府组织、智库、学术界和科学媒体的各类文章、分析、报告与政策文件等不同利益相关方提供的资料。所有来源均在 EcoVadis 平台上的行业风险概况（Industry Risk profiles）中披露。",
+       "items": []
+      },
+      {
+       "title": "被评级公司为接受评级而向 EcoVadis 提供的数据",
+       "content": "被评级公司需提供政策与证书，以证明其已实施稳健的管理体系来应对实质性可持续议题。这些文件可以是公开或非公开文件。证书本质上由第三方在独立核查管理体系稳健性后颁发，而政策通常不经鉴证。\n\n若可提供，被评级公司可提交第 2013/34/EU 号指令（《会计准则指令》，Accounting Directive）所要求的可持续声明，或根据第 (EU) 2019/2088 号法规（《可持续金融披露法规》，SFDR）或第 (EU) 2020/852 号法规（《分类法条例》，Taxonomy Regulation）披露的信息。\n\nVitals 评级不要求公司分享其转型计划相关信息。",
+       "items": []
+      },
+      {
+       "title": "来自 EcoVadis 可持续评级的数据",
+       "content": "已完成可持续评级（Sustainability Rating）评估的公司，其评估结果将自动转换为 Vitals 评级结果（参见第 2.3 节\"管理体系指标与评分\"）。因此，这些被评级公司无需填写 Vitals 问卷或提交任何支持性文件。\n\n在某些情况下，已完成可持续评级评估的公司可能会被邀请向其作为 Vitals 客户的采购方分享结果。若评级评估足够新近，通过同意分享其结果，这些结果将被转换为 Vitals 评级结果（参见第 2.3 节\"管理体系指标与评分\"）。因此，这些被评级公司无需填写 Vitals 问卷或提交任何支持性文件。",
+       "items": []
+      }
+     ],
+     "cols": "1",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "title": "2.6 数据处理流程",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "Vitals 评级采用精简的数据流程，运行在 EcoVadis 提供的安全、有序的数字平台上。该流程包括：",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "数据收集",
+       "content": "数据直接来自被评级公司自身。在缺乏数据时，Vitals 评级不使用任何估算或行业平均值来生成输入。某一议题的数据缺失会被计入评估，并影响最终评分。",
+       "items": []
+      },
+      {
+       "title": "数据处理",
+       "content": "分析被评级公司所分享文件证据的过程包括若干自动化步骤。首先，每份文件会自动进行资格判定，以确保其符合正式资格标准（详见第 2.7 节\"数据质量\"）。此后，EcoVadis 利用基于 AI 的内容审查，确认其与公司在问卷中的声明一致。数据获批后，该信息会根据既定的评分方法学自动评分（详见第 2.3 节\"管理体系指标与评分\"）。",
+       "items": []
+      },
+      {
+       "title": "数据输出",
+       "content": "评级结果显示在平台上，包括一个整体风险等级，以及四个主题（环境、劳工与人权、商业行为与可持续采购）各自的独立主题风险等级。",
+       "items": []
+      },
+      {
+       "title": "数据存储与历史数据更新及修订 · 每次评估所用数据均保留在系统中以备追溯",
+       "content": "用于 Vitals 评级的数据仅在进行以更新结果为目的的重新评估时更新。 只有当被评级公司决定续期其评级时，才会进行重新评估。重新评估会生成带新发布日期的新结果，从而可追踪更新数据的收集时间：被评级公司有机会在重新评估过程中更新、替换或提交额外的新的文件。在此阶段还会核查所收集文件的有效期，以确保评级仅考虑最新信息。适用以下有效期：",
+       "items": [
+        "政策：8 年有效期",
+        "证书：适用特定有效期"
+       ],
+       "after": "超出相关有效期的资料不再被视为与 Vitals 评级相关，也不会影响最终评分。"
+      }
+     ],
+     "cols": "2",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "2.7 数据质量",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "EcoVadis 采用稳健的多层方法来确保其评估过程的质量与诚信。这些控制措施贯穿整个评估过程。EcoVadis 拥有通过 ISO 9001:2015 标准认证的质量管理体系。该体系包含一份正式的质量方针与质量手册，记录所有流程及其相互作用。\n\nVitals 评级主要依赖被评级公司自身提供的数据或其声明，以确保高水平的数据质量。尽管如此，EcoVadis 还实施了额外的数据质量控制。这些措施在每次评估与重新评估中系统化地应用，包括：",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "文件资格标准 · 被评级公司提供的所有文件必须符合特定正式标准才具备评估资格。文件须满足以下标准",
+       "content": "",
+       "items": [
+        "规范化（formalized，即正式、既有，并完全融入公司管理体系）",
+        "完整（complete，即完全披露以便分析其内容）",
+        "可信（credible，即清晰可辨识为属于该公司）",
+        "注明日期（dated，即包含发布或复核日期）",
+        "符合可接受的格式与大小（即采用 .pdf、.docx、.xlsx、.jpg 或 .png 格式，且小于 30 MB）",
+        "机器可读（machine-readable，即包含数字文本，而非扫描图像或照片）。"
+       ],
+       "after": "不符合这些标准的文件不被视为评级目的的有效证据。"
+      },
+      {
+       "title": "强调提供第三方核验信息",
+       "content": "Vitals 评级所用的数据并非系统性地接受第三方鉴证。然而，EcoVadis 主动鼓励被评级公司分享经过核验的优质文件。诸如由第三方颁发、确认符合公认标准的证书等数据来源，是被评为\"极低\"风险等级公司所不可或缺的。",
+       "items": []
+      }
+     ],
+     "cols": "2",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "title": "2.8 评估间隙期间新信息的监测",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "在两次 Vitals 评估之间，不考虑任何新信息。与被评级公司相关的新信息仅在重新评估期间予以考虑。",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "title": "2.9 与被评级公司的互动",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "在 Vitals 评级背景下，由 EcoVadis 发起的与被评级公司的互动发生在两个阶段：评估流程开始前，以及评级结果发布后。公司可随时通过专属支持渠道联系 EcoVadis。",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "评估前与被评级公司的互动",
+       "content": "EcoVadis 在评估前通过电子邮件与被评级公司互动，以确保其在 EcoVadis 平台注册、收到问卷，并能够提交答复及支持性证据。",
+       "items": []
+      },
+      {
+       "title": "评估后与被评级公司的互动",
+       "content": "被评级公司会收到通知，享有 2 个工作日的宽限期以审阅并提交任何事实性错误。宽限期结束后，Vitals 评分将交付给采购方。任何公司均可随时通过 EcoVadis 专属页面查看其评分并提交事实性错误主张。\n\n结果发布后，被评级公司可通过专属投诉管理渠道提出问题、表达关切或分享补充信息。\n\n在 Vitals 评级背景下，与被评级公司的互动为远程（offsite）形式，因为评估流程旨在从被评级公司收集数据，而无需任何现场审查或拜访。",
+       "items": []
+      }
+     ],
+     "cols": "2",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "title": "2.10 科学基础",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "",
+       "content": "Vitals 评级方法学与若干国际可持续标准保持一致，这些标准本身建立在科学研究、实证证据和数十年的多边共识之上。这些标准与框架包括：",
+       "items": [
+        "ISO 26000《社会责任指南》标准",
+        "全球报告倡议组织（GRI）与《欧洲可持续报告准则》（ESRS）标准",
+        "联合国全球契约（UNGC）十项原则",
+        "国际劳工组织（ILO）公约（包括关于职业安全与健康、工资与工作时间、社会对话、结社自由与集体谈判、童工与强迫劳动、机会与待遇平等方面的公约）"
+       ],
+       "after": "全部 15 项可持续标准均在 ISO 26000 标准、GRI 标准以及联合国可持续发展目标（SDGs）的内容中得到完整映射与引用。"
+      }
+     ],
+     "numbered": false,
+     "cols": "1",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "title": "2.11 基于 AI 工具的使用",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "EcoVadis 利用机器学习技术协助交付 Vitals 评级。EcoVadis 以其内部《AI 使用政策》为框架，以负责任的方式设计、实施和部署 AI 解决方案，该政策涵盖问责、透明、人的尊严、人的掌控、安全、公平、多元与包容、环境与社会福祉，以及对受保护数据与个人数据的处理规则和对知识产权的保护。基于 AI 的处理在遵守数据保护与 AI 专项法律的前提下进行，确保公平、透明与安全。",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "评级流程中的 AI 使用",
+       "content": "Vitals 问卷利用 AI 分析与核验公司所提供文件中的数据，自动识别关键元数据，如实体名称、签发日期、文件类型，以及所涉及的具体可持续议题。随后，AI 技术对检索到的信息进行分析，以确定其与公司在 Vitals 问卷中声明的一致性。",
+       "items": []
+      },
+      {
+       "title": "基于 AI 工具的局限性",
+       "content": "与任何技术一样，EcoVadis 使用的基于 AI 的工具有时可能缺乏完美数据处理所需的特定情境分析，这有可能导致错误的通过或拒绝。EcoVadis 持续致力于改进我们的 AI 工具，以确保尽可能低的误差空间。",
+       "items": []
+      }
+     ],
+     "cols": "2",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "title": "3.1 方法学局限性",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "Vitals 评级方法学存在以下局限性：",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "财务重要性（Financial materiality）",
+       "content": "Vitals 评级不包含财务重要性（Financial materiality）。因此，它不能用于评估 ESG 因素对被评级公司财务表现的影响。",
+       "items": []
+      },
+      {
+       "title": "可持续议题覆盖有限",
+       "content": "EcoVadis Vitals 提供对公司管理体系的聚焦评估。其范围是有意受限的，仅聚焦于选定的可持续议题，而将其他议题（例如与产品使用及报废相关的议题）排除在外。同样，对管理质量的评估仅限于关键政策、行动与认证，忽略了报告等其他重要管理方面。如需更全面的评估，EcoVadis 提供可持续评级（Sustainability Ratings），其对公司管理体系的审查要详尽得多。",
+       "items": []
+      }
+     ],
+     "cols": "2",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "title": "3.2 数据来源局限性",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "Vitals 所利用的数据来源存在以下局限性：",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "所用数据的可得性与一致性",
+       "content": "被评级公司的评分主要基于管理体系文件形式的证据。若被评级公司未将其管理体系文件规范化，EcoVadis 无法获取此类数据。尽管缺乏书面证据可能仅表明在记录实践方面存在缺口，而并非被评级公司缺乏行动，但 Vitals 评级要求此类文件必须存在并可提供。\n\n此外，Vitals 评级可能受到自我报告缺口的影响。为使问卷声明获得采信，文件证据必须正确关联到相应的问卷声明。因此，即使被评级实体已将其管理体系文件规范化并能够提供证据，若其未正确关联到问卷声明，其中包含的信息在评级过程中也将不被计入。\n\n在极少数情况下，数据的可得性可能受到被评级公司保密顾虑的影响。尽管 EcoVadis 是获得 ISO 27001 认证的实体，并建立了稳健的信息安全管理体系以保护被评级公司的数据与文件，但部分公司仍不愿披露敏感或专有信息。在此类情况下，即便数据在理论上可得，对其的访问仍受到限制。",
+       "items": []
+      },
+      {
+       "title": "信息的完整性、及时性与准确性",
+       "content": "Vitals 评级部分依赖被评级公司的声明，而这些声明无需提交任何文件证据。尽管 EcoVadis 鼓励公司真实、善意地填写问卷，但在这种情况下，所声明的信息仍可能存在不准确甚至完全错误的情况。",
+       "items": []
+      },
+      {
+       "title": "假设、替代参考点、数据估算、预设统计或算法系统或模型的使用",
+       "content": "Vitals 评级不使用任何分数推算、统计模型、算法系统或任何其他估计最终得分的手段。",
+       "items": []
+      }
+     ],
+     "cols": "1",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "title": "3.3 应对数据来源局限性的措施",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "为应对 Vitals 评级中数据来源的局限性，EcoVadis 实施了一系列措施与流程，旨在将相关风险降至最低。这些包括：",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "透明沟通要求与方法学",
+       "content": "为确保被评级公司充分了解并能够参与评级流程，EcoVadis 创建了庞大的公开可用支持文件与说明数据库。其目的是便利评级流程、解释各项要求，并能力建设被评级公司，使其能在所提供的框架内真实展现其可持续管理体系的质量。",
+       "items": []
+      },
+      {
+       "title": "文件质量核查",
+       "content": "所有公司提供的文件均经过系统化的核验流程以确保真实性。这包括将证据中列出的实体名称与注册的公司档案进行交叉比对，以防止提交伪造或第三方的文件。",
+       "items": []
+      }
+     ],
+     "cols": "2",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "title": "4 方法学修订",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "Vitals 方法学的修订遵循《方法学修订程序》中列出的步骤。\n\n方法学的制定与应用独立于一切政治、经济或其他外部影响，由一个专门的方法学团队领导，该团队负责方法学开发的优先级排序、研究与执行。方法学团队独立于商业职能，由方法学负责人（Head of Methodology）管理，并向首席评级官（Chief Ratings Officer）汇报。\n\na) 方法学修订程序\n\n方法学修订流程分为六个阶段。对于未被归类为\"高影响\"的方法学变更，部分阶段为可选，但在相关时仍可考虑。",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "启动（Initiation）",
+       "content": "方法学团队中的方法学负责人识别修订需求，并在季度规划（Quarterly Planning）期间由方法学负责人批准。随后，方法学负责人起草一份项目章程，详述项目的描述、目的、理由、目标、范围、团队与风险，采用研究或实施模板之一。必要时，可先启动专门的方法学研究阶段，以在实施前调查并论证正式修订的必要性。",
+       "items": []
+      },
+      {
+       "title": "方法学修订提案（Methodology Revision Proposal）",
+       "content": "方法学负责人将修订提案正式化，包括理由、研究发现与拟议的具体变更。该提案与项目指导委员会一起审核与讨论，以确保严谨性、一致性以及与市场和监管需求的契合。指导委员会由相关方法学团队成员组成，必要时可吸纳其他部门（如产品与技术、市场、一线）的代表。项目经理整合指导委员会的反馈，相应调整提案。",
+       "items": []
+      },
+      {
+       "title": "影响评估（Impact Assessment）",
+       "content": "对当前得分或风险等级分布的潜在影响进行量化评估。",
+       "items": []
+      },
+      {
+       "title": "利益相关方咨询（若为高影响）（Stakeholder Consultation）",
+       "content": "若变更被确定为高影响，则开展正式的利益相关方咨询。EcoVadis 直接邀请有代表性的评级用户、被评级实体与外部利益相关方参与，以确保反馈回路具有代表性。",
+       "items": []
+      },
+      {
+       "title": "道德与合规团队的方法学监督审查（Methodology Oversight Review）",
+       "content": "道德与合规（Ethics & Compliance）团队作为方法学监督职责的一部分，对最终的方法学修订提案进行独立审查。该机构负责识别潜在问题、提出疑问或要求进一步澄清。若任何被标注的问题仍未解决，道德与合规团队将事项上报至 ESGR 治理委员会（ESGR Governance Council）进行最终仲裁与决策。",
+       "items": []
+      },
+      {
+       "title": "批准与实施（Approval & Implementation）",
+       "content": "最终的方法学修订提案由方法学负责人对常规变更予以批准，由首席评级官对高影响变更予以批准，并正式实施。方法学变更在季度方法学变更沟通中告知评级用户与被评级实体。方法学披露文件相应更新。\n\n所有方法学均需接受每年一次的强制性内部有效性审查，以确保其持续适用。方法学修订通过季度方法学变更沟通告知评级用户与被评级实体。",
+       "items": []
+      }
+     ],
+     "cols": "2",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "title": "5 组织披露",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "为确保全面的透明度并完全符合欧洲 ESG 评级法规标准，本方法学文件发布于 EcoVadis 官网上专用于监管披露的页面：https://ecovadis.com/trust-center/esma/。\n\n该页面在专门板块中包含全部所需的组织披露：所有权结构（Ownership structure）、商业模式与定价（Business Model & Pricing）、利益冲突（Conflict of Interest），以及投诉管理与外部利益相关方合理关切（Complaint management & External stakeholder reasoned concern）：https://ecovadis.com/trust-center/esma/?active-tab=organisational-disclosures",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "title": "6 法律声明",
+   "groupTitle": "方法学正文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "Vitals 由 Ecovadis SAS 发布，总部位于 43 avenue de la Grande armée, 75116 Paris，是一家在法国注册的私人持有的简化股份有限公司（Société à Actions Simplifiée），商业与公司注册号为 497 842 914 - R.C.S. Paris。\n\n本文件符合适用于 EcoVadis SAS 的披露要求，依据为欧洲议会和理事会 2024 年 11 月 27 日关于环境、社会和治理（ESG）评级活动透明度与完整性的第 (EU) 2024/3005 号法规（\"该法规\"），特别是该法规中关于向 ESG 评级用户、被评级对象（rated items）及被评级对象发行人进行披露的第 23 条与第 24 条，以及 2025 年 10 月 15 日适用的监管技术标准（Regulatory Technical Standards）。\n\n版权：未经 EcoVadis 事先书面许可，本文件的任何部分不得以任何形式或方式复制、修改或分发。\n\n无担保：本文件仅用于提供信息之目的，EcoVadis 不保证其中信息、内容、文本与图形的准确性、可靠性、完整性，并可在不预先通知的情况下更改。\n\n责任限制：对于因使用本出版物中明确或隐含包含的任何意见或信息而引起的任何直接、间接、特殊、偶然或后果性损害，EcoVadis 或其子公司概不负责。\n\n版权所有 © 2026 EcoVadis SAS（法国巴黎）\n保留所有权利",
+     "source": "EcoVadis Vitals 方法学（官方公开方法学披露文件）",
+     "provenance": "official",
+     "learningLayer": "original"
+    }
+   ]
+  }
+ ],
+ "relations": {
+  "internal": [],
+  "external": []
+ }
+}

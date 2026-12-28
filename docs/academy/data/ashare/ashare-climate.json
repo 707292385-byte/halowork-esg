@@ -1,0 +1,1513 @@
+{
+ "id": "ashare-climate",
+ "title": "应对气候变化",
+ "eyebrow": "第一节 应对气候变化",
+ "summary": "梳理气候影响、风险和机遇、情景分析、排放核算与转型计划。",
+ "tags": [
+  "环境"
+ ],
+ "sourceNote": "沪、深、北三所官方指引及编制指南；按交易所与版本分别引用。 本页为 AI 整理的解析内容，请以官方现行文件为准。；实践案例依据上海证券交易所《沪市出海企业ESG管理实践案例集》（2026年11月）整理，案例内容为案例集原文转录，未作删改。",
+ "officialUrl": "http://www.sse.com.cn/lawandrules/guide/stock/zbxxpljg/ssgszljg/c/c_20250117_10770284.shtml",
+ "sections": [
+  {
+   "id": "source-1",
+   "title": "第二十条",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "第20条披露主体应当积极通过改进工艺、升级生产设备、优化能源结构、提高生产能效、研发和提供绿色产品与服务、改进和强化管理等措施，实现绿色低碳发展，支持美丽中国建设。",
+     "clause": "第二十条",
+     "source": "上交所指引第14号 · 第二十条",
+     "contentKind": "official_original",
+     "language": "zh",
+     "sourceScope": "selected_exchange",
+     "learningLayer": "original",
+     "provenance": "official",
+     "exchangeVariants": [
+      {
+       "exchange": "SSE",
+       "exchangeName": "上海证券交易所",
+       "article": 20,
+       "content": "披露主体应当积极通过改进工艺、升级生产设备、优化能源结构、提高生产能效、研发和提供绿色产品与服务、改进和强化管理等措施，实现绿色低碳发展，支持美丽中国建设。",
+       "sourceUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/10779150/files/428e7f14e15e4b42ae71a5bb01647460.docx",
+       "sourceId": "SSE-RULE-CURRENT-CN-MORE-03",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        10,
+        10
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "A disclosing entity shall actively pursue green and low-carbon growth and support the building of a beautiful China through such means as improving the processes, upgrading the production equipment, optimizing the energy mix, raising energy efficiency in production activities, developing and offering green products and services, and improving and strengthening management.",
+        "sourceUrl": "https://english.sse.com.cn/start/sserules/stocks/listing/c/10753175/files/7e4ff1b670c9477784d7e2c765f074e9.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         8,
+         8
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "SZSE",
+       "exchangeName": "深圳证券交易所",
+       "article": 20,
+       "content": "披露主体应当积极通过改进工艺、升级生产设备、优化能源结构、提高生产能效、研发和提供绿色产品与服务、改进和强化管理等措施，实现绿色低碳发展，支持美丽中国建设。",
+       "sourceUrl": "http://docs.static.szse.cn/www/lawrules/rule/stock/W020240412665980274720.docx",
+       "sourceId": "SZSE-RULE-CN-MORE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        9,
+        10
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "A disclosing entity shall actively pursue green and low-carbon growth and support the building of a Beautiful China through such means as improving the processes, upgrading the production equipment, optimizing the energy mix, raising energy efficiency in production activities, developing and offering green products and services, and improving and strengthening management.",
+        "sourceUrl": "https://www.szse.cn/English/rules/siteRule/P020240412667555851701.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         7,
+         7
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "BSE",
+       "exchangeName": "北京证券交易所",
+       "article": 20,
+       "content": "披露主体应当积极通过改进工艺、升级生产设备、优化能源结构、提高生产能效、研发和提供绿色产品与服务、改进和强化管理等措施，实现绿色低碳发展，支持美丽中国建设。",
+       "sourceUrl": "https://www.bse.cn/uploads/6/file/public/202504/20250428110517_i0wq3no0b8.pdf",
+       "sourceId": "BSE-RULE-CURRENT-FILE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        10,
+        10
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": null,
+       "englishBindingNote": "存在历史官方英文，但不能作为当前中文版本的逐段对应英文。"
+      }
+     ],
+     "content": "A disclosing entity shall actively pursue green and low-carbon growth and support the building of a beautiful China through such means as improving the processes, upgrading the production equipment, optimizing the energy mix, raising energy efficiency in production activities, developing and offering green products and services, and improving and strengthening management."
+    }
+   ]
+  },
+  {
+   "id": "source-2",
+   "title": "第二十一条",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "第21条披露主体除按照本指引第二章的规定披露应对气候变化相关治理，战略，影响、风险和机遇管理，指标与目标等内容外，还应当按照本节规定披露应对气候变化的相关信息。",
+     "clause": "第二十一条",
+     "source": "上交所指引第14号 · 第二十一条",
+     "contentKind": "official_original",
+     "language": "zh",
+     "sourceScope": "selected_exchange",
+     "learningLayer": "original",
+     "provenance": "official",
+     "exchangeVariants": [
+      {
+       "exchange": "SSE",
+       "exchangeName": "上海证券交易所",
+       "article": 21,
+       "content": "披露主体除按照本指引第二章的规定披露应对气候变化相关治理，战略，影响、风险和机遇管理，指标与目标等内容外，还应当按照本节规定披露应对气候变化的相关信息。",
+       "sourceUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/10779150/files/428e7f14e15e4b42ae71a5bb01647460.docx",
+       "sourceId": "SSE-RULE-CURRENT-CN-MORE-03",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        10,
+        10
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "Aside from disclosing governance related to climate change tackling; strategies; impacts, risks, and opportunities management; indicators; and targets in accordance with Chapter II of these Guidelines, a disclosing entity shall also provide information on its climate response as required by this Section.",
+        "sourceUrl": "https://english.sse.com.cn/start/sserules/stocks/listing/c/10753175/files/7e4ff1b670c9477784d7e2c765f074e9.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         8,
+         8
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "SZSE",
+       "exchangeName": "深圳证券交易所",
+       "article": 21,
+       "content": "披露主体除按照本指引第二章的规定披露应对气候变化相关治理，战略，影响、风险和机遇管理，指标与目标等内容外，还应当按照本节规定披露应对气候变化的相关信息。",
+       "sourceUrl": "http://docs.static.szse.cn/www/lawrules/rule/stock/W020240412665980274720.docx",
+       "sourceId": "SZSE-RULE-CN-MORE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        10,
+        10
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "Aside from disclosing climate response governance; strategies; impacts, risks, and opportunities management; indicators; and targets in accordance with information on its climate response as required by this Section.",
+        "sourceUrl": "https://www.szse.cn/English/rules/siteRule/P020240412667555851701.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         8,
+         8
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "BSE",
+       "exchangeName": "北京证券交易所",
+       "article": 21,
+       "content": "披露主体除按照本指引第二章的规定披露应对气候变化相关治理，战略，影响、风险和机遇管理，指标与目标等内容外，还应当按照本节规定披露应对气候变化的相关信息。",
+       "sourceUrl": "https://www.bse.cn/uploads/6/file/public/202504/20250428110517_i0wq3no0b8.pdf",
+       "sourceId": "BSE-RULE-CURRENT-FILE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        10,
+        10
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": null,
+       "englishBindingNote": "存在历史官方英文，但不能作为当前中文版本的逐段对应英文。"
+      }
+     ],
+     "content": "Aside from disclosing governance related to climate change tackling; strategies; impacts, risks, and opportunities management; indicators; and targets in accordance with Chapter II of these Guidelines, a disclosing entity shall also provide information on its climate response as required by this Section."
+    }
+   ]
+  },
+  {
+   "id": "source-3",
+   "title": "气候适应性评估",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "第22条披露主体应当结合所识别的气候相关风险和机遇，评估公司的战略、商业模式等对气候变化的适应性，并披露下列事项：",
+     "clause": "第二十二条",
+     "source": "上交所指引第14号 · 第二十二条",
+     "contentKind": "official_original",
+     "language": "zh",
+     "sourceScope": "selected_exchange",
+     "learningLayer": "original",
+     "provenance": "official",
+     "exchangeVariants": [
+      {
+       "exchange": "SSE",
+       "exchangeName": "上海证券交易所",
+       "article": 22,
+       "content": "披露主体应当结合所识别的气候相关风险和机遇，评估公司的战略、商业模式等对气候变化的适应性，并披露下列事项：\n\n（一）公司关于气候变化对其战略和商业模式影响的评估情况，以及应对相关影响的方法；\n\n（二）公司在评估其气候适应性时考虑的重大不确定性因素；\n\n（三）公司在短期、中期和长期内为适应气候变化调整其战略和商业模式的能力。\n\n本所鼓励有条件的披露主体采用情景分析等方式进行气候适应性评估，并披露情景分析关键假设、分析过程等。",
+       "sourceUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/10779150/files/428e7f14e15e4b42ae71a5bb01647460.docx",
+       "sourceId": "SSE-RULE-CURRENT-CN-MORE-03",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        10,
+        10
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "A disclosing entity shall, in the context of the climate risks and opportunities it has identified, assess the extent to which its strategies, business models, and other similar aspects are adapted to climate change, and disclose:\n\n(1) Its assessment of how climate change impacts its strategies and business models, as well as how it responds to these impacts;\n\n(2) Significant uncertainties it has considered when assessing its climate adaptation; and\n\n(3) Its capacity to adjust its strategies and business models over the short, medium, and long term to adapt to climate change. The Exchange encourages those disclosing entities that are able to assess its climate adaptation through scenario analysis, and disclose the key assumptions and the procedures of such scenario analysis.",
+        "sourceUrl": "https://english.sse.com.cn/start/sserules/stocks/listing/c/10753175/files/7e4ff1b670c9477784d7e2c765f074e9.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         8,
+         9
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "SZSE",
+       "exchangeName": "深圳证券交易所",
+       "article": 22,
+       "content": "披露主体应当结合所识别的气候相关风险和机遇，评估公司的战略、商业模式等对气候变化的适应性，并披露下列事项：\n\n（一）公司关于气候变化对其战略和商业模式影响的评估情况，以及应对相关影响的方法；\n\n（二）公司在评估其气候适应性时考虑的重大不确定性因素；\n\n（三）公司在短期、中期和长期内为适应气候变化调整其战略和商业模式的能力。\n\n本所鼓励有条件的披露主体采用情景分析等方式进行气候适应性评估，并披露情景分析关键假设、分析过程等。",
+       "sourceUrl": "http://docs.static.szse.cn/www/lawrules/rule/stock/W020240412665980274720.docx",
+       "sourceId": "SZSE-RULE-CN-MORE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        10,
+        10
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "A disclosing entity shall, in the context of the climate risks and opportunities it has identified, assess the extent to which its strategies, business models, and other aspects are adapted to climate change, and disclose:\n\n(1) Its assessment of how climate change impacts its strategies and business models, as well as how it responds to these impacts;\n\n(2) Significant uncertainties it has considered when assessing its climate adaptation; and\n\n(3) Its capacity to adjust its strategies and business models over the short, medium, and long term to adapt to climate change. The Exchange encourages those disclosing entities that are able to assess its climate adaptation through scenario analysis, and disclose the key assumptions and the procedures of such scenario analysis.",
+        "sourceUrl": "https://www.szse.cn/English/rules/siteRule/P020240412667555851701.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         8,
+         8
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "BSE",
+       "exchangeName": "北京证券交易所",
+       "article": 22,
+       "content": "披露主体应当结合所识别的气候相关风险和机遇，评估公司的战略、商业模式等对气候变化的适应性，并披露下列事项：\n\n（一）公司关于气候变化对其战略和商业模式影响的评估情况，以及应对相关影响的方法；\n\n（二）公司在评估其气候适应性时考虑的重大不确定性因素；\n\n（三）公司在短期、中期和长期内为适应气候变化调整其战略和商业模式的能力。\n\n本所鼓励有条件的披露主体采用情景分析等方式进行气候适应性评估，并披露情景分析关键假设、分析过程等。",
+       "sourceUrl": "https://www.bse.cn/uploads/6/file/public/202504/20250428110517_i0wq3no0b8.pdf",
+       "sourceId": "BSE-RULE-CURRENT-FILE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        10,
+        10
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": null,
+       "englishBindingNote": "存在历史官方英文，但不能作为当前中文版本的逐段对应英文。"
+      }
+     ],
+     "content": "A disclosing entity shall, in the context of the climate risks and opportunities it has identified, assess the extent to which its strategies, business models, and other similar aspects are adapted to climate change, and disclose:\n\n(1) Its assessment of how climate change impacts its strategies and business models, as well as how it responds to these impacts;\n\n(2) Significant uncertainties it has considered when assessing its climate adaptation; and\n\n(3) Its capacity to adjust its strategies and business models over the short, medium, and long term to adapt to climate change. The Exchange encourages those disclosing entities that are able to assess its climate adaptation through scenario analysis, and disclose the key assumptions and the procedures of such scenario analysis."
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "公司关于气候变化对其战略和商业模式影响的评估情况，以及应对相关影响的方法；",
+       "content": "",
+       "items": []
+      },
+      {
+       "title": "公司在评估其气候适应性时考虑的重大不确定性因素；",
+       "content": "",
+       "items": []
+      },
+      {
+       "title": "公司在短期、中期和长期内为适应气候变化调整其战略和商业模式的能力。",
+       "content": "本所鼓励有条件的披露主体采用情景分析等方式进行气候适应性评估，并披露情景分析关键假设、分析过程等。",
+       "items": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "source-4",
+   "title": "转型计划与措施",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "第23条披露主体应当披露为应对气候相关风险和机遇的转型计划、措施及其进展，包括但不限于下列内容：",
+     "clause": "第二十三条",
+     "source": "上交所指引第14号 · 第二十三条",
+     "contentKind": "official_original",
+     "language": "zh",
+     "sourceScope": "selected_exchange",
+     "learningLayer": "original",
+     "provenance": "official",
+     "exchangeVariants": [
+      {
+       "exchange": "SSE",
+       "exchangeName": "上海证券交易所",
+       "article": 23,
+       "content": "披露主体应当披露为应对气候相关风险和机遇的转型计划、措施及其进展，包括但不限于下列内容：\n\n（一）公司为应对气候相关风险和机遇而对当前和未来战略、商业模式和资源分配进行调整的情况；\n\n（二）公司已经或者计划为直接或间接应对气候相关风险和机遇所采取的改进生产工艺、更新设备等措施；\n\n（三）公司为应对气候相关风险和机遇所制定的转型计划，及制定该计划所依赖的基本假设；\n\n（四）公司为实施转型计划提供的资源；\n\n（五）公司实施转型计划的进展情况。",
+       "sourceUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/10779150/files/428e7f14e15e4b42ae71a5bb01647460.docx",
+       "sourceId": "SSE-RULE-CURRENT-CN-MORE-03",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        11,
+        11
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "A disclosing entity shall disclose its transition plans, actions, and progress in responding to climate risks and opportunities, including but not limited to:\n\n(1) Adjustments made in the company’s current and future strategies, business models, and resource allocation to respond to climate risks and opportunities;\n\n(2) Actions taken or planned by the company to update the production processes and equipment to directly or indirectly tackle climate risks and opportunities;\n\n(3) The transition plan created by the company to address climate risks and opportunities and the fundamental assumptions underpinning the plan;\n\n(4) The resources allocated by the company to execute the transition plan; and\n\n(5) The progress in executing the company’s transition plan.",
+        "sourceUrl": "https://english.sse.com.cn/start/sserules/stocks/listing/c/10753175/files/7e4ff1b670c9477784d7e2c765f074e9.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         9,
+         9
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "SZSE",
+       "exchangeName": "深圳证券交易所",
+       "article": 23,
+       "content": "披露主体应当披露为应对气候相关风险和机遇的转型计划、措施及其进展，包括但不限于下列内容：\n\n（一）公司为应对气候相关风险和机遇而对当前和未来战略、商业模式和资源分配进行调整的情况；\n\n（二）公司已经或者计划为直接或间接应对气候相关风险和机遇所采取的改进生产工艺、更新设备等措施；\n\n（三）公司为应对气候相关风险和机遇所制定的转型计划，及制定该计划所依赖的基本假设；\n\n（四）公司为实施转型计划提供的资源；\n\n（五）公司实施转型计划的进展情况。",
+       "sourceUrl": "http://docs.static.szse.cn/www/lawrules/rule/stock/W020240412665980274720.docx",
+       "sourceId": "SZSE-RULE-CN-MORE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        10,
+        11
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "A disclosing entity shall disclose its transition plans, actions, and progress in responding to climate risks and opportunities, including but not limited to:\n\n(1) Adjustments made in the company’s current and future strategies, business models, and resource allocation to respond to climate risks and opportunities;\n\n(2) Actions taken or planned by the company to update the production processes and equipment to directly or indirectly address climate risks and opportunities;\n\n(3) The transition plan created by the company to address climate risks and opportunities and the fundamental assumptions underpinning the plan;\n\n(4) The resources allocated by the company to execute the transition plan; and\n\n(5) The progress in executing the company’s transition plan.",
+        "sourceUrl": "https://www.szse.cn/English/rules/siteRule/P020240412667555851701.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         8,
+         8
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "BSE",
+       "exchangeName": "北京证券交易所",
+       "article": 23,
+       "content": "披露主体应当披露为应对气候相关风险和机遇的转型计划、措施及其进展，包括但不限于下列内容：\n\n（一）公司为应对气候相关风险和机遇而对当前和未来战略、商业模式和资源分配进行调整的情况；\n\n（二）公司已经或者计划为直接或间接应对气候相关风险和机遇所采取的改进生产工艺、更新设备等措施；\n\n（三）公司为应对气候相关风险和机遇所制定的转型计划，及制定该计划所依赖的基本假设；\n\n（四）公司为实施转型计划提供的资源；\n\n（五）公司实施转型计划的进展情况。",
+       "sourceUrl": "https://www.bse.cn/uploads/6/file/public/202504/20250428110517_i0wq3no0b8.pdf",
+       "sourceId": "BSE-RULE-CURRENT-FILE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        11,
+        11
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": null,
+       "englishBindingNote": "存在历史官方英文，但不能作为当前中文版本的逐段对应英文。"
+      }
+     ],
+     "content": "A disclosing entity shall disclose its transition plans, actions, and progress in responding to climate risks and opportunities, including but not limited to:\n\n(1) Adjustments made in the company’s current and future strategies, business models, and resource allocation to respond to climate risks and opportunities;\n\n(2) Actions taken or planned by the company to update the production processes and equipment to directly or indirectly tackle climate risks and opportunities;\n\n(3) The transition plan created by the company to address climate risks and opportunities and the fundamental assumptions underpinning the plan;\n\n(4) The resources allocated by the company to execute the transition plan; and\n\n(5) The progress in executing the company’s transition plan."
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "公司为应对气候相关风险和机遇而对当前和未来战略、商业模式和资源分配进行调整的情况；",
+       "content": "",
+       "items": []
+      },
+      {
+       "title": "公司已经或者计划为直接或间接应对气候相关风险和机遇所采取的改进生产工艺、更新设备等措施；",
+       "content": "",
+       "items": []
+      },
+      {
+       "title": "公司为应对气候相关风险和机遇所制定的转型计划，及制定该计划所依赖的基本假设；",
+       "content": "",
+       "items": []
+      },
+      {
+       "title": "公司为实施转型计划提供的资源；",
+       "content": "",
+       "items": []
+      },
+      {
+       "title": "公司实施转型计划的进展情况。",
+       "content": "",
+       "items": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "source-5",
+   "title": "温室气体排放核算与披露",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "第24条披露主体应当核算并披露报告期内的温室气体排放总量，并将不同温室气体排放量换算成二氧化碳当量公吨数。披露主体应当披露温室气体范围1排放量、范围2排放量，鼓励有条件的披露主体披露温室气体范围3排放量。\n\n披露主体涉及使用碳信用额度的，应当披露所使用的碳信用额度的来源与数量。披露主体参与碳排放权交易的，应当披露报告期内是否完成清缴以及是否存在被有关部门要求整改或立案调查的情形。\n\n本所鼓励有条件的披露主体聘请第三方机构对公司温室气体排放等数据进行核查或鉴证。",
+     "clause": "第二十四条",
+     "source": "上交所指引第14号 · 第二十四条",
+     "contentKind": "official_original",
+     "language": "zh",
+     "sourceScope": "selected_exchange",
+     "learningLayer": "original",
+     "provenance": "official",
+     "exchangeVariants": [
+      {
+       "exchange": "SSE",
+       "exchangeName": "上海证券交易所",
+       "article": 24,
+       "content": "披露主体应当核算并披露报告期内的温室气体排放总量，并将不同温室气体排放量换算成二氧化碳当量公吨数。披露主体应当披露温室气体范围1排放量、范围2排放量，鼓励有条件的披露主体披露温室气体范围3排放量。\n\n披露主体涉及使用碳信用额度的，应当披露所使用的碳信用额度的来源与数量。披露主体参与碳排放权交易的，应当披露报告期内是否完成清缴以及是否存在被有关部门要求整改或立案调查的情形。\n\n本所鼓励有条件的披露主体聘请第三方机构对公司温室气体排放等数据进行核查或鉴证。",
+       "sourceUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/10779150/files/428e7f14e15e4b42ae71a5bb01647460.docx",
+       "sourceId": "SSE-RULE-CURRENT-CN-MORE-03",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        11,
+        11
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "A disclosing entity shall calculate and disclose its total GHG emissions in the reporting period, and convert different GHG emissions into metric tons of carbon dioxide equivalent. The disclosing entity shall disclose Scope 1 and Scope 2 emissions and, if able, is encouraged to disclose Scope 3 emissions. Any disclosing entity that uses carbon credits shall disclose the source and amount of the carbon credits it uses. Any disclosing entity that participates in carbon emissions trading shall disclose whether it has completed settlement and whether it has been ordered to take corrective actions or is formally investigated by a government agency within the reporting period. The Exchange encourages those disclosing entities that are able to engage a third party to audit or provide assurance on the GHG emissions data and other relevant figures.",
+        "sourceUrl": "https://english.sse.com.cn/start/sserules/stocks/listing/c/10753175/files/7e4ff1b670c9477784d7e2c765f074e9.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         9,
+         9
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "SZSE",
+       "exchangeName": "深圳证券交易所",
+       "article": 24,
+       "content": "披露主体应当核算并披露报告期内的温室气体排放总量，并将不同温室气体排放量换算成二氧化碳当量公吨数。披露主体应当披露温室气体范围1排放量、范围2排放量，鼓励有条件的披露主体披露温室气体范围3排放量。\n\n披露主体涉及使用碳信用额度的，应当披露所使用的碳信用额度的来源与数量。披露主体参与碳排放权交易的，应当披露报告期内是否完成清缴以及是否存在被有关部门要求整改或立案调查的情形。\n\n本所鼓励有条件的披露主体聘请第三方机构对公司温室气体排放等数据进行核查或鉴证。",
+       "sourceUrl": "http://docs.static.szse.cn/www/lawrules/rule/stock/W020240412665980274720.docx",
+       "sourceId": "SZSE-RULE-CN-MORE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        11,
+        11
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "A disclosing entity shall calculate and disclose its total GHG emissions in the reporting period, and convert various GHG emissions into metric tons of carbon dioxide equivalent. The disclosing entity shall disclose Scope 1 and Scope 2 emissions and, if able, Scope 3 emissions as encouraged. Any disclosing entity that uses carbon credits shall disclose the source and amount of the carbon credits it uses. Any disclosing entity that participates in carbon emissions trading shall disclose whether it has completed settlement and whether it has been ordered to take corrective actions or is formally investigated by a government agency within the reporting period. The Exchange encourages those disclosing entities that are able to engage a third party to audit or provide assurance on the GHG emissions data and other relevant figures.",
+        "sourceUrl": "https://www.szse.cn/English/rules/siteRule/P020240412667555851701.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         8,
+         9
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "BSE",
+       "exchangeName": "北京证券交易所",
+       "article": 24,
+       "content": "披露主体应当核算并披露报告期内的温室气体排放总量，并将不同温室气体排放量换算成二氧化碳当量公吨数。披露主体应当披露温室气体范围1排放量、范围2排放量，鼓励有条件的披露主体披露温室气体范围3排放量。\n\n披露主体涉及使用碳信用额度的，应当披露所使用的碳信用额度的来源与数量。披露主体参与碳排放权交易的，应当披露报告期内是否完成清缴以及是否存在被有关部门要求整改或立案调查的情形。\n\n本所鼓励有条件的披露主体聘请第三方机构对公司温室气体排放等数据进行核查或鉴证。",
+       "sourceUrl": "https://www.bse.cn/uploads/6/file/public/202504/20250428110517_i0wq3no0b8.pdf",
+       "sourceId": "BSE-RULE-CURRENT-FILE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        11,
+        11
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": null,
+       "englishBindingNote": "存在历史官方英文，但不能作为当前中文版本的逐段对应英文。"
+      }
+     ],
+     "content": "A disclosing entity shall calculate and disclose its total GHG emissions in the reporting period, and convert different GHG emissions into metric tons of carbon dioxide equivalent. The disclosing entity shall disclose Scope 1 and Scope 2 emissions and, if able, is encouraged to disclose Scope 3 emissions. Any disclosing entity that uses carbon credits shall disclose the source and amount of the carbon credits it uses. Any disclosing entity that participates in carbon emissions trading shall disclose whether it has completed settlement and whether it has been ordered to take corrective actions or is formally investigated by a government agency within the reporting period. The Exchange encourages those disclosing entities that are able to engage a third party to audit or provide assurance on the GHG emissions data and other relevant figures."
+    }
+   ]
+  },
+  {
+   "id": "source-6",
+   "title": "本议题补充条文",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "为提高温室气体排放透明度和可比性，本所鼓励披露主体按照下列分类提供不同范围温室气体排放情况：",
+     "clause": "第25条、第26条、第27条、第28条",
+     "contentKind": "official_original",
+     "learningLayer": "original",
+     "provenance": "official",
+     "exchangeVariants": [
+      {
+       "exchange": "SSE",
+       "exchangeName": "上海证券交易所",
+       "article": 25,
+       "content": "为提高温室气体排放透明度和可比性，本所鼓励披露主体按照下列分类提供不同范围温室气体排放情况：\n\n（一）业务单位或设施；\n\n（二）国家或地区；\n\n（三）来源类型（燃烧、加工、电力、供暖、制冷和蒸汽等）。",
+       "sourceUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/10779150/files/428e7f14e15e4b42ae71a5bb01647460.docx",
+       "sourceId": "SSE-RULE-CURRENT-CN-MORE-03",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        11,
+        12
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "To enhance the transparency and comparability of GHG emissions data, a disclosing entity is encouraged to provide GHG emissions details at each scope level according to the following categories:\n\n(1) Operational units or facilities;\n\n(2) Countries or regions; and\n\n(3) Type of source (e.g., combustion, processing, electricity, heating, cooling, and steam).",
+        "sourceUrl": "https://english.sse.com.cn/start/sserules/stocks/listing/c/10753175/files/7e4ff1b670c9477784d7e2c765f074e9.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         9,
+         10
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "SSE",
+       "exchangeName": "上海证券交易所",
+       "article": 26,
+       "content": "披露主体应当披露核算温室气体排放量所依据的标准、方法、假设或计算工具，并说明排放量的合并方法（如股权比例、财务控制、运营控制等）。报告期内核算标准、方法、假设等发生变化的，应当说明原因并披露具体影响。",
+       "sourceUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/10779150/files/428e7f14e15e4b42ae71a5bb01647460.docx",
+       "sourceId": "SSE-RULE-CURRENT-CN-MORE-03",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        12,
+        12
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "A disclosing entity shall disclose the standards, methods, assumptions, or calculation tools used for GHG emissions accounting and state how emissions data are consolidated (such as by equity share proportion or financial and operating control). If there is a change to the accounting standards, methods, or assumptions in the reporting period, the disclosing entity shall state the reasons and specific impacts of these changes.",
+        "sourceUrl": "https://english.sse.com.cn/start/sserules/stocks/listing/c/10753175/files/7e4ff1b670c9477784d7e2c765f074e9.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         10,
+         10
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "SSE",
+       "exchangeName": "上海证券交易所",
+       "article": 27,
+       "content": "披露主体应当披露温室气体减排实践的相关信息，包括参与各项减排机制的情况、减排目标、减排措施（如管理措施、资金投入、技术开发等）及其成效等。\n\n披露主体应当按照不同温室气体排放范围分类披露因重新设计生产流程、改造设备、改进工艺、更换燃料等减排措施直接减少的温室气体排放量，并换算成二氧化碳当量公吨数，披露主体可以按照不同减排措施分别披露减排情况。\n\n披露主体应当披露其在全国温室气体自愿减排项目和核证自愿减排量（CCER）的登记与交易情况、参与其他减排机制的项目和减排量登记与交易情况等内容（如有）。",
+       "sourceUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/10779150/files/428e7f14e15e4b42ae71a5bb01647460.docx",
+       "sourceId": "SSE-RULE-CURRENT-CN-MORE-03",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        12,
+        12
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "A disclosing entity shall disclose information on GHG emissions reduction practices, including its participation in the various emissions reduction initiatives, emissions reduction targets and measures (e.g., management strategies, funding, development of technologies), and the outcomes. The disclosing entity shall disclose, for each scope level, the amount of GHG emissions directly reduced by such emissions reduction measures as redesigning production procedures, updating equipment, improving manufacturing processes, and switching fuels, and convert the data into metric tons of carbon dioxide equivalent. Emissions reductions may be disclosed by each measure used to achieve the reduction. The disclosing entity shall disclose its registration and trading activities in relation to the national projects for voluntary GHG emissions reduction and the China Certified Emission Reduction (CCER), as well as its registration and trading of any other emissions reduction initiatives and emissions savings.",
+        "sourceUrl": "https://english.sse.com.cn/start/sserules/stocks/listing/c/10753175/files/7e4ff1b670c9477784d7e2c765f074e9.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         10,
+         10
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "SSE",
+       "exchangeName": "上海证券交易所",
+       "article": 28,
+       "content": "披露主体披露有利于减少碳排放、实现碳中和的新技术、新产品、新服务以及相关研发进展的，应当客观、审慎地披露相关工艺技术形成的产品或服务的具体情况、相关业务的研发投入及进度、已取得的审批或认证、已具备的规模化生产能力、已取得的订单情况等，鼓励说明对披露主体当期及未来财务状况和经营成果的影响，以及可能存在的不确定性和风险等。",
+       "sourceUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/10779150/files/428e7f14e15e4b42ae71a5bb01647460.docx",
+       "sourceId": "SSE-RULE-CURRENT-CN-MORE-03",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        12,
+        13
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "Any disclosing entity that discloses new technologies, products, and services that contribute to decarbonization and carbon neutrality and the related R&D progress shall provide an objective and prudent account of the specifics of the technologies or services developed based on the relevant processes and technologies, the R&D investment and progress in the relevant businesses, approvals or certifications it has obtained, its mass production capacity, and its existing orders, among other information. The disclosing entity is encouraged to describe the impacts thereof on its current period’s and future financial positions and operating results, as well as the possible uncertainties and risks.",
+        "sourceUrl": "https://english.sse.com.cn/start/sserules/stocks/listing/c/10753175/files/7e4ff1b670c9477784d7e2c765f074e9.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         10,
+         10
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "SZSE",
+       "exchangeName": "深圳证券交易所",
+       "article": 25,
+       "content": "为提高温室气体排放透明度和可比性，本所鼓励披露主体按照下列分类提供不同范围温室气体排放情况：\n\n（一）业务单位或设施；\n\n（二）国家或地区；\n\n（三）来源类型（燃烧、加工、电力、供暖、制冷和蒸汽等）。",
+       "sourceUrl": "http://docs.static.szse.cn/www/lawrules/rule/stock/W020240412665980274720.docx",
+       "sourceId": "SZSE-RULE-CN-MORE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        11,
+        11
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "To enhance the transparency and comparability of GHG emissions data, the Exchange encourages the disclosing entity to provide GHG emissions details at each scope level according to the following categories:\n\n(1) Operational units or facilities;\n\n(2) Countries or regions; and\n\n(3) Type of source (e.g., combustion, processing, electricity, heating, cooling, and steam).",
+        "sourceUrl": "https://www.szse.cn/English/rules/siteRule/P020240412667555851701.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         9,
+         9
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "SZSE",
+       "exchangeName": "深圳证券交易所",
+       "article": 26,
+       "content": "披露主体应当披露核算温室气体排放量所依据的标准、方法、假设或计算工具，并说明排放量的合并方法（如股权比例、财务控制、运营控制等）。报告期内核算标准、方法、假设等发生变化的，应当说明原因并披露具体影响。",
+       "sourceUrl": "http://docs.static.szse.cn/www/lawrules/rule/stock/W020240412665980274720.docx",
+       "sourceId": "SZSE-RULE-CN-MORE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        11,
+        12
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "A disclosing entity shall disclose the standards, methods, assumptions, or calculation tools used for GHG emissions accounting and state how emissions data are consolidated (such as by shareholding percentage, financial control, and operational control). If there is a change to the accounting standards, methods, or assumptions in the reporting period, the disclosing entity shall state the reasons and specific impacts of these changes.",
+        "sourceUrl": "https://www.szse.cn/English/rules/siteRule/P020240412667555851701.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         9,
+         9
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "SZSE",
+       "exchangeName": "深圳证券交易所",
+       "article": 27,
+       "content": "披露主体应当披露温室气体减排实践的相关信息，包括参与各项减排机制的情况、减排目标、减排措施（如管理措施、资金投入、技术开发等）及其成效等。\n\n披露主体应当按照不同温室气体排放范围分类披露因重新设计生产流程、改造设备、改进工艺、更换燃料等减排措施直接减少的温室气体排放量，并换算成二氧化碳当量公吨数，披露主体可以按照不同减排措施分别披露减排情况。\n\n披露主体应当披露其在全国温室气体自愿减排项目和核证自愿减排量（CCER）的登记与交易情况、参与其他减排机制的项目和减排量登记与交易情况等内容（如有）。",
+       "sourceUrl": "http://docs.static.szse.cn/www/lawrules/rule/stock/W020240412665980274720.docx",
+       "sourceId": "SZSE-RULE-CN-MORE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        12,
+        12
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "A disclosing entity shall disclose its GHG emissions reduction practices, including its participation in the various emissions reduction initiatives, emissions reduction targets and measures (e.g., management strategies, funding, development of technologies), and the outcomes. The disclosing entity shall disclose, for each scope level, the amount of GHG emissions directly reduced by such emissions reduction measures as redesigning production procedures, updating equipment, improving manufacturing processes, and switching fuels, and convert the data into metric tons of carbon dioxide equivalent. Emissions reductions may be disclosed by each measure used to achieve the reduction. The disclosing entity shall disclose its registration and trading activities in relation to the national projects for voluntary GHG emissions reduction and the China Certified Emission Reduction (CCER), as well as its registration and trading of any other emissions reduction initiatives and emissions savings.",
+        "sourceUrl": "https://www.szse.cn/English/rules/siteRule/P020240412667555851701.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         9,
+         9
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "SZSE",
+       "exchangeName": "深圳证券交易所",
+       "article": 28,
+       "content": "披露主体披露有利于减少碳排放、实现碳中和的新技术、新产品、新服务以及相关研发进展的，应当客观、审慎地披露相关工艺技术形成的产品或服务的具体情况、相关业务的研发投入及进度、已取得的审批或认证、已具备的规模化生产能力、已取得的订单情况等，鼓励说明对披露主体当期及未来财务状况和经营成果的影响，以及可能存在的不确定性和风险等。",
+       "sourceUrl": "http://docs.static.szse.cn/www/lawrules/rule/stock/W020240412665980274720.docx",
+       "sourceId": "SZSE-RULE-CN-MORE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        12,
+        12
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": {
+        "content": "Any disclosing entity that discloses new technologies, products, and services that contribute to decarbonization, carbon neutrality, and the related R&D progress shall provide an objective and prudent account of the specifics of the technologies or services developed based on the relevant processes and technologies, the R&D investment and progress in the relevant businesses, approvals or certifications it has obtained, mass production capacity it has established, and its existing orders, among other information. The disclosing entity is encouraged to describe the impacts thereof on its current period’s and future financial positions and operational outcomes, as well as the possible uncertainties and risks.",
+        "sourceUrl": "https://www.szse.cn/English/rules/siteRule/P020240412667555851701.pdf",
+        "sourceVersion": "2024-04-12",
+        "pages": [
+         9,
+         10
+        ]
+       },
+       "englishBindingNote": ""
+      },
+      {
+       "exchange": "BSE",
+       "exchangeName": "北京证券交易所",
+       "article": 25,
+       "content": "为提高温室气体排放透明度和可比性，本所鼓励披露主体按照下列分类提供不同范围温室气体排放情况：\n\n（一）业务单位或设施；\n\n（二）国家或地区；\n\n（三）来源类型（燃烧、加工、电力、供暖、制冷和蒸汽等）。",
+       "sourceUrl": "https://www.bse.cn/uploads/6/file/public/202504/20250428110517_i0wq3no0b8.pdf",
+       "sourceId": "BSE-RULE-CURRENT-FILE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        11,
+        12
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": null,
+       "englishBindingNote": "存在历史官方英文，但不能作为当前中文版本的逐段对应英文。"
+      },
+      {
+       "exchange": "BSE",
+       "exchangeName": "北京证券交易所",
+       "article": 26,
+       "content": "披露主体应当披露核算温室气体排放量所依据的标准、方法、假设或计算工具，并说明排放量的合并方法（如股权比例、财务控制、运营控制等）。报告期内核算标准、方法、假设等发生变化的，应当说明原因并披露具体影响。",
+       "sourceUrl": "https://www.bse.cn/uploads/6/file/public/202504/20250428110517_i0wq3no0b8.pdf",
+       "sourceId": "BSE-RULE-CURRENT-FILE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        12,
+        12
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": null,
+       "englishBindingNote": "存在历史官方英文，但不能作为当前中文版本的逐段对应英文。"
+      },
+      {
+       "exchange": "BSE",
+       "exchangeName": "北京证券交易所",
+       "article": 27,
+       "content": "披露主体应当披露温室气体减排实践的相关信息，包括参与各项减排机制的情况、减排目标、减排措施（如管理措施、资金投入、技术开发等）及其成效等。\n\n披露主体应当按照不同温室气体排放范围分类披露因重新设计生产流程、改造设备、改进工艺、更换燃料等减排措施直接减少的温室气体排放量，并换算成二氧化碳当量公吨数，披露主体可以按照不同减排措施分别披露减排情况。\n\n披露主体应当披露其在全国温室气体自愿减排项目和核证自愿减排量（CCER）的登记与交易情况、参与其他减排机制的项目和减排量登记与交易情况等内容（如有）。",
+       "sourceUrl": "https://www.bse.cn/uploads/6/file/public/202504/20250428110517_i0wq3no0b8.pdf",
+       "sourceId": "BSE-RULE-CURRENT-FILE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        12,
+        12
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": null,
+       "englishBindingNote": "存在历史官方英文，但不能作为当前中文版本的逐段对应英文。"
+      },
+      {
+       "exchange": "BSE",
+       "exchangeName": "北京证券交易所",
+       "article": 28,
+       "content": "披露主体披露有利于减少碳排放、实现碳中和的新技术、新产品、新服务以及相关研发进展的，应当客观、审慎地披露相关工艺技术形成的产品或服务的具体情况、相关业务的研发投入及进度、已取得的审批或认证、已具备的规模化生产能力、已取得的订单情况等，鼓励说明对披露主体当期及未来财务状况和经营成果的影响，以及可能存在的不确定性和风险等。",
+       "sourceUrl": "https://www.bse.cn/uploads/6/file/public/202504/20250428110517_i0wq3no0b8.pdf",
+       "sourceId": "BSE-RULE-CURRENT-FILE-01",
+       "sourceVersion": "2024-04-12",
+       "pages": [
+        12,
+        13
+       ],
+       "comparisonNote": "本条三所正文一致，切换可查看各所来源与版本。",
+       "comparisonStatus": "identical",
+       "officialEnglish": null,
+       "englishBindingNote": "存在历史官方英文，但不能作为当前中文版本的逐段对应英文。"
+      }
+     ],
+     "content": "To enhance the transparency and comparability of GHG emissions data, a disclosing entity is encouraged to provide GHG emissions details at each scope level according to the following categories:\n\n(1) Operational units or facilities;\n\n(2) Countries or regions; and\n\n(3) Type of source (e.g., combustion, processing, electricity, heating, cooling, and steam)."
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "业务单位或设施；",
+       "content": "",
+       "items": []
+      },
+      {
+       "title": "国家或地区；",
+       "content": "",
+       "items": []
+      },
+      {
+       "title": "来源类型（燃烧、加工、电力、供暖、制冷和蒸汽等）。",
+       "content": "披露主体应当披露核算温室气体排放量所依据的标准、方法、假设或计算工具，并说明排放量的合并方法（如股权比例、财务控制、运营控制等）。报告期内核算标准、方法、假设等发生变化的，应当说明原因并披露具体影响。\n\n披露主体应当披露温室气体减排实践的相关信息，包括参与各项减排机制的情况、减排目标、减排措施（如管理措施、资金投入、技术开发等）及其成效等。\n\n披露主体应当按照不同温室气体排放范围分类披露因重新设计生产流程、改造设备、改进工艺、更换燃料等减排措施直接减少的温室气体排放量，并换算成二氧化碳当量公吨数，披露主体可以按照不同减排措施分别披露减排情况。\n\n披露主体应当披露其在全国温室气体自愿减排项目和核证自愿减排量（CCER）的登记与交易情况、参与其他减排机制的项目和减排量登记与交易情况等内容（如有）。\n\n披露主体披露有利于减少碳排放、实现碳中和的新技术、新产品、新服务以及相关研发进展的，应当客观、审慎地披露相关工艺技术形成的产品或服务的具体情况、相关业务的研发投入及进度、已取得的审批或认证、已具备的规模化生产能力、已取得的订单情况等，鼓励说明对披露主体当期及未来财务状况和经营成果的影响，以及可能存在的不确定性和风险等。",
+       "items": []
+      }
+     ],
+     "cols": "1"
+    }
+   ]
+  },
+  {
+   "id": "source-7",
+   "title": "影响重要性评估",
+   "learningLayer": "guide",
+   "blocks": [
+    {
+     "type": "official_guide",
+     "guideId": "guide-climate-18",
+     "title": "影响重要性评估",
+     "learningLayer": "guide",
+     "contentKind": "official_guide_original",
+     "source": "上海证券交易所《第二号 应对气候变化》原文摘录",
+     "content": "上海证券交易所《第二号 应对气候变化》原文摘录\n\n第一章气候相关影响重要性评估\n\n本指南的重要性评估流程旨在为披露主体提供工作参考，进一步帮助披露主体理解气候相关影响、风险和机遇。\n\n一、气候相关影响\n\n披露主体在应对气候变化议题方面的表现可能对经济、社会和环境产生影响（气候相关影响）。气候相关影响可能来自公司的商业模式、业务运营、发展战略、融资方式以及价值链等活动。气候相关影响可能是实际的或潜在的，可能是正面的或负面的。\n\n气候相关影响可以具体化为对社会因素、经济趋势、技术因素、政策法律等维度产生影响，进而对利益相关方产生影响。\n\n二、气候相关影响重要性评估流程\n\n披露主体可以通过以下四个步骤评估其气候相关表现对经济、环境和社会的影响以及评估气候相关影响重要性。\n\n步骤一：了解与气候相关的公司活动和业务关系背景\n\n公司可以首先了解与气候相关的内部活动和业务关系、外部客观环境以及主要受影响利益相关方，以全面了解相关背景。\n\n表1：了解与气候相关的公司活动及业务关系考虑因素\n\n步骤二：分析气候相关影响的方式\n\n披露主体可以从气候相关的公司活动和业务关系背景中，识别对经济、环境和社会产生的影响，进而分析对利益相关方产生的影响。\n\n影响方式的分析要素包括：业务活动，包括商业模式、业务运营、发展战略、融资方式及价值链等；气候相关表现；对经济、环境和社会的影响；对利益相关方的影响等。\n\n在分析对经济、环境和社会的影响时，披露主体可以通过引入社会因素、经济趋势、技术因素、政策法规、自然生态等具体要素框架，进一步分析和细化对利益相关方的影响。\n\n披露主体需要广泛收集开展上述分析所需的内部数据和外部信息，更多类型的数据有助于全面分析气候相关表现，进而分析对经济、环境和社会的影响。\n\n步骤三：气候相关影响的评估与确认\n\n披露主体应当结合自身所处行业和经营业务的特点等情况，识别公司在应对气候变化议题方面的表现是否对经济、环境和社会产生重大影响。\n\n评估影响重要性的方法包括定量分析和定性分析，需要公司与利益相关方沟通或咨询相关专家。影响重要性评估的关键环节包括：分析影响重要性评估因素、利益相关方与专家的参与、设置判定影响重要性的阈值等（具体影响重要性评估要点详见《第一号总体要求与披露框架》指南）。\n\n步骤四：气候相关影响的报告\n\n在完成气候相关影响重要性评估后，披露主体应基于整体可持续发展相关议题的重要性评估情况，报告该评估流程及其结果（具体要点详见《第一号总体要求与披露框架》指南）。\n\n完整图表、公式见官方原件：https://www.sse.com.cn/lawandrules/guide/documents/c/10770289/files/b20b7e46ef00426398e4bc1b2aa15cc3.docx",
+     "fallbackSourceExchange": "SSE",
+     "provenance": "official_guidance",
+     "content_cn": "上海证券交易所《第二号 应对气候变化》原文摘录\n\n第一章气候相关影响重要性评估\n\n本指南的重要性评估流程旨在为披露主体提供工作参考，进一步帮助披露主体理解气候相关影响、风险和机遇。\n\n一、气候相关影响\n\n披露主体在应对气候变化议题方面的表现可能对经济、社会和环境产生影响（气候相关影响）。气候相关影响可能来自公司的商业模式、业务运营、发展战略、融资方式以及价值链等活动。气候相关影响可能是实际的或潜在的，可能是正面的或负面的。\n\n气候相关影响可以具体化为对社会因素、经济趋势、技术因素、政策法律等维度产生影响，进而对利益相关方产生影响。\n\n二、气候相关影响重要性评估流程\n\n披露主体可以通过以下四个步骤评估其气候相关表现对经济、环境和社会的影响以及评估气候相关影响重要性。\n\n步骤一：了解与气候相关的公司活动和业务关系背景\n\n公司可以首先了解与气候相关的内部活动和业务关系、外部客观环境以及主要受影响利益相关方，以全面了解相关背景。\n\n表1：了解与气候相关的公司活动及业务关系考虑因素\n\n步骤二：分析气候相关影响的方式\n\n披露主体可以从气候相关的公司活动和业务关系背景中，识别对经济、环境和社会产生的影响，进而分析对利益相关方产生的影响。\n\n影响方式的分析要素包括：业务活动，包括商业模式、业务运营、发展战略、融资方式及价值链等；气候相关表现；对经济、环境和社会的影响；对利益相关方的影响等。\n\n在分析对经济、环境和社会的影响时，披露主体可以通过引入社会因素、经济趋势、技术因素、政策法规、自然生态等具体要素框架，进一步分析和细化对利益相关方的影响。\n\n披露主体需要广泛收集开展上述分析所需的内部数据和外部信息，更多类型的数据有助于全面分析气候相关表现，进而分析对经济、环境和社会的影响。\n\n步骤三：气候相关影响的评估与确认\n\n披露主体应当结合自身所处行业和经营业务的特点等情况，识别公司在应对气候变化议题方面的表现是否对经济、环境和社会产生重大影响。\n\n评估影响重要性的方法包括定量分析和定性分析，需要公司与利益相关方沟通或咨询相关专家。影响重要性评估的关键环节包括：分析影响重要性评估因素、利益相关方与专家的参与、设置判定影响重要性的阈值等（具体影响重要性评估要点详见《第一号总体要求与披露框架》指南）。\n\n步骤四：气候相关影响的报告\n\n在完成气候相关影响重要性评估后，披露主体应基于整体可持续发展相关议题的重要性评估情况，报告该评估流程及其结果（具体要点详见《第一号总体要求与披露框架》指南）。\n\n完整图表、公式见官方原件：https://www.sse.com.cn/lawandrules/guide/documents/c/10770289/files/b20b7e46ef00426398e4bc1b2aa15cc3.docx"
+    }
+   ]
+  },
+  {
+   "id": "source-8",
+   "title": "财务重要性评估",
+   "learningLayer": "guide",
+   "blocks": [
+    {
+     "type": "official_guide",
+     "guideId": "guide-climate-41",
+     "title": "财务重要性评估",
+     "learningLayer": "guide",
+     "contentKind": "official_guide_original",
+     "source": "上海证券交易所《第二号 应对气候变化》原文摘录",
+     "content": "上海证券交易所《第二号 应对气候变化》原文摘录\n\n第二章气候相关财务重要性评估\n\n一、气候相关风险和机遇\n\n气候变化可能对披露主体的商业模式、业务运营、发展战略、财务状况、经营成果、现金流、融资方式及成本等产生负面或正面影响。气候变化对披露主体产生的潜在负面影响，包括与气候相关的物理风险和与气候相关的转型风险。\n\n（一）气候相关物理风险\n\n与气候相关的物理风险是指由气候变化导致的物理环境改变给经济社会系统带来的风险，主要包括财产损失风险。与气候相关的物理风险可以分为急性物理风险和慢性物理风险。急性物理风险产生于与天气有关的事件，如风暴、洪水、干旱或热浪。慢性物理风险来自长期的气候变化，包括降水和温度的变化，以及可能引发的海平面上升、水供应减少、生物多样性丧失和土壤生产力变化。\n\n气候相关物理风险可能给披露主体带来财务影响，如资产的直接损失和供应链中断的间接影响。披露主体的财务业绩也可能受到水资源可用量和水体质量变化，极端温度变化对披露主体经营场所、业务、供应链、运输需求和员工安全的影响。\n\n（二）气候相关转型风险\n\n与气候相关的转型风险是指披露主体向低碳经济转型所面临的风险，包括政策、法律、技术、市场和声誉等方面的风险。\n\n低碳经济转型过程可能涉及广泛的政策、法律、技术和市场变化，如碳排放成本的提高、设备能耗要求变化、消费者偏好的变化等。根据这些变化的性质、速度和重点，转型风险可能使披露主体承担不同程度的财务、市场和声誉风险等。\n\n（三）气候相关机遇\n\n气候相关机遇是指气候变化对披露主体产生的潜在积极影响，或公司因参与缓解和适应气候变化带来的机遇。例如，通过提高资源效率和节约成本、采用低排放能源、开发新产品和服务、进入新市场，以及建立供应链的韧性，将能够为披露主体创造更多机遇。\n\n气候相关机遇将因披露主体经营的地区、市场和行业而异。典型的气候相关机遇可涉及资源效率、能源来源、产品和服务、市场等方面。\n\n二、气候相关风险和机遇对披露主体经营活动的影响\n\n（一）对披露主体商业模式和价值链的影响\n\n极端天气事件、自然灾害等气候变化带来的影响可能加剧披露主体的经营风险，例如供应链中断、资产损失、生产中断等。面对气候变化相关不确定性时，披露主体可能调整其商业模式和战略。\n\n此外，气候相关风险和机遇亦可能影响披露主体价值链活动。相关价值链活动包括披露主体将产品和服务从概念转化到交付、消费和报废直接或间接所使用和依赖的活动、资源和关系，如披露主体经营中的活动、资源和关系，例如供应链、营销和分销渠道（材料和服务采购以及产品和服务的销售和交付）的活动、资源和人力资源关系以及披露主体所处的融资、地理和监管环境。\n\n披露主体无需每个报告年度重新评估其整个价值链的气候相关风险和机遇，可以结合披露主体应对气候变化实际情况，定期或不定期评估价值链气候相关风险和机遇。在发生重大事件或情况发生重大变化时，披露主体需考虑重新评估。\n\n表2：公司重新评估价值链气候相关风险和机遇的情形\n\n（二）对披露主体战略和决策的影响\n\n面对气候相关的风险和机遇，披露主体可能需要调整相关战略、财务规划、资源配置等策略。为应对气候相关风险和机遇，披露主体战略和决策发生的变化包括：管理或停止碳、能源或用水密集业务的计划；因需求或供应链变化导致的资源配置；通过资本支出或额外研发支出进行业务发展产生的资源配置；以及业务收购或剥离等。\n\n直接的应对气候相关风险的战略和决策举措，包括改变生产工艺或设备、搬迁设施、调整劳动力和改变产品规格等。间接的应对气候相关风险的战略和决策举措，包括与客户、供应链合作等。\n\n三、气候相关风险和机遇的财务影响\n\n气候相关风险和机遇对披露主体的财务影响，是披露主体面临的气候相关物理风险和机遇引发的，也与披露主体管理这些风险和机遇的战略和决策有关。气候相关风险和机遇可能会影响披露主体财务状况、经营成果和现金流，包括当期和（或）以往年度已发生的实际财务影响和预期财务影响。\n\n气候相关风险和机遇的财务影响主要涉及的财务类别包括收入、支出（利润表）；资产和负债（资产负债表）以及现金流入和流出（现金流量表）等。\n\n表3：气候相关财务影响的主要类别\n\n气候相关财务影响包括当期（报告期间）的财务影响，以及预期（短期、中期和长期）的财务影响。\n\n表4：气候相关风险和财务影响的示例\n\n表5：气候相关机遇和财务影响的示例\n\n四、气候相关财务影响的评估流程\n\n在分析气候相关财务影响之前，披露主体应该了解并遵守与其相关的可持续和气候标准、法规和监管政策，披露主体可以通过以下四个步骤分析气候相关财务影响：\n\n步骤一：了解与气候相关的公司活动和业务关系背景\n\n此步骤详见本指南影响重要性评估部分步骤一。\n\n步骤二：分析气候相关财务影响的方式\n\n披露主体可以针对识别的重大气候相关风险和机遇，分析对披露主体经营活动的影响以及产生的财务影响。\n\n分析要素包括：气候相关风险/机遇；气候相关风险/机遇产生的直接和间接结果；对业务活动的影响，如商业模式、业务运营、发展战略、融资方式等；以及财务影响等。\n\n步骤三：气候相关财务影响的评估与确认\n\n披露主体应当结合自身所处行业和经营业务的特点等情况，识别与气候相关的经济、环境和社会因素对披露主体的商业模式、业务运营、发展战略、财务状况、经营成果、现金流、融资方式等产生的影响。\n\n气候相关财务重要性评估要结合风险和机遇发生的可能性和财务影响的程度判断。气候相关财务重要性的评估流程包括：分析财务重要性评估因素、利益相关方与专家参与、设置判定财务重要性的阈值、形成财务重要性评估结论。就气候议题财务重要性评估结果与设置的重要性阈值进行比较，确定该议题是否具有财务重要性（具体财务重要性评估要点详见《第一号总体要求与披露框架》指南）。\n\n此外，披露主体在评估气候相关财务影响时，可以与投资者、债权人等利益相关方保持沟通（具体详见《第一号总体要求与披露框架》指南）。\n\n步骤四：气候相关影响的报告\n\n在完成气候相关财务重要性评估后，公司应当披露议题重要性的分析过程及其结果（具体要点详见《第一号总体要求与披露框架》指南）。\n\n完整图表、公式见官方原件：https://www.sse.com.cn/lawandrules/guide/documents/c/10770289/files/b20b7e46ef00426398e4bc1b2aa15cc3.docx",
+     "fallbackSourceExchange": "SSE",
+     "provenance": "official_guidance",
+     "content_cn": "上海证券交易所《第二号 应对气候变化》原文摘录\n\n第二章气候相关财务重要性评估\n\n一、气候相关风险和机遇\n\n气候变化可能对披露主体的商业模式、业务运营、发展战略、财务状况、经营成果、现金流、融资方式及成本等产生负面或正面影响。气候变化对披露主体产生的潜在负面影响，包括与气候相关的物理风险和与气候相关的转型风险。\n\n（一）气候相关物理风险\n\n与气候相关的物理风险是指由气候变化导致的物理环境改变给经济社会系统带来的风险，主要包括财产损失风险。与气候相关的物理风险可以分为急性物理风险和慢性物理风险。急性物理风险产生于与天气有关的事件，如风暴、洪水、干旱或热浪。慢性物理风险来自长期的气候变化，包括降水和温度的变化，以及可能引发的海平面上升、水供应减少、生物多样性丧失和土壤生产力变化。\n\n气候相关物理风险可能给披露主体带来财务影响，如资产的直接损失和供应链中断的间接影响。披露主体的财务业绩也可能受到水资源可用量和水体质量变化，极端温度变化对披露主体经营场所、业务、供应链、运输需求和员工安全的影响。\n\n（二）气候相关转型风险\n\n与气候相关的转型风险是指披露主体向低碳经济转型所面临的风险，包括政策、法律、技术、市场和声誉等方面的风险。\n\n低碳经济转型过程可能涉及广泛的政策、法律、技术和市场变化，如碳排放成本的提高、设备能耗要求变化、消费者偏好的变化等。根据这些变化的性质、速度和重点，转型风险可能使披露主体承担不同程度的财务、市场和声誉风险等。\n\n（三）气候相关机遇\n\n气候相关机遇是指气候变化对披露主体产生的潜在积极影响，或公司因参与缓解和适应气候变化带来的机遇。例如，通过提高资源效率和节约成本、采用低排放能源、开发新产品和服务、进入新市场，以及建立供应链的韧性，将能够为披露主体创造更多机遇。\n\n气候相关机遇将因披露主体经营的地区、市场和行业而异。典型的气候相关机遇可涉及资源效率、能源来源、产品和服务、市场等方面。\n\n二、气候相关风险和机遇对披露主体经营活动的影响\n\n（一）对披露主体商业模式和价值链的影响\n\n极端天气事件、自然灾害等气候变化带来的影响可能加剧披露主体的经营风险，例如供应链中断、资产损失、生产中断等。面对气候变化相关不确定性时，披露主体可能调整其商业模式和战略。\n\n此外，气候相关风险和机遇亦可能影响披露主体价值链活动。相关价值链活动包括披露主体将产品和服务从概念转化到交付、消费和报废直接或间接所使用和依赖的活动、资源和关系，如披露主体经营中的活动、资源和关系，例如供应链、营销和分销渠道（材料和服务采购以及产品和服务的销售和交付）的活动、资源和人力资源关系以及披露主体所处的融资、地理和监管环境。\n\n披露主体无需每个报告年度重新评估其整个价值链的气候相关风险和机遇，可以结合披露主体应对气候变化实际情况，定期或不定期评估价值链气候相关风险和机遇。在发生重大事件或情况发生重大变化时，披露主体需考虑重新评估。\n\n表2：公司重新评估价值链气候相关风险和机遇的情形\n\n（二）对披露主体战略和决策的影响\n\n面对气候相关的风险和机遇，披露主体可能需要调整相关战略、财务规划、资源配置等策略。为应对气候相关风险和机遇，披露主体战略和决策发生的变化包括：管理或停止碳、能源或用水密集业务的计划；因需求或供应链变化导致的资源配置；通过资本支出或额外研发支出进行业务发展产生的资源配置；以及业务收购或剥离等。\n\n直接的应对气候相关风险的战略和决策举措，包括改变生产工艺或设备、搬迁设施、调整劳动力和改变产品规格等。间接的应对气候相关风险的战略和决策举措，包括与客户、供应链合作等。\n\n三、气候相关风险和机遇的财务影响\n\n气候相关风险和机遇对披露主体的财务影响，是披露主体面临的气候相关物理风险和机遇引发的，也与披露主体管理这些风险和机遇的战略和决策有关。气候相关风险和机遇可能会影响披露主体财务状况、经营成果和现金流，包括当期和（或）以往年度已发生的实际财务影响和预期财务影响。\n\n气候相关风险和机遇的财务影响主要涉及的财务类别包括收入、支出（利润表）；资产和负债（资产负债表）以及现金流入和流出（现金流量表）等。\n\n表3：气候相关财务影响的主要类别\n\n气候相关财务影响包括当期（报告期间）的财务影响，以及预期（短期、中期和长期）的财务影响。\n\n表4：气候相关风险和财务影响的示例\n\n表5：气候相关机遇和财务影响的示例\n\n四、气候相关财务影响的评估流程\n\n在分析气候相关财务影响之前，披露主体应该了解并遵守与其相关的可持续和气候标准、法规和监管政策，披露主体可以通过以下四个步骤分析气候相关财务影响：\n\n步骤一：了解与气候相关的公司活动和业务关系背景\n\n此步骤详见本指南影响重要性评估部分步骤一。\n\n步骤二：分析气候相关财务影响的方式\n\n披露主体可以针对识别的重大气候相关风险和机遇，分析对披露主体经营活动的影响以及产生的财务影响。\n\n分析要素包括：气候相关风险/机遇；气候相关风险/机遇产生的直接和间接结果；对业务活动的影响，如商业模式、业务运营、发展战略、融资方式等；以及财务影响等。\n\n步骤三：气候相关财务影响的评估与确认\n\n披露主体应当结合自身所处行业和经营业务的特点等情况，识别与气候相关的经济、环境和社会因素对披露主体的商业模式、业务运营、发展战略、财务状况、经营成果、现金流、融资方式等产生的影响。\n\n气候相关财务重要性评估要结合风险和机遇发生的可能性和财务影响的程度判断。气候相关财务重要性的评估流程包括：分析财务重要性评估因素、利益相关方与专家参与、设置判定财务重要性的阈值、形成财务重要性评估结论。就气候议题财务重要性评估结果与设置的重要性阈值进行比较，确定该议题是否具有财务重要性（具体财务重要性评估要点详见《第一号总体要求与披露框架》指南）。\n\n此外，披露主体在评估气候相关财务影响时，可以与投资者、债权人等利益相关方保持沟通（具体详见《第一号总体要求与披露框架》指南）。\n\n步骤四：气候相关影响的报告\n\n在完成气候相关财务重要性评估后，公司应当披露议题重要性的分析过程及其结果（具体要点详见《第一号总体要求与披露框架》指南）。\n\n完整图表、公式见官方原件：https://www.sse.com.cn/lawandrules/guide/documents/c/10770289/files/b20b7e46ef00426398e4bc1b2aa15cc3.docx"
+    }
+   ]
+  },
+  {
+   "id": "source-9",
+   "title": "气候适应性与情景分析",
+   "learningLayer": "guide",
+   "blocks": [
+    {
+     "type": "official_guide",
+     "guideId": "guide-climate-90",
+     "title": "气候适应性与情景分析",
+     "learningLayer": "guide",
+     "contentKind": "official_guide_original",
+     "source": "上海证券交易所《第二号 应对气候变化》原文摘录",
+     "content": "上海证券交易所《第二号 应对气候变化》原文摘录\n\n第三章气候适应性和气候相关情景分析\n\n一、气候适应性\n\n气候适应性是指披露主体管理与气候有关的风险和从与气候有关的机遇中获益的能力，包括其战略适应性和应对气候相关变化或不确定性的业务适应性。情景分析是指在不确定的条件下，确定和评估未来事件的潜在影响范围的方法，是评估气候适应性的常见工具。就气候变化而言，披露主体可以使用气候相关情景分析，评估气候变化的物理风险和转型风险未来可能如何影响其业务、战略和财务状况。\n\n二、气候相关情景分析\n\n在识别、分析和管理气候相关风险和机遇时，披露主体可以利用与气候相关的情景，了解气候变化的物理风险及转型风险与机遇，如何随着时间的推移对其业务产生合理影响。\n\n整体而言，气候相关情景分析通过模拟的方式，展示了在不同的经济发展、能源使用条件下世界可能演变的方式，以及相应的气候变化后果。\n\n使用气候相关情景分析，可以帮助披露主体建立和评估气候变化对业务、战略和财务产生影响的潜在范围，以及可能需要在战略和财务规划中考虑的行动。\n\n将气候相关情景与公司战略相结合进行分析，可以探究公司发展策略和方向，能承受的风险程度，辅助公司识别潜在风险和机遇点，提前做好应对准备。\n\n在缺乏具体可用的关系和趋势数据时，气候相关情景分析可以是定性分析，即依赖于描述性的非数值型信息。气候相关情景分析也可以是定量分析，利用数字数据、模型和其他分析技术，评估可衡量的趋势和关系。\n\n三、气候相关情景分析的一般流程\n\n披露主体可以通过以下五个步骤进行气候相关情景分析：\n\n步骤一：确定开展气候相关情景分析的范围\n\n披露主体在进行情景分析时，可先考虑确定开展气候相关情景分析的范围。随着公司经验积累，可考虑逐步扩大情景分析所覆盖的业务及风险范围等。\n\n表6：气候相关情景分析范围的维度参考\n\n步骤二：选择气候相关情景\n\n目前市场中已有多种公开气候情景来源可供选择。在选择情景来源时，披露主体需要先了解情景来源的特征、背后的假设、内置参数与公司的适配性等，根据所在行业、待评估风险类型、地理覆盖范围以及时间范围等实际情况，选择最适合的情景来源。\n\n表7：选择情景来源时的主要考虑因素\n\n典型的气候相关情景是基于目标温度变化以及一系列能源、政策和技术等假设。因此，在确定情景来源后需要选择情景分析所基于的温升幅度。公司可以选择高对比性的情景，例如温升1.5摄氏度的情景，以及温升3摄氏度或以上的情景，以展示更多不同路径及结果、分析不同状况下气候相关风险和机遇的潜在影响。例如，温升1.5摄氏度的情景符合《巴黎协定》约定，即于本世纪末将全球平均气温上升幅度限制在1.5摄氏度以内的目标。\n\n步骤三：确定用于情景分析的变量\n\n披露主体需要了解所在行业性质以及气候相关的相关风险和机遇，以便优先考虑对其情景分析影响最大的变量。不同的公司，即使是同一类风险，对其影响最大的变量也可能会有所不同。\n\n例如，建筑企业、数据中心运营商可能均将平均气温上升视为重大气候相关风险，但其用于评估该风险影响的变量可能有所不同。建筑企业因为气温上升预计会导致户外工作时长下降，从而产生财务影响，可能选择与员工生产率相关的变量；数据中心运营商因为气温上升导致冷气使用量增加，从而增加营运成本，可能将电价作为相关变量。\n\n表8：常见气候相关风险的变量\n\n步骤四：确定情景分析方法\n\n常见的情景分析方法包括定性分析法与定量分析法。披露主体在确定情景分析方法时结合面临的气候相关风险和机遇，应使用与自身能力或资源相称的方法，兼顾成本的可负担性。如果披露主体目前不具备进行气候情景定量分析的技能、能力或资源，但又面临较高的气候相关风险，则最初可以使用定性情景叙述等简单的方法，通过积累经验具备相关能力后，逐渐采用更先进的定量方法进行气候情景分析；如果披露主体面临较高的气候相关风险和机遇且具备必要的技能、能力和资源，可考虑使用定量分析方法。\n\n定性分析法可使用风险等级代表，例如，电价上涨对于能源开支的影响为“较高”，极端天气事件对资产价值的影响为“较低”等。定量分析法则可分析气候相关物理风险、转型风险影响的资产金额区间或占比等，例如，2030年如果用电量维持不变、电价的预期变动预计影响公司电力成本的2%-5%，2060年极寒、干旱等极端天气事件预计影响公司的水力发电业务收入的10%。\n\n步骤五：开展气候相关情景分析\n\n披露主体可以根据上述步骤确定的情景来源、分析方法等进行情景分析。\n\n计划开展情景分析的披露主体无需每年更新气候情景模型，可以按照战略规划周期（如每三到五年）进行气候相关情景分析。计划开展情景分析的，披露主体至少应根据战略规划周期更新气候相关情景分析，并且当业务模式出现重大变动（资产收购、业务转型等）、之前的估计与目前情况不符或出现之前假设无效等情形，披露主体需要再次开展分析，以评估公司在发生变动后受气候风险影响的程度。如果披露主体并未每年进行情景分析，则披露主体对气候相关情景分析的披露可以与上一个报告期间保持不变。\n\n完整图表、公式见官方原件：https://www.sse.com.cn/lawandrules/guide/documents/c/10770289/files/b20b7e46ef00426398e4bc1b2aa15cc3.docx",
+     "fallbackSourceExchange": "SSE",
+     "provenance": "official_guidance",
+     "content_cn": "上海证券交易所《第二号 应对气候变化》原文摘录\n\n第三章气候适应性和气候相关情景分析\n\n一、气候适应性\n\n气候适应性是指披露主体管理与气候有关的风险和从与气候有关的机遇中获益的能力，包括其战略适应性和应对气候相关变化或不确定性的业务适应性。情景分析是指在不确定的条件下，确定和评估未来事件的潜在影响范围的方法，是评估气候适应性的常见工具。就气候变化而言，披露主体可以使用气候相关情景分析，评估气候变化的物理风险和转型风险未来可能如何影响其业务、战略和财务状况。\n\n二、气候相关情景分析\n\n在识别、分析和管理气候相关风险和机遇时，披露主体可以利用与气候相关的情景，了解气候变化的物理风险及转型风险与机遇，如何随着时间的推移对其业务产生合理影响。\n\n整体而言，气候相关情景分析通过模拟的方式，展示了在不同的经济发展、能源使用条件下世界可能演变的方式，以及相应的气候变化后果。\n\n使用气候相关情景分析，可以帮助披露主体建立和评估气候变化对业务、战略和财务产生影响的潜在范围，以及可能需要在战略和财务规划中考虑的行动。\n\n将气候相关情景与公司战略相结合进行分析，可以探究公司发展策略和方向，能承受的风险程度，辅助公司识别潜在风险和机遇点，提前做好应对准备。\n\n在缺乏具体可用的关系和趋势数据时，气候相关情景分析可以是定性分析，即依赖于描述性的非数值型信息。气候相关情景分析也可以是定量分析，利用数字数据、模型和其他分析技术，评估可衡量的趋势和关系。\n\n三、气候相关情景分析的一般流程\n\n披露主体可以通过以下五个步骤进行气候相关情景分析：\n\n步骤一：确定开展气候相关情景分析的范围\n\n披露主体在进行情景分析时，可先考虑确定开展气候相关情景分析的范围。随着公司经验积累，可考虑逐步扩大情景分析所覆盖的业务及风险范围等。\n\n表6：气候相关情景分析范围的维度参考\n\n步骤二：选择气候相关情景\n\n目前市场中已有多种公开气候情景来源可供选择。在选择情景来源时，披露主体需要先了解情景来源的特征、背后的假设、内置参数与公司的适配性等，根据所在行业、待评估风险类型、地理覆盖范围以及时间范围等实际情况，选择最适合的情景来源。\n\n表7：选择情景来源时的主要考虑因素\n\n典型的气候相关情景是基于目标温度变化以及一系列能源、政策和技术等假设。因此，在确定情景来源后需要选择情景分析所基于的温升幅度。公司可以选择高对比性的情景，例如温升1.5摄氏度的情景，以及温升3摄氏度或以上的情景，以展示更多不同路径及结果、分析不同状况下气候相关风险和机遇的潜在影响。例如，温升1.5摄氏度的情景符合《巴黎协定》约定，即于本世纪末将全球平均气温上升幅度限制在1.5摄氏度以内的目标。\n\n步骤三：确定用于情景分析的变量\n\n披露主体需要了解所在行业性质以及气候相关的相关风险和机遇，以便优先考虑对其情景分析影响最大的变量。不同的公司，即使是同一类风险，对其影响最大的变量也可能会有所不同。\n\n例如，建筑企业、数据中心运营商可能均将平均气温上升视为重大气候相关风险，但其用于评估该风险影响的变量可能有所不同。建筑企业因为气温上升预计会导致户外工作时长下降，从而产生财务影响，可能选择与员工生产率相关的变量；数据中心运营商因为气温上升导致冷气使用量增加，从而增加营运成本，可能将电价作为相关变量。\n\n表8：常见气候相关风险的变量\n\n步骤四：确定情景分析方法\n\n常见的情景分析方法包括定性分析法与定量分析法。披露主体在确定情景分析方法时结合面临的气候相关风险和机遇，应使用与自身能力或资源相称的方法，兼顾成本的可负担性。如果披露主体目前不具备进行气候情景定量分析的技能、能力或资源，但又面临较高的气候相关风险，则最初可以使用定性情景叙述等简单的方法，通过积累经验具备相关能力后，逐渐采用更先进的定量方法进行气候情景分析；如果披露主体面临较高的气候相关风险和机遇且具备必要的技能、能力和资源，可考虑使用定量分析方法。\n\n定性分析法可使用风险等级代表，例如，电价上涨对于能源开支的影响为“较高”，极端天气事件对资产价值的影响为“较低”等。定量分析法则可分析气候相关物理风险、转型风险影响的资产金额区间或占比等，例如，2030年如果用电量维持不变、电价的预期变动预计影响公司电力成本的2%-5%，2060年极寒、干旱等极端天气事件预计影响公司的水力发电业务收入的10%。\n\n步骤五：开展气候相关情景分析\n\n披露主体可以根据上述步骤确定的情景来源、分析方法等进行情景分析。\n\n计划开展情景分析的披露主体无需每年更新气候情景模型，可以按照战略规划周期（如每三到五年）进行气候相关情景分析。计划开展情景分析的，披露主体至少应根据战略规划周期更新气候相关情景分析，并且当业务模式出现重大变动（资产收购、业务转型等）、之前的估计与目前情况不符或出现之前假设无效等情形，披露主体需要再次开展分析，以评估公司在发生变动后受气候风险影响的程度。如果披露主体并未每年进行情景分析，则披露主体对气候相关情景分析的披露可以与上一个报告期间保持不变。\n\n完整图表、公式见官方原件：https://www.sse.com.cn/lawandrules/guide/documents/c/10770289/files/b20b7e46ef00426398e4bc1b2aa15cc3.docx"
+    }
+   ]
+  },
+  {
+   "id": "source-10",
+   "title": "温室气体排放核算",
+   "learningLayer": "guide",
+   "blocks": [
+    {
+     "type": "official_guide",
+     "guideId": "guide-climate-122",
+     "title": "温室气体排放核算",
+     "learningLayer": "guide",
+     "contentKind": "official_guide_original",
+     "source": "上海证券交易所《第二号 应对气候变化》原文摘录",
+     "content": "上海证券交易所《第二号 应对气候变化》原文摘录\n\n第四章核算温室气体排放量的流程和方法\n\n一、界定组织边界\n\n组织边界决定了披露主体所拥有或控制的温室气体排放活动。因此，披露主体在对温室气体排放量进行核算和报告前，需首先确定温室气体排放量的组织边界。常用的方法包括股权比例法和控制权法等。需要注意的是，披露主体所选用的组织边界界定方法需一致，即披露主体不应对不同的业务单位应用不同的界定方法。\n\n在采用股权比例法下，披露主体根据其在业务中的股权比例核算温室气体排放量。使用股权比例法时，披露主体与业务之间的经济实质重于法律形式（所有权结构），披露主体核算的温室气体排放量应反映其经济利益的比例。\n\n在控制权法下，披露主体需要核算其所控制业务范围内的全部温室气体排放量。其中，披露主体不核算享有权益但不具有控制权的业务所产生的温室气体排放量。当采用控制权法时，披露主体应选择运营控制权法或财务控制权法。\n\n表9：组织边界的定义方法\n\n二、界定运营边界\n\n披露主体在确定组织边界后，需要设定其运营边界，即识别与其运营相关的排放。与运营相关的排放可分为直接温室气体排放与间接温室气体排放。其中，直接温室气体排放是指来自披露主体拥有或控制的排放源的排放；间接温室气体排放是指由披露主体活动导致的、但发生在其他披露主体拥有或控制的排放源的排放。\n\n温室气体排放还可分类为范围一、范围二和范围三排放。\n\n表10：温室气体排放范围\n\n三、界定时间范围\n\n温室气体排放核算与报告的时间范围，应与可持续发展报告的报告期间保持一致。\n\n四、识别温室气体排放源\n\n披露主体在确定排放组织和运营边界后，根据自身运营生产流程及相关生产设备开始识别边界内相关排放源。\n\n表11：温室气体排放源\n\n五、计算温室气体排放量\n\n（一）范围一排放计算方法\n\n范围一温室气体排放量一般采用排放因子法或者物料平衡法进行核算。排放因子是每一单位排放源活动水平（如每吨煤）所对应的温室气体排放量。具体核算方法可以参考国家主管部门发布的相关行业温室气体排放核算与报告指南，以及相关的国家标准等；排放因子可以参考国家主管部门发布的有关温室气体排放因子数据库。\n\n在核算并披露报告期内的温室气体排放总量时，披露主体应当将不同温室气体排放量换算成二氧化碳当量公吨数。不同温室气体的特性不同、对全球增温的影响不同，全球变暖潜势值（GWP）是最常用于将其他温室气体排放量换算成二氧化碳当量的指标，代表在给定时间内，不同温室气体相对于二氧化碳对全球变暖的贡献程度。GWP值由政府间气候变化专门委员会（IPCC）定义并定期更新，如根据IPCC第六次评估报告，甲烷的100年时间范围全球变暖潜势值为28，即表明排放1吨甲烷对气候变化的影响相当于28吨二氧化碳。\n\n表12：范围一排放计算方法示例\n\n（二）范围二排放计算方法\n\n一般而言，公司涉及的范围二排放源以外购电力和外购热力为主，主要采用排放因子法计算。\n\n1.公司购入的电力消费所对应的电力生产环节二氧化碳排放量计算公式为：\n\nE外购电——外购电力所对应的电力生产环节二氧化碳排放量，单位为吨二氧化碳（tCO2）；\n\nAD电——核算和报告年度内的外购电量，单位为兆瓦时（MW·h）；\n\nEF电——电网排放因子，单位为吨二氧化碳/兆瓦时（tCO2/MW·h）。\n\n对于电网排放因子的选择，可以参考使用生态环境部不定期更新发布的全国、区域和省级电力平均二氧化碳排放因子。\n\n2.公司购入的热力消费所对应的热力生产环节二氧化碳排放量计算公式为：\n\nE外购热——外购热力所对应的热力生产环节二氧化碳排放量，单位为吨二氧化碳（tCO2）；\n\nAD热——核算和报告年度内的外购热力，单位为吉焦（GJ）；\n\nEF热——热力消费的排放因子，单位为吨二氧化碳/吉焦（tCO2/GJ）。\n\n若外购热力可溯源，具备实测条件，可采用供热单位提供的二氧化碳排放因子；若条件不具备，热力供应的二氧化碳排放因子可采用推荐值0.11吨CO2/ GJ，同时根据主管部门最新发布的数据及时更新。\n\n（三）范围三排放计算方法\n\n范围三排放可分为上游排放和下游排放，共包括15个类别。上游排放是指与购买或收购的商品和服务相关的间接温室气体排放，下游排放是指与售出商品和服务相关的间接温室气体排放。\n\n有条件的披露主体可以就温室气体范围三排放量进行核算，明确纳入其核算的具体排放类别。如果核算全部类别的范围三排放难度较大，公司可以根据自身实际情况先行核算部分重要类别，后逐步扩大核算范围。例如，部分公司可能并无任何租赁资产，因此类别8“上游租赁的资产”以及类别13“下游租赁的资产”均不适用；如预计范围三排放中的部分类别在规模上与其他排放源相比显著较小，或由于数据缺乏、收集数据能力有限以及其他限制因素，可以暂不核算。\n\n表13：范围三温室气体排放类别\n\n表14：确定纳入范围三排放核算的考虑因素\n\n公司计算范围三温室气体排放量时，一般使用活动数据和排放因子两种类型的数据，进而通过以下公式计算：\n\n二氧化碳当量（CO2e）= A × EF × GWP\n\nA——活动数据\n\nEF——排放因子\n\nGWP——全球变暖潜势值\n\n其中，活动数据是对产生温室气体排放的活动水平的量化测量；排放因子是指将活动数据转化为温室气体排放数据的因子；全球变暖潜势值主要用于将其他温室气体统一换算成二氧化碳当量(CO2e)。\n\n表15：活动数据和排放因子示例\n\n活动数据可以来自一手数据或二手数据，在其他条件相同的情况下应优先使用一手数据。其中，一手数据主要由价值链上的供应商或其他合作方直接提供；二手数据包括行业平均数据（如已公开的数据库、政府统计、文献研究和行业协会数据）、财务数据、替代数据和其他通用数据。若本报告期内所获得的价值链活动数据存在时间跨期（上一报告期）或时间区间不一致（仅涵盖本报告期部分时间或上一报告期部分月份和本报告期部分月份）的情况，则允许在注明所获活动数据时间区间的基础上进行核算和披露。随着活动数据可得性和及时性的提升，披露主体需尽可能使用最新的一手数据。\n\n表16：范围三类别一手数据和二手数据的示例\n\n完整图表、公式见官方原件：https://www.sse.com.cn/lawandrules/guide/documents/c/10770289/files/b20b7e46ef00426398e4bc1b2aa15cc3.docx",
+     "fallbackSourceExchange": "SSE",
+     "provenance": "official_guidance",
+     "content_cn": "上海证券交易所《第二号 应对气候变化》原文摘录\n\n第四章核算温室气体排放量的流程和方法\n\n一、界定组织边界\n\n组织边界决定了披露主体所拥有或控制的温室气体排放活动。因此，披露主体在对温室气体排放量进行核算和报告前，需首先确定温室气体排放量的组织边界。常用的方法包括股权比例法和控制权法等。需要注意的是，披露主体所选用的组织边界界定方法需一致，即披露主体不应对不同的业务单位应用不同的界定方法。\n\n在采用股权比例法下，披露主体根据其在业务中的股权比例核算温室气体排放量。使用股权比例法时，披露主体与业务之间的经济实质重于法律形式（所有权结构），披露主体核算的温室气体排放量应反映其经济利益的比例。\n\n在控制权法下，披露主体需要核算其所控制业务范围内的全部温室气体排放量。其中，披露主体不核算享有权益但不具有控制权的业务所产生的温室气体排放量。当采用控制权法时，披露主体应选择运营控制权法或财务控制权法。\n\n表9：组织边界的定义方法\n\n二、界定运营边界\n\n披露主体在确定组织边界后，需要设定其运营边界，即识别与其运营相关的排放。与运营相关的排放可分为直接温室气体排放与间接温室气体排放。其中，直接温室气体排放是指来自披露主体拥有或控制的排放源的排放；间接温室气体排放是指由披露主体活动导致的、但发生在其他披露主体拥有或控制的排放源的排放。\n\n温室气体排放还可分类为范围一、范围二和范围三排放。\n\n表10：温室气体排放范围\n\n三、界定时间范围\n\n温室气体排放核算与报告的时间范围，应与可持续发展报告的报告期间保持一致。\n\n四、识别温室气体排放源\n\n披露主体在确定排放组织和运营边界后，根据自身运营生产流程及相关生产设备开始识别边界内相关排放源。\n\n表11：温室气体排放源\n\n五、计算温室气体排放量\n\n（一）范围一排放计算方法\n\n范围一温室气体排放量一般采用排放因子法或者物料平衡法进行核算。排放因子是每一单位排放源活动水平（如每吨煤）所对应的温室气体排放量。具体核算方法可以参考国家主管部门发布的相关行业温室气体排放核算与报告指南，以及相关的国家标准等；排放因子可以参考国家主管部门发布的有关温室气体排放因子数据库。\n\n在核算并披露报告期内的温室气体排放总量时，披露主体应当将不同温室气体排放量换算成二氧化碳当量公吨数。不同温室气体的特性不同、对全球增温的影响不同，全球变暖潜势值（GWP）是最常用于将其他温室气体排放量换算成二氧化碳当量的指标，代表在给定时间内，不同温室气体相对于二氧化碳对全球变暖的贡献程度。GWP值由政府间气候变化专门委员会（IPCC）定义并定期更新，如根据IPCC第六次评估报告，甲烷的100年时间范围全球变暖潜势值为28，即表明排放1吨甲烷对气候变化的影响相当于28吨二氧化碳。\n\n表12：范围一排放计算方法示例\n\n（二）范围二排放计算方法\n\n一般而言，公司涉及的范围二排放源以外购电力和外购热力为主，主要采用排放因子法计算。\n\n1.公司购入的电力消费所对应的电力生产环节二氧化碳排放量计算公式为：\n\nE外购电——外购电力所对应的电力生产环节二氧化碳排放量，单位为吨二氧化碳（tCO2）；\n\nAD电——核算和报告年度内的外购电量，单位为兆瓦时（MW·h）；\n\nEF电——电网排放因子，单位为吨二氧化碳/兆瓦时（tCO2/MW·h）。\n\n对于电网排放因子的选择，可以参考使用生态环境部不定期更新发布的全国、区域和省级电力平均二氧化碳排放因子。\n\n2.公司购入的热力消费所对应的热力生产环节二氧化碳排放量计算公式为：\n\nE外购热——外购热力所对应的热力生产环节二氧化碳排放量，单位为吨二氧化碳（tCO2）；\n\nAD热——核算和报告年度内的外购热力，单位为吉焦（GJ）；\n\nEF热——热力消费的排放因子，单位为吨二氧化碳/吉焦（tCO2/GJ）。\n\n若外购热力可溯源，具备实测条件，可采用供热单位提供的二氧化碳排放因子；若条件不具备，热力供应的二氧化碳排放因子可采用推荐值0.11吨CO2/ GJ，同时根据主管部门最新发布的数据及时更新。\n\n（三）范围三排放计算方法\n\n范围三排放可分为上游排放和下游排放，共包括15个类别。上游排放是指与购买或收购的商品和服务相关的间接温室气体排放，下游排放是指与售出商品和服务相关的间接温室气体排放。\n\n有条件的披露主体可以就温室气体范围三排放量进行核算，明确纳入其核算的具体排放类别。如果核算全部类别的范围三排放难度较大，公司可以根据自身实际情况先行核算部分重要类别，后逐步扩大核算范围。例如，部分公司可能并无任何租赁资产，因此类别8“上游租赁的资产”以及类别13“下游租赁的资产”均不适用；如预计范围三排放中的部分类别在规模上与其他排放源相比显著较小，或由于数据缺乏、收集数据能力有限以及其他限制因素，可以暂不核算。\n\n表13：范围三温室气体排放类别\n\n表14：确定纳入范围三排放核算的考虑因素\n\n公司计算范围三温室气体排放量时，一般使用活动数据和排放因子两种类型的数据，进而通过以下公式计算：\n\n二氧化碳当量（CO2e）= A × EF × GWP\n\nA——活动数据\n\nEF——排放因子\n\nGWP——全球变暖潜势值\n\n其中，活动数据是对产生温室气体排放的活动水平的量化测量；排放因子是指将活动数据转化为温室气体排放数据的因子；全球变暖潜势值主要用于将其他温室气体统一换算成二氧化碳当量(CO2e)。\n\n表15：活动数据和排放因子示例\n\n活动数据可以来自一手数据或二手数据，在其他条件相同的情况下应优先使用一手数据。其中，一手数据主要由价值链上的供应商或其他合作方直接提供；二手数据包括行业平均数据（如已公开的数据库、政府统计、文献研究和行业协会数据）、财务数据、替代数据和其他通用数据。若本报告期内所获得的价值链活动数据存在时间跨期（上一报告期）或时间区间不一致（仅涵盖本报告期部分时间或上一报告期部分月份和本报告期部分月份）的情况，则允许在注明所获活动数据时间区间的基础上进行核算和披露。随着活动数据可得性和及时性的提升，披露主体需尽可能使用最新的一手数据。\n\n表16：范围三类别一手数据和二手数据的示例\n\n完整图表、公式见官方原件：https://www.sse.com.cn/lawandrules/guide/documents/c/10770289/files/b20b7e46ef00426398e4bc1b2aa15cc3.docx"
+    }
+   ]
+  },
+  {
+   "id": "source-11",
+   "title": "气候转型计划",
+   "learningLayer": "guide",
+   "blocks": [
+    {
+     "type": "official_guide",
+     "guideId": "guide-climate-179",
+     "title": "气候转型计划",
+     "learningLayer": "guide",
+     "contentKind": "official_guide_original",
+     "source": "上海证券交易所《第二号 应对气候变化》原文摘录",
+     "content": "上海证券交易所《第二号 应对气候变化》原文摘录\n\n第五章气候相关转型计划\n\n与气候相关的转型计划是指披露主体向低碳经济过渡的目标、行动或资源，包括减少温室气体排放的行动等。对于部分披露主体而言，气候相关转型计划可能是整体业务战略的一部分，因为该计划会调整披露主体的业务模式以应对气候相关风险和机遇。对于其他披露主体，气候相关转型计划可能更狭义地适用于特定产品线、业务部门或一系列公司活动，并与披露主体的整体业务战略并列。\n\n表17：有效气候相关转型计划的特征示例\n\n披露主体制定转型计划涉及对战略的调整，如设立低碳转型相关目标和优先事项，包括减少其运营或价值链的温室气体的排放、加强气候适应能力等，并设定气候相关的短期、中期、长期阶段性目标。\n\n气候相关转型计划涉及的行动包括政策、业务运营、产品和服务等维度。\n\n表18：气候相关转型计划的行动示例\n\n完整图表、公式见官方原件：https://www.sse.com.cn/lawandrules/guide/documents/c/10770289/files/b20b7e46ef00426398e4bc1b2aa15cc3.docx",
+     "fallbackSourceExchange": "SSE",
+     "provenance": "official_guidance",
+     "content_cn": "上海证券交易所《第二号 应对气候变化》原文摘录\n\n第五章气候相关转型计划\n\n与气候相关的转型计划是指披露主体向低碳经济过渡的目标、行动或资源，包括减少温室气体排放的行动等。对于部分披露主体而言，气候相关转型计划可能是整体业务战略的一部分，因为该计划会调整披露主体的业务模式以应对气候相关风险和机遇。对于其他披露主体，气候相关转型计划可能更狭义地适用于特定产品线、业务部门或一系列公司活动，并与披露主体的整体业务战略并列。\n\n表17：有效气候相关转型计划的特征示例\n\n披露主体制定转型计划涉及对战略的调整，如设立低碳转型相关目标和优先事项，包括减少其运营或价值链的温室气体的排放、加强气候适应能力等，并设定气候相关的短期、中期、长期阶段性目标。\n\n气候相关转型计划涉及的行动包括政策、业务运营、产品和服务等维度。\n\n表18：气候相关转型计划的行动示例\n\n完整图表、公式见官方原件：https://www.sse.com.cn/lawandrules/guide/documents/c/10770289/files/b20b7e46ef00426398e4bc1b2aa15cc3.docx"
+    }
+   ]
+  },
+  {
+   "id": "source-12",
+   "title": "气候披露要点",
+   "learningLayer": "guide",
+   "blocks": [
+    {
+     "type": "official_guide",
+     "guideId": "guide-climate-189",
+     "title": "气候披露要点",
+     "learningLayer": "guide",
+     "contentKind": "official_guide_original",
+     "source": "上海证券交易所《第二号 应对气候变化》原文摘录",
+     "content": "上海证券交易所《第二号 应对气候变化》原文摘录\n\n第六章披露要点\n\n一、气候相关治理\n\n根据《指引》规定，披露主体针对可持续发展相关影响、风险和机遇的管理和监督已经建立整体性治理结构和内部制度的，可以对治理要素的内容进行整合披露，无需单独披露以下气候相关治理信息。\n\n披露要点1 气候相关治理机构\n\n1．描述负责监督管理气候相关影响、风险和机遇的治理机构（如董事会、专门委员会等）、管理层设置情况，可通过气候相关治理架构图等方式呈现（详细可参考《第一号总体要求与披露框架》指南中相关内容）。\n\n2．描述气候相关治理机构的人员构成。\n\n3．描述气候相关治理机构的职权范围。\n\n4．描述气候相关治理机构的相关工作任务及目标等。\n\n披露要点2 气候相关治理机构（人员）专业技能和能力\n\n1．描述气候相关治理机构和人员在执行、监督气候相关影响、风险和机遇的战略、制度等方面的专业技能和能力。\n\n2．可描述提高治理机构人员相关专业技能的措施和规划等。\n\n披露要点3 气候相关治理机构（人员）获取信息的机制\n\n1．描述为保障气候相关治理机构和人员及时获取气候影响、风险和机遇相关信息而建立的信息报告机制。\n\n2．描述气候相关治理机构和人员获取气候影响、风险和机遇相关信息的报告方式以及报告频率。\n\n披露要点4 气候相关治理机构（人员）监督情况\n\n1．描述气候相关治理机构和人员监督管理气候相关影响、风险和机遇的目标设定、战略执行、目标实现进展的情况，包括内部控制制度、监督程序、监督措施及考核情况等。\n\n披露要点5 气候相关治理机构将气候相关因素纳入决策的情况\n\n1．描述气候相关治理机构和人员在监督战略实施、重大交易决策、风险管理过程中，将气候相关影响、风险和机遇纳入决策考虑的措施、方法等。\n\n二、气候相关战略\n\n披露要点6 气候相关重大影响\n\n1．定性或定量描述披露主体在气候方面对经济、环境和社会产生的重大影响。\n\n2．描述为监测、预防、管理、控制、减缓气候相关重大影响所采取的措施和行动。\n\n披露要点7 气候相关风险和机遇\n\n1．描述识别出的气候相关风险和机遇。针对识别的每项气候相关风险，可说明其属于气候相关物理风险还是转型风险。\n\n2．针对识别的每项气候相关风险和机遇，明确其可合理预期产生重大影响的时间范围，即短期、中期还是长期。\n\n3．解释披露主体如何定义短期、中期和长期，以及相关定义与公司的发展战略规划和资源分配计划的匹配情况（定义时间范围的具体考量详见《第一号总体要求与披露框架》指南）。\n\n披露要点8 气候相关风险和机遇对商业模式和价值链的影响（鼓励）\n\n1．描述气候相关风险和机遇对商业模式、主要供应商和其他利益相关方的当期影响，并预测未来影响。\n\n2．描述商业模式和价值链中，气候相关风险和机遇集中的领域，如地理区域、设施、资产类型等。\n\n披露要点9 气候相关影响、风险和机遇对公司战略和决策的影响\n\n1．描述为应对气候相关影响、风险和机遇，在战略制定和重大决策过程中所采用的方法，如战略决策机制、管理办法等。\n\n2．描述为实现相关战略目标而制定的计划以及衡量计划进展的定性、定量信息（详细可参考《第一号总体要求与披露框架》指南中“设定和管理目标”相关内容，可与“气候相关转型计划”合并披露）。\n\n披露要点10 气候相关转型计划\n\n1．描述为应对气候相关风险和机遇所制定的转型计划，及制定该计划所依赖的基本假设。\n\n2. 描述为应对气候相关风险和机遇而对当前和未来战略、商业模式和资源分配进行调整的情况。例如，管理或者停止碳、能源或水密集型业务的计划；因需求或者供应链变化导致的资源配置；通过资本支出或者额外研发支出进行业务发展产生的资源配置；以及收购或者剥离等。\n\n3. 描述公司已经或者计划为直接或间接应对气候相关风险和机遇所采取的措施。例如，直接措施包括改进生产工艺或设备、更新设备、搬迁设施、改变产品规格等；间接措施包括通过与客户和供应链合作等。\n\n4. 公司实施转型计划的进展情况。\n\n披露要点11 当期气候相关财务影响\n\n1．定性或定量分析气候相关风险和机遇对披露主体报告期间的财务状况、经营成果和现金流的影响（详细可参考《第一号总体要求与披露框架》指南中相关内容）。定量描述应当结合实际情况披露具体数值或者合理的区间范围。\n\n2. 相关风险和机遇是否会对公司下一年度财务状况、经营成果、现金流产生重大影响。\n\n3．若披露主体确不具备披露财务影响定量信息的能力、相关财务影响无法单独识别，或者因计量的不确定性过大导致该定量信息不具备使用价值的，披露主体应当披露相关财务影响的定性信息，解释未采用定量披露信息的原因，并在合理范围内提供有助于投资者了解相关影响的信息和说明，以及实现定量披露的工作计划、进度和时间表。\n\n披露要点12 预期气候相关财务影响（鼓励）\n\n1．气候相关风险和机遇对公司财务状况、经营成果、现金流在短期、中期和长期内的影响（详细可参考《第一号总体要求与披露框架》指南中相关内容）。\n\n2. 结合披露主体开展与气候相关的投资、资产处置、融资计划等规划，描述财务状况在短期、中期和长期内的变化趋势。\n\n3．结合披露主体管理气候相关风险和机遇的战略，描述经营成果和现金流在短期、中期和长期内的变化趋势。\n\n4．若披露主体确不具备披露财务影响定量信息的能力、相关财务影响无法单独识别，或者因计量的不确定性过大导致该定量信息不具备使用价值的，披露主体应当披露相关财务影响的定性信息，解释未采用定量披露信息的原因，并在合理范围内提供有助于投资者了解相关影响的信息和说明，以及实现定量披露的工作计划、进度和时间表。\n\n披露要点13 气候适应性评估\n\n1．描述披露主体评估的气候变化对其战略和业务模式的影响，以及应对相关影响的方法。\n\n2．描述在评估气候适应性时考虑的重大不确定性因素，如极端天气事件发生概率、强度、政策趋势等。\n\n3．描述在短期、中期和长期内为适应气候变化调整其战略和商业模式的能力。例如，披露主体现有财务资源在应对气候相关风险和把握气候相关机遇时的可获得性、灵活性；披露主体重新配置、重新利用、升级或停用现有资产的能力；披露主体当前和计划在气候相关缓解、适应措施和气候适应性机遇方面投资的影响。\n\n4．鼓励采用情景分析进行气候适应性评估，并披露情景分析使用的输入值信息与关键假设、分析过程等。例如，输入值信息可包括用于分析的气候相关情景及其来源、情景是否与气候相关转型风险或物理风险相关、分析中使用的时间范围以及业务范围等；关键假设可包括披露主体所在国家或地区的气候相关政策、宏观经济形势、国家或者区域层面的因素（例如，当地天气模式、人口统计数据、土地使用及基础设施情况和自然资源等）、能源使用和组合以及技术发展等。\n\n三、气候相关影响、风险及机遇管理\n\n披露要点14 气候相关影响、风险及机遇管理的流程\n\n1．描述评估气候相关影响、风险和机遇的方法。\n\n2． 描述如何评估气候相关影响、风险和机遇发生的可能性、大小和影响的途径。例如，披露主体是否考虑定性因素、定量阈值或者其他标准。\n\n3．描述是否以及如何考虑气候相关风险相较于其他类型风险的优先级。\n\n4．描述如何监测气候相关影响、风险和机遇的情况，如管理机制、具体流程等。\n\n5．描述气候相关影响、风险和机遇管理流程融入公司内部管理流程（如整体风险管理流程）的情况，若发生调整，则披露管理流程调整的情况。\n\n四、气候相关指标与目标\n\n披露要点15 气候相关目标\n\n1．披露主体应当描述根据相关法律法规、《指引》要求以及自身需要设定的气候相关目标。\n\n2. 对于气候相关目标的描述，可包括：具体的目标内容（定性或定量），定量目标包括绝对目标（如温室气体排放总量/净排放量）以及强度目标等；目标所适用的主体范围，如适用于整个报告主体还是仅适用于特定业务单元或区域；目标的适用期间等（详细可参考《第一号总体要求与披露框架》指南相关内容）。若气候相关目标为温室气体减排目标，可与披露要点18中的“减排目标”合并披露。\n\n披露要点16 气候相关目标实现进展\n\n1．披露主体应当描述报告期末相关目标实现情况以及报告期内的进展情况。\n\n2．对于气候相关目标实现进展情况的描述，可包括：衡量气候相关目标进展的基准期；阶段性气候相关目标和中期气候相关目标（如有）；目标实现进展（如已完成、进程中、未完成等，或定量描述报告期内目标完成度）（详细可参考《第一号总体要求与披露框架》指南相关内容）。\n\n披露要点17 温室气体排放量\n\n1．以二氧化碳当量公吨为单位，披露范围一、范围二及范围三（鼓励）温室气体排放量（核算温室气体排放量的方法详见本指南第四章）。\n\n2．按照业务单位或设施、国家或地区、来源类型（燃烧、加工、电力、供暖、制冷和蒸汽等）分类披露温室气体排放量（鼓励）。\n\n3．描述核算温室气体排放量所依据的标准、方法、假设或计算工具。若报告期内核算标准、方法、假设等发生变化的，应当说明原因并披露具体影响。\n\n4．说明核算温室气体排放量的合并方法，如股权比例法、财务控制法、运营控制法等。\n\n5. 说明第三方机构对公司温室气体排放等数据进行核查或鉴证情况（如涉及）。\n\n披露要点18 温室气体减排实践\n\n1．描述披露主体的减排目标（详细可参考《第一号总体要求与披露框架》指南中“设定和管理目标”相关内容）。\n\n2．描述具体减排措施或项目，如管理措施、资金投入、技术开发等。\n\n3．描述减排实际成效，包括按照不同温室气体排放范围分类披露减少的温室气体排放量（换算成二氧化碳当量公吨数），以及温室气体排放强度变化（如涉及）。\n\n4．披露主体可以按照不同减排措施分别披露温室气体减排量。\n\n披露要点19 碳信用额度来源和数量（如涉及）\n\n1．描述所使用的碳信用额度的来源，如国家核证自愿减排量（CCER）和各试点碳市场的碳普惠项目等。\n\n2．以二氧化碳当量公吨为单位，披露公司所使用的碳信用数量。\n\n披露要点20 碳排放配额清缴情况（如涉及）\n\n1．描述报告期内是否在碳排放权交易市场完成清缴履约。\n\n2．描述是否因碳排放权清缴问题，被有关部门要求整改、立案调查或处罚。\n\n披露要点21 全国温室气体自愿减排项目和核证自愿减排量（CCER）的登记与交易情况（如涉及）\n\n1．在全国温室气体自愿减排项目和核证自愿减排量（CCER）登记的项目情况，如项目数量、状态、类型、预计减排量等。\n\n2．披露交易的CCER项目减排量。\n\n披露要点22 参与其他减排机制的项目和减排量登记与交易情况（如涉及）\n\n1．描述参与的其他减排机制项目名称、减排机制类型，以及其他减排机制下登记的项目情况、交易的减排量数量等。\n\n2．描述其他减排机制项目情况，如项目数量、状态、类型、预计减排量等。\n\n附录\n\n温室气体排放量披露模板示例\n\n完整图表、公式见官方原件：https://www.sse.com.cn/lawandrules/guide/documents/c/10770289/files/b20b7e46ef00426398e4bc1b2aa15cc3.docx",
+     "fallbackSourceExchange": "SSE",
+     "provenance": "official_guidance",
+     "content_cn": "上海证券交易所《第二号 应对气候变化》原文摘录\n\n第六章披露要点\n\n一、气候相关治理\n\n根据《指引》规定，披露主体针对可持续发展相关影响、风险和机遇的管理和监督已经建立整体性治理结构和内部制度的，可以对治理要素的内容进行整合披露，无需单独披露以下气候相关治理信息。\n\n披露要点1 气候相关治理机构\n\n1．描述负责监督管理气候相关影响、风险和机遇的治理机构（如董事会、专门委员会等）、管理层设置情况，可通过气候相关治理架构图等方式呈现（详细可参考《第一号总体要求与披露框架》指南中相关内容）。\n\n2．描述气候相关治理机构的人员构成。\n\n3．描述气候相关治理机构的职权范围。\n\n4．描述气候相关治理机构的相关工作任务及目标等。\n\n披露要点2 气候相关治理机构（人员）专业技能和能力\n\n1．描述气候相关治理机构和人员在执行、监督气候相关影响、风险和机遇的战略、制度等方面的专业技能和能力。\n\n2．可描述提高治理机构人员相关专业技能的措施和规划等。\n\n披露要点3 气候相关治理机构（人员）获取信息的机制\n\n1．描述为保障气候相关治理机构和人员及时获取气候影响、风险和机遇相关信息而建立的信息报告机制。\n\n2．描述气候相关治理机构和人员获取气候影响、风险和机遇相关信息的报告方式以及报告频率。\n\n披露要点4 气候相关治理机构（人员）监督情况\n\n1．描述气候相关治理机构和人员监督管理气候相关影响、风险和机遇的目标设定、战略执行、目标实现进展的情况，包括内部控制制度、监督程序、监督措施及考核情况等。\n\n披露要点5 气候相关治理机构将气候相关因素纳入决策的情况\n\n1．描述气候相关治理机构和人员在监督战略实施、重大交易决策、风险管理过程中，将气候相关影响、风险和机遇纳入决策考虑的措施、方法等。\n\n二、气候相关战略\n\n披露要点6 气候相关重大影响\n\n1．定性或定量描述披露主体在气候方面对经济、环境和社会产生的重大影响。\n\n2．描述为监测、预防、管理、控制、减缓气候相关重大影响所采取的措施和行动。\n\n披露要点7 气候相关风险和机遇\n\n1．描述识别出的气候相关风险和机遇。针对识别的每项气候相关风险，可说明其属于气候相关物理风险还是转型风险。\n\n2．针对识别的每项气候相关风险和机遇，明确其可合理预期产生重大影响的时间范围，即短期、中期还是长期。\n\n3．解释披露主体如何定义短期、中期和长期，以及相关定义与公司的发展战略规划和资源分配计划的匹配情况（定义时间范围的具体考量详见《第一号总体要求与披露框架》指南）。\n\n披露要点8 气候相关风险和机遇对商业模式和价值链的影响（鼓励）\n\n1．描述气候相关风险和机遇对商业模式、主要供应商和其他利益相关方的当期影响，并预测未来影响。\n\n2．描述商业模式和价值链中，气候相关风险和机遇集中的领域，如地理区域、设施、资产类型等。\n\n披露要点9 气候相关影响、风险和机遇对公司战略和决策的影响\n\n1．描述为应对气候相关影响、风险和机遇，在战略制定和重大决策过程中所采用的方法，如战略决策机制、管理办法等。\n\n2．描述为实现相关战略目标而制定的计划以及衡量计划进展的定性、定量信息（详细可参考《第一号总体要求与披露框架》指南中“设定和管理目标”相关内容，可与“气候相关转型计划”合并披露）。\n\n披露要点10 气候相关转型计划\n\n1．描述为应对气候相关风险和机遇所制定的转型计划，及制定该计划所依赖的基本假设。\n\n2. 描述为应对气候相关风险和机遇而对当前和未来战略、商业模式和资源分配进行调整的情况。例如，管理或者停止碳、能源或水密集型业务的计划；因需求或者供应链变化导致的资源配置；通过资本支出或者额外研发支出进行业务发展产生的资源配置；以及收购或者剥离等。\n\n3. 描述公司已经或者计划为直接或间接应对气候相关风险和机遇所采取的措施。例如，直接措施包括改进生产工艺或设备、更新设备、搬迁设施、改变产品规格等；间接措施包括通过与客户和供应链合作等。\n\n4. 公司实施转型计划的进展情况。\n\n披露要点11 当期气候相关财务影响\n\n1．定性或定量分析气候相关风险和机遇对披露主体报告期间的财务状况、经营成果和现金流的影响（详细可参考《第一号总体要求与披露框架》指南中相关内容）。定量描述应当结合实际情况披露具体数值或者合理的区间范围。\n\n2. 相关风险和机遇是否会对公司下一年度财务状况、经营成果、现金流产生重大影响。\n\n3．若披露主体确不具备披露财务影响定量信息的能力、相关财务影响无法单独识别，或者因计量的不确定性过大导致该定量信息不具备使用价值的，披露主体应当披露相关财务影响的定性信息，解释未采用定量披露信息的原因，并在合理范围内提供有助于投资者了解相关影响的信息和说明，以及实现定量披露的工作计划、进度和时间表。\n\n披露要点12 预期气候相关财务影响（鼓励）\n\n1．气候相关风险和机遇对公司财务状况、经营成果、现金流在短期、中期和长期内的影响（详细可参考《第一号总体要求与披露框架》指南中相关内容）。\n\n2. 结合披露主体开展与气候相关的投资、资产处置、融资计划等规划，描述财务状况在短期、中期和长期内的变化趋势。\n\n3．结合披露主体管理气候相关风险和机遇的战略，描述经营成果和现金流在短期、中期和长期内的变化趋势。\n\n4．若披露主体确不具备披露财务影响定量信息的能力、相关财务影响无法单独识别，或者因计量的不确定性过大导致该定量信息不具备使用价值的，披露主体应当披露相关财务影响的定性信息，解释未采用定量披露信息的原因，并在合理范围内提供有助于投资者了解相关影响的信息和说明，以及实现定量披露的工作计划、进度和时间表。\n\n披露要点13 气候适应性评估\n\n1．描述披露主体评估的气候变化对其战略和业务模式的影响，以及应对相关影响的方法。\n\n2．描述在评估气候适应性时考虑的重大不确定性因素，如极端天气事件发生概率、强度、政策趋势等。\n\n3．描述在短期、中期和长期内为适应气候变化调整其战略和商业模式的能力。例如，披露主体现有财务资源在应对气候相关风险和把握气候相关机遇时的可获得性、灵活性；披露主体重新配置、重新利用、升级或停用现有资产的能力；披露主体当前和计划在气候相关缓解、适应措施和气候适应性机遇方面投资的影响。\n\n4．鼓励采用情景分析进行气候适应性评估，并披露情景分析使用的输入值信息与关键假设、分析过程等。例如，输入值信息可包括用于分析的气候相关情景及其来源、情景是否与气候相关转型风险或物理风险相关、分析中使用的时间范围以及业务范围等；关键假设可包括披露主体所在国家或地区的气候相关政策、宏观经济形势、国家或者区域层面的因素（例如，当地天气模式、人口统计数据、土地使用及基础设施情况和自然资源等）、能源使用和组合以及技术发展等。\n\n三、气候相关影响、风险及机遇管理\n\n披露要点14 气候相关影响、风险及机遇管理的流程\n\n1．描述评估气候相关影响、风险和机遇的方法。\n\n2． 描述如何评估气候相关影响、风险和机遇发生的可能性、大小和影响的途径。例如，披露主体是否考虑定性因素、定量阈值或者其他标准。\n\n3．描述是否以及如何考虑气候相关风险相较于其他类型风险的优先级。\n\n4．描述如何监测气候相关影响、风险和机遇的情况，如管理机制、具体流程等。\n\n5．描述气候相关影响、风险和机遇管理流程融入公司内部管理流程（如整体风险管理流程）的情况，若发生调整，则披露管理流程调整的情况。\n\n四、气候相关指标与目标\n\n披露要点15 气候相关目标\n\n1．披露主体应当描述根据相关法律法规、《指引》要求以及自身需要设定的气候相关目标。\n\n2. 对于气候相关目标的描述，可包括：具体的目标内容（定性或定量），定量目标包括绝对目标（如温室气体排放总量/净排放量）以及强度目标等；目标所适用的主体范围，如适用于整个报告主体还是仅适用于特定业务单元或区域；目标的适用期间等（详细可参考《第一号总体要求与披露框架》指南相关内容）。若气候相关目标为温室气体减排目标，可与披露要点18中的“减排目标”合并披露。\n\n披露要点16 气候相关目标实现进展\n\n1．披露主体应当描述报告期末相关目标实现情况以及报告期内的进展情况。\n\n2．对于气候相关目标实现进展情况的描述，可包括：衡量气候相关目标进展的基准期；阶段性气候相关目标和中期气候相关目标（如有）；目标实现进展（如已完成、进程中、未完成等，或定量描述报告期内目标完成度）（详细可参考《第一号总体要求与披露框架》指南相关内容）。\n\n披露要点17 温室气体排放量\n\n1．以二氧化碳当量公吨为单位，披露范围一、范围二及范围三（鼓励）温室气体排放量（核算温室气体排放量的方法详见本指南第四章）。\n\n2．按照业务单位或设施、国家或地区、来源类型（燃烧、加工、电力、供暖、制冷和蒸汽等）分类披露温室气体排放量（鼓励）。\n\n3．描述核算温室气体排放量所依据的标准、方法、假设或计算工具。若报告期内核算标准、方法、假设等发生变化的，应当说明原因并披露具体影响。\n\n4．说明核算温室气体排放量的合并方法，如股权比例法、财务控制法、运营控制法等。\n\n5. 说明第三方机构对公司温室气体排放等数据进行核查或鉴证情况（如涉及）。\n\n披露要点18 温室气体减排实践\n\n1．描述披露主体的减排目标（详细可参考《第一号总体要求与披露框架》指南中“设定和管理目标”相关内容）。\n\n2．描述具体减排措施或项目，如管理措施、资金投入、技术开发等。\n\n3．描述减排实际成效，包括按照不同温室气体排放范围分类披露减少的温室气体排放量（换算成二氧化碳当量公吨数），以及温室气体排放强度变化（如涉及）。\n\n4．披露主体可以按照不同减排措施分别披露温室气体减排量。\n\n披露要点19 碳信用额度来源和数量（如涉及）\n\n1．描述所使用的碳信用额度的来源，如国家核证自愿减排量（CCER）和各试点碳市场的碳普惠项目等。\n\n2．以二氧化碳当量公吨为单位，披露公司所使用的碳信用数量。\n\n披露要点20 碳排放配额清缴情况（如涉及）\n\n1．描述报告期内是否在碳排放权交易市场完成清缴履约。\n\n2．描述是否因碳排放权清缴问题，被有关部门要求整改、立案调查或处罚。\n\n披露要点21 全国温室气体自愿减排项目和核证自愿减排量（CCER）的登记与交易情况（如涉及）\n\n1．在全国温室气体自愿减排项目和核证自愿减排量（CCER）登记的项目情况，如项目数量、状态、类型、预计减排量等。\n\n2．披露交易的CCER项目减排量。\n\n披露要点22 参与其他减排机制的项目和减排量登记与交易情况（如涉及）\n\n1．描述参与的其他减排机制项目名称、减排机制类型，以及其他减排机制下登记的项目情况、交易的减排量数量等。\n\n2．描述其他减排机制项目情况，如项目数量、状态、类型、预计减排量等。\n\n附录\n\n温室气体排放量披露模板示例\n\n完整图表、公式见官方原件：https://www.sse.com.cn/lawandrules/guide/documents/c/10770289/files/b20b7e46ef00426398e4bc1b2aa15cc3.docx"
+    }
+   ]
+  },
+  {
+   "id": "source-13",
+   "title": "相关标准与资源",
+   "learningLayer": "practical",
+   "blocks": [
+    {
+     "type": "external",
+     "title": "相关标准与资源",
+     "items": [
+      {
+       "name": "企业温室气体排放核算与报告指南（各行业）",
+       "type": "国家标准"
+      },
+      {
+       "name": "生态环境部电力平均二氧化碳排放因子",
+       "type": "官方数据"
+      },
+      {
+       "name": "GHG Protocol 温室气体核算体系",
+       "type": "国际标准"
+      },
+      {
+       "name": "IPCC 第六次评估报告 GWP值",
+       "type": "国际标准"
+      }
+     ],
+     "contentKind": "ai_structured_summary",
+     "sourceVerification": "editorial_not_official",
+     "isOfficialTranslation": false,
+     "provenanceLabel": "AI建议",
+     "learningLayer": "practical",
+     "provenance": "ai_assistance"
+    }
+   ]
+  },
+  {
+   "id": "sse-casebook",
+   "title": "沪市出海企业ESG管理实践案例（上交所案例集）",
+   "learningLayer": "practical",
+   "blocks": [
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "注：本栏案例转录自上海证券交易所《沪市出海企业ESG管理实践案例集》（2026 年 11 月）。案例中的“中证 ESG 评级”为 2026 年 9 月期评价结果（案例集原注：2026 年 9 月期，下同）。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "**案例 1　洛阳钼业（中证 ESG 评级 AAA，案例集第 12 页起）**\n洛阳钼业为一家拥有多元化业务、世界级资源的跨国矿业企业，主要从事有色金属的采、选、冶等矿山采掘及加工业务和金属贸易业务。公司主要业务分布于亚洲、非洲、南美洲和欧洲，是全球领先的铜、钴、钼、钨、铌生产商，同时金属贸易业务位居全球前列。\n\n**一、治理：气候议题深度融入治理体系**\n• 明确不同治理层级关于气候变化事宜的具体责任、监督频率和机制，确保跨境运营中自上而下的全面管理和有效执行\n公司将气候相关责任纳入公司的ESG治理体系，于“董事会—执行管理层—业务单元”三层ESG管治结构中，明确不同治理层级关于气候变化事宜的具体责任、沟通频率和机制，确保自上而下的全面管理和有效执行。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：洛阳钼业2025年度可持续发展报告（案例集第 12 页）](assets/ashare-cases/p012-001.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "• 将气候变化列为董事会例行审议和决策的重要议题\nESG和气候变化是公司董事会例行审议和决策的重要议题。战略及可持续发展委员会于每年度向董事会进行汇报，确保董事会定期了解气候相关事务的进展情况，并及时将气候相关考虑因素纳入公司战略规划、业务模式及其他决策过程中。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：洛阳钼业2025年度可持续发展报告（案例集第 13 页）](assets/ashare-cases/p013-002.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n**二、战略与管理：构建多情景气候风险分类评估及分区域差异化应对方法**\n• 情景分析设定两组高对比性的未来全球气候变化情景\n气候变化在不同时间范围内产生的影响具有不确定性，情景分析能支持公司更全面地评估气候相关风险和机遇给业务带来的潜在影响，从而更准确地制定气候战略规划和风险管理措施。为充分考虑气候变化导致的物理风险及转型风险，公司设定具有强对比性的两组未来全球气候变化情景，用以比较公司在执行2025年碳中和路线情况下的不同影响程度。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：洛阳钼业2025年度可持续发展报告（案例集第 14 页）](assets/ashare-cases/p014-003.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：洛阳钼业2025年度可持续发展报告（案例集第 14 页）](assets/ashare-cases/p014-004.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "• 基于全球不同矿山资产的地域环境与极端气候事件差异化特征，分资产、分国别、分类型测算气候物理风险等级\n随着全球气候变化不断加剧，如极端高温、洪水、干旱和山火等极端气候事件可能导致洛阳钼业的设备设施受损、生产中断、供应链紧张，甚至可能对员工安全和社区关系产生负面影响。识别、评估和管理每个矿区面临的潜在物理风险是洛阳钼业气候风险管理的当务之急。为确保风险评估的时效性，2025年初公司基于最新的物理风险数据库对分布在中国、巴西及刚果（金）的6个主要矿业资产开展了新一轮物理风险评估。以2020年为基准年，公司通过进一步的情景模拟，对各矿山资产在高排放（SSP5-8.5）和低排放情景（SSP1-2.6）下的中期和长期可能面临的物理风险水平进行测算，再应用资产价值相关加权，针对集团层面的矿山资产所面临的物理风险开展评估。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![案例原文配图：案例集第 15 页](assets/ashare-cases/p015-005.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![案例原文配图：案例集第 15 页](assets/ashare-cases/p015-006.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：洛阳钼业2025年度可持续发展报告（案例集第 16 页）](assets/ashare-cases/p016-007.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "• 结合各矿区资产所处地气候物理风险评估结果，制定差异化应对措施\n1）刚果（金）的风险评估点包括TFM矿区和KFM矿区，依据风险测算结果，两个资产所面临的重大物理风险类型及影响水平一致。刚果（金）的气候整体相对适宜且稳定，极端天气事件发生概率较小，但气候变化导致的降雨模式改变仍使刚果（金）可能面临干旱风险。虽然干旱在中长期来看影响较低，但每年持续较长时间的旱季仍使两大矿区面临着山火和极端高温等中风险。为有效地减轻这些物理风险带来的影响，提升风险抵御力，TFM和KFM两大矿区均采取一系列应对措施。针对旱季带来的粉尘问题，通过采用抑尘剂和洒水等措施减轻对道路运输的影响。提升用水循环率、节约用水、建设蓄水设施等以减少旱季用水压力影响。同时，通过改进矿区露天采坑和尾矿库设计、加强相关应急预案和演练、强化日常监测与巡视等方式，提升矿区全面应对气候相关突发事件的能力。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：洛阳钼业2025年度可持续发展报告（案例集第 17 页）](assets/ashare-cases/p017-008.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：洛阳钼业2025年度可持续发展报告（案例集第 17 页）](assets/ashare-cases/p017-009.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "2）根据洛阳钼业巴西各生产单位的地理分布情况，公司将巴西的风险评估点分为三组，并通过资产情况加权得出评估成果。巴西运营地当前面临的主要物理风险为极端高温、干旱和山火，同时，库巴唐化工厂（PCB）亦面临较低程度的暴雨洪涝、滑坡风险。为了解决持续高温与干旱引发的用水紧张问题，公司持续推进提升水循环利用、修建蓄水设施、帮助当地社区维护泉眼以补充地下水等措施。另外，由于巴西主要为水电，干旱会导致电力供应紧张和电价上涨，为此公司加快能源替代多样化以缓解电力供应问题，并通过与当地政府签订长期电价协议以缓解电价波动带来的风险。同时，在高排放情景下，山火影响程度在长期可能从低风险转化为中风险。针对山火风险，洛钼巴西加强了对运营地点和周边森林的监控措施，通过卫星系统进行实时监测和提醒，以保证相关风险的及时和有效应对。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：洛阳钼业2025年度可持续发展报告（案例集第 18 页）](assets/ashare-cases/p018-010.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "3）中国三道庄钼钨矿区面临的物理风险主要包括暴雨洪涝、滑坡、山火、干旱（低风险），以及极端高温（中风险）。为缓解干旱及当地用水需求增长带来的用水压力，目前公司采取了提升循环用水率、监测水资源等措施，以减少新水使用。针对矿区面临的滑坡风险，公司对标高标准对露天矿边坡和尾矿库进行加固和升级，定期修订应急预案和组织应急演练，并不断加强各项相关数据指标监测及巡查力度，以确保运营的安全性和稳定性。公司积极应用无人技术，减少极端高温情况对人工作业的影响。为有效降低暴雨洪涝带来的潜在风险，三道庄按国际领先标准设计排水系统并结合防洪设施定期升级及智能化监测与雨季专项巡查机制，构建多层次暴雨洪涝风险防控体系。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：洛阳钼业2025年度可持续发展报告（案例集第 19 页）](assets/ashare-cases/p019-011.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n**三、指标与目标：严格论证制定路线图锚定碳中和目标**\n• 碳中和目标提出经过严格分析论证，路线图增强目标实现的可预期性\n1）温室气体排放现状核算：按照公司矿业资产所在国分布，即中国、刚果（金）、澳大利亚和巴西，分析各国别不同主体在2022年的温室气体排放情况。2022年，全集团碳排放量约为132万tCO2e，其中刚果（金）碳排放量最高，中国区的碳排放量第二，澳大利亚的碳排放量第三，巴西区的碳排放量占比最小。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![案例原文配图：案例集第 19 页](assets/ashare-cases/p019-012.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业碳中和路线图及行动方案（案例集第 20 页）](assets/ashare-cases/p020-013.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "2）2050年温室气体排放量预测：参考国际能源署（IEA）净零排放情景（Net-ZeroEmission,NZE），并在考虑公司未来产能计划的基础上进行2050年碳排放预测。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业碳中和路线图及行动方案（案例集第 20 页）](assets/ashare-cases/p020-014.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "3）基于最严格的情景设定及业务所在地政策，制定公司碳中和战略目标：参考IPCC第六次评估报告中最严格的情景（即IPCCSSP1-1.9情景，最有可能实现本世纪末全球平均气温上升在1.5°C以内的目标）及该情景提出的相应的政策和技术路径，结合业务所在地政策，制定公司的碳中和战略目标。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业碳中和路线图及行动方案（案例集第 21 页）](assets/ashare-cases/p021-015.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业碳中和路线图及行动方案（案例集第 21 页）](assets/ashare-cases/p021-016.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业碳中和路线图及行动方案（案例集第 21 页）](assets/ashare-cases/p021-017.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "4）开展减碳技术与资产所在国适配度研究：基于对市场成熟度、技术特点及挑战等因素的分析，结合洛阳钼业资产所在国的自然禀赋、政策支持度和社会经济环境进行综合考虑，开展了减碳技术与资产国适配度分析。为了实现全集团在范围一和范围二的共同减碳，减碳技术比选主要从工程设备升级和能源结构调整两方面开展研究，公司优选7项适用于矿区的减碳技术措施，分别为电力替代、氢燃料替代、天然气替代、生物柴油替代、光伏发电、风力发电和水力发电。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业碳中和路线图及行动方案（案例集第 22 页）](assets/ashare-cases/p022-018.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业碳中和路线图及行动方案（案例集第 22 页）](assets/ashare-cases/p022-019.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "5）基于不同国别矿山推荐的技术组合进行减碳技术组合比选：通过减碳技术的适配度分析，结合各国业务的排放情况，选择三种技术组合方案。①组合一：抵消机制，被动方案。该方案不涉及资产投资，仅通过购买碳信用额度来抵消自身的碳排放量。②组合二：电动化替代-可再生能源，主动方案。通过更换工程设备、调整能源结构，根本改善对化石能源的依赖。方案在不涉及抵消机制的情况下，采用较为具有前景并受地方社会经济条件限制较小的电动化替代，以及各国自然条件和政策环境都满足要求的光伏发电。③组合三：清洁能源替代-抵消机制，折中方案。该方案对能源结构仅做部分调整，对于社会经济条件欠发达国家，采用碳排放较低的清洁能源替代和抵消机制相结合；对于社会经济条件较稳定的国家，采用不同种类的新能源和新兴的工程设备。对三个减碳技术组合在合规、技术、市场、声誉方面的绩效进行分析，结合不同国别矿山推荐的技术组合的分析结果，选出较有优势的方案。组合二（电动化替代+可再生能源）作为最主动的减碳方案在合规、技术、市场、声誉四方面均表现较优，在不考虑经济绩效的情况下，组合二能够实现源头的根本性减排，在三个组合中最具优势。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业碳中和路线图及行动方案（案例集第 23 页）](assets/ashare-cases/p023-020.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "6）碳中和路线比选：综合考虑碳中和技术组合、启动时间、实施节奏组合的方式形成的45种碳中和路线，在对经济成本比选、公司2030年碳达峰的战略目标、投资节奏合理化、技术进步等因素分析后，多方位地进行各种方案的综合比选。①启动时间：为了比较不同启动时间对于碳中和计划的影响程度，拟定五个碳中和方案启动时间，分别为2025年、2030年、2035年、2040年和2045年。②实施节奏：为了比较不同实施节奏对碳排放、经济成本、气候变化的影响，拟定三种碳中和路线的实施节奏，分别为“匀速减排”（每年减排目标为固定值，不变化）、“加速减排”（前期减排目标低，后期减排目标高，减排目标逐年提高）和“减速减排”（前期减排目标高，后期减排目标低，减排目标逐年降低）。基于3种碳中和技术组合、5个不同启动时间和3种不同减排节奏，通过交叉组合的方式可以形成45种碳中和路线。③经济成本比选：在确定了碳中和战略目标的基础上，公司探索不同碳中和路线的经济效益表现。下图展示了45种碳中和路线的总费用。组合一，启动越晚，总费用越低；对于组合二和组合三，启动越早，其总费用越低；组合一的总费用最高，组合三次之，组合二最低。④投资合理性：企业若前期大规模投资尚未成熟的减排技术，可能会带来较重的财务负担和风险。而后期加快碳中和投资可以帮助公司对减碳技术和低碳产品市场进行更充分的分析和甄别，更理性地进行投资。⑤技术因素：未来技术进步、成本下降有助于享受更多技术发展红利和更低廉的投资运维费用。信息技术、人工智能、云计算和大数据、物联网等新兴技术都将在未来帮助公司实现数字化转型、智能化生产，并为创新发展提供基础。若前期以最大投资力度实施减排措施，一些技术仍存在较多不确定性，可能会给公司带来一定的技术转型风险。因此，前期减少投入、“小步快走”模式有助于洛阳钼业各矿区稳健有序熟悉和了解新措施技术，具备长期优势。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业碳中和路线图及行动方案（案例集第 25 页）](assets/ashare-cases/p025-021.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业碳中和路线图及行动方案（案例集第 25 页）](assets/ashare-cases/p025-022.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "7）最终制定碳中和路线图和行动方案：综合考虑前述的各种因素，公司最终选择的碳中和路线图为“高效节能+电动化替代+可再生能源+末端碳捕集”综合技术方案，其中电动化替代+可再生能源的最佳推广时间为2030年，并且采用逐年加速减排的策略实现碳中和。在2050年前，公司预计投入不少于15亿美元用于实施碳中和行动方案。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业碳中和路线图及行动方案（案例集第 26 页）](assets/ashare-cases/p026-023.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n**四、指标与目标：针对范围三温室气体排放披露难点，从方法学入手为公司在全球经营范围内的核算工作提供统一指南**\n• 统一核算方法、数据来源等\n方法学明确了公司开展范围三温室气体排放核算的核算方法、组织和核算边界、活动水平数据来源、排放因子获取方法和关键假设等内容。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业范围三温室气体排放核算方法学报告（案例集第 26 页）](assets/ashare-cases/p026-024.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业范围三温室气体排放核算方法学报告（案例集第 26 页）](assets/ashare-cases/p026-025.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "• 结合国际主流范围三核算方法编制方法学文件\n依据相关性（温室气体排放清单可以适当反映公司范围三温室气体排放状况，并满足公司内部和外部用户的决策需要）、完整性（说明和报告全部温室气体排放源和活动，披露并解释排除项及其理由）、一致性（未来年度一致采用，如有变更及时修订并对外披露）、透明性、准确性（尽可能确保温室气体排放的量化不会系统性地大于或小于实际排放）原则，反映公司实际的温室气体排放情况。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业范围三温室气体排放核算方法学报告（案例集第 27 页）](assets/ashare-cases/p027-026.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业范围三温室气体排放核算方法学报告（案例集第 27 页）](assets/ashare-cases/p027-027.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "• 明确范围三排放核算类别、各类别核算方法，全球口径统一\n公司对其运营控制的资产核算范围三价值链上下游全部相关类别的温室气体排放。只有当评估后确认公司的生产运营完全不涉及某类别排放时，该类别才会被排除，任何被排除的范围三类别均被说明及记录。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业范围三温室气体排放核算方法学报告（案例集第 28 页）](assets/ashare-cases/p028-028.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业范围三温室气体排放核算方法学报告（案例集第 28 页）](assets/ashare-cases/p028-029.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：公司官网—洛阳钼业范围三温室气体排放核算方法学报告（案例集第 28 页）](assets/ashare-cases/p028-030.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n来源：上海证券交易所《沪市出海企业ESG管理实践案例集》（2026年11月），案例 1；图表出处见各图下方标注"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "**案例 2　中远海控（中证 ESG 评级 AAA，案例集第 28 页起）**\n中远海控主要通过全资子公司中远海运集运和间接控股子公司东方海外国际经营国际、国内集装箱运输服务及相关业务。公司凭借全球化经营、一体化服务的集装箱运输网络，积极打造全球数字化供应链服务，为全球客户和上下游合作伙伴创造更高价值。\n\n**一、治理**\n• 建立三级治理架构，将气候相关风险与机遇纳入公司战略与决策流程，确保董事会成员具备与职责相匹配的专业能力\n为有效推进气候战略落实与风险应对，中远海控建立了“董事会—ESG管理办公室—各可持续发展事项相关职能部门”三级治理架构，全面统筹涵盖气候变化在内的可持续发展议题。其中，董事会作为公司气候风险管理的最高责任机构，在决策层中发挥核心作用；\nESG管理办公室由中远海控管理层及可持续发展核心部门的管理人员组成，负责就气候变化应对策略做出最终决策；ESG执行层由公司可持续发展事项相关职能部门负责人组成，负责气候风险的识别、评估及应对策略的制定等工作。中远海控已将气候相关风险与机遇纳入公司战略与决策流程，ESG管理办公室定期向董事会汇报气候相关风险与机遇相关工作，并进行专项研讨，频率为至少每年一次。为确保董事会成员具备与职责相匹配的专业能力，集团定期邀请外部专家，面向董事会成员及相关职能部门负责人开展气候议题培训与知识宣导。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：中远海控2025年度可持续发展报告（案例集第 29 页）](assets/ashare-cases/p029-031.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：中远海控2025年度可持续发展报告（案例集第 29 页）](assets/ashare-cases/p029-032.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n**二、战略**\n• 基于气候情景分析结果，量化识别气候当期及预期财务影响\n公司运用情景分析的方式，评估不同气候变化情景对集团业务的影响程度。公司参考了联合国政府间气候变化专门委员会（IPCC）制定的代表性浓度路径RCP2.6与RCP4.5，以及国际能源署（IEA）模拟的既定政策情景（STEPS）和2050年净零排放情景（NZE）数据。为了解气候变化的财务影响，公司基于情景分析的结果，结合运营占比以及管理现状，筛选确定3个重要的实体风险和4个重要的转型风险，对气候风险的当期与预期（2030年）财务影响进行分析。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：中远海控2025年度可持续发展报告（案例集第 30 页）](assets/ashare-cases/p030-033.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：中远海控2025年度可持续发展报告（案例集第 30 页）](assets/ashare-cases/p030-034.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "• 制定气候风险适应计划，增强业务在气候变化背景下的长期韧性\n在气候实体风险方面，公司制定了事件应急预案，以适应由于极端天气造成的人员、生产及财产损失。中远海控依据防台防汛操作规程，明确了台风与汛情发生时各级管理机构的职责，确保能够及时、有效、规范地采取应对措施，提升整体应急指挥效能。同时，在航运过程中，公司通过应用气象导航系统，协助船舶规划最优航线，主动避开恶劣天气区域，保障航行安全。中远海运港口则制定了《防台防汛管理规定》《极端恶劣天气应急预案》等相关制度与预案，为应对极端天气引发的自然灾害提供了明确的政策指引，确保各附属控股码头能够依规采取恰当措施。此外，港口定期组织开展极端天气应急演练，加强防台防汛设施设备的维护保养，并在台风汛期严格执行巡检制度。\n• 开展绿色船队建设、打造绿色港口等气候缓解举措\n公司持续升级智能分析平台，基于优化后的船舶油耗模型与月度滚动校准数据，精准指导生物燃油与甲醇的加注策略；同时严格依据FuelEU规则科学调配生物燃料使用比例，确保在满足环保要求的同时实现综合成本最优。截至报告期末中远海运集运全船队平均碳强度为88.4gCO2/MJ，低于欧盟FuelEU标准基线89.34gCO2/MJ。公司在新建船设计和现有船舶升级改造中，稳步推进现有船舶的双燃料发动机改造，大力推广生物燃油使用，打造绿色船队；持续深化船舶燃油精细化管理，通过制度协同与技术应用双管齐下，全面提升燃料油使用效率；通过技术升级、岸电常态化使用、清洁能源替代与智慧运营，降低了港口碳排放强度。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：中远海控2025年度可持续发展报告（案例集第 32 页）](assets/ashare-cases/p032-035.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：中远海控2025年度可持续发展报告（案例集第 32 页）](assets/ashare-cases/p032-036.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：中远海控2025年度可持续发展报告（案例集第 32 页）](assets/ashare-cases/p032-037.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n**三、指标与目标**\n• 设定明确的温室气体排放目标\n公司设定明确的温室气体排放目标——2030年较2019年，集装箱运输业务温室气体排放强度降低19%；2030年较2020年，控股码头温室气体排放强度降低20%，最晚2060年实现碳中和，并通过打造绿色船舶、推进节能减碳与排放管理等一系列举措，朝目标稳步推进。\n• 健全指标与目标的监测评估机制，持续追踪目标达成情况\n为确保气候行动战略及相关风险管理措施有效落实，集团对温室气体排放进行持续监控与定期披露，持续追踪目标达成情况以量化评估减排行动成效。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：中远海控2025年度可持续发展报告（案例集第 33 页）](assets/ashare-cases/p033-038.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n来源：上海证券交易所《沪市出海企业ESG管理实践案例集》（2026年11月），案例 2；图表出处见各图下方标注"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "**案例 3　均胜电子（中证 ESG 评级 AAA，案例集第 33 页起）**\n均胜电子是一家全球领先的智能汽车科技解决方案提供商，主要致力于智能座舱、智能网联、智能驾驶、新能源管理和汽车安全系统等的研发、制造与服务。均胜电子总部位处中国浙江省宁波市，并在全球设有超过25个研发中心和超过60个生产基地，覆盖亚洲、欧洲和北美等主要汽车市场。截至报告期末，全球员工总数已超过4万人。\n\n**一、治理**\n• 构建气候相关议题治理架构，强化从管理层到全体员工在气候风险识别、机遇挖掘与应对策略等方面的知识储备与实操技能\n公司构建了由董事会、战略与ESG委员会、ESG工作小组以及可持续发展专职部门组成的四级气候相关议题治理架构，明确各层级工作职责。在决策层面，由董事会统筹包括气候相关议题在内的ESG工作全局，每年至少一次听取战略与ESG委员会报告，审议气候相关规划、目标及实施路径；战略与ESG委员会作为气候相关风险与机遇治理主体，负责为董事会决策提供支撑，并定期汇报应对气候变化相关工作进展和成果。在管理层面，由ESG工作小组负责评估及管理公司日常经营所涉及的气候及其他ESG相关事宜，提议气候相关目标，并监督检查目标进展，评估气候相关风险与机遇带来的影响，定期向战略与ESG委员会汇报进展。在执行层面，公司设立可持续发展专职部门及管理人员，统筹协调各部门、各子公司的沟通衔接，保障董事会、战略与ESG委员会、ESG工作小组及各事业部间的信息及时、准确传递。为提升公司各层级人员在气候治理方面的专业能力，公司定期开展气候专题培训，系统强化从管理层到全体员工在气候风险识别、机遇挖掘与应对策略等方面的知识储备与实操技能。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：均胜电子2025年度可持续发展报告（案例集第 34 页）](assets/ashare-cases/p034-039.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：均胜电子2025年度可持续发展报告（案例集第 34 页）](assets/ashare-cases/p034-040.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n**二、战略**\n• 制定系统性、分阶段的气候转型计划，力争于2040年实现核心运营碳中和的气候目标\n公司在全集团层面主动设立企业碳中和目标，并稳步推进碳中和战略转型计划。公司碳中和战略转型计划基于全球低碳转型发展趋势、国家“双碳”政策实施节奏，依托可再生能源技术应用成熟度、电气化替代可行性及集团整体运营布局等关键因素推进；计划通过系统性、分阶段提升可再生能源应用比例、推进电气化转型等举措，力争于2040年实现核心运营碳中和的气候目标。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：均胜电子2025年度可持续发展报告（案例集第 35 页）](assets/ashare-cases/p035-041.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "• 参考联合国政府间气候变化专门委员会（IPCC）低、高两种排放情景，系统评估各运营场所的气候物理风险等级、预期财务影响\n1）明确气候物理风险情景分析清单、关键数据及假设、评估灾害类型：基于联合国政府间气候变化专门委员会（IPCC）RCP2.6、RCP8.5两种低、高排放情景，对公司四个事业部共计超过200个运营场所（包括工厂、研发中心、办公场所、物流仓储中心等）所面临的物理风险进行系统评估，分析其面临的海平面上升、干旱、洪涝等气候灾害事件在发生频率、强度及影响范围上的变化趋势。2）\n结合各场所的运营模式特点及全球地理分布、不同场所在各类气候灾害下的脆弱性与敏感度，对公司运营场所系统开展气候物理风险评估。结合各场所的运营模式特点及全球地理分布，公司进一步分析了不同场所在各类气候灾害下的脆弱性与敏感度，对各运营场所的物理风险等级暴露度进行评估，并形成评估结果。公司高度关注各运营场所的物理风险暴露程度和易受物理风险影响的程度，在四个事业部的工厂类运营场所中分别选取物理风险暴露度较高的前两个点位进行深度分析，测算主要物理风险类型（野火、飓风、洪涝）下的各类实体资产物理风险在险价值，并将其作为气候物理风险影响量化的财务指标。情景分析结果显示，公司整体物理风险暴露规模处于可控区间，各运营场所可能受上述三类灾害影响的物理风险在险价值均低于其实体资产规模的3.33%。其中，可能受飓风风险影响的固定资产占比整体处于较低水平，而与洪涝灾害相关的物理风险在险价值相对更高。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![案例原文配图：案例集第 36 页](assets/ashare-cases/p036-042.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：均胜电子2025年度可持续发展报告（案例集第 37 页）](assets/ashare-cases/p037-043.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：均胜电子2025年度可持续发展报告（案例集第 37 页）](assets/ashare-cases/p037-044.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "• 依据国际能源署（IEA）不同情景下的市场碳价，评估气候转型风险对公司财务影响程度并制定应对措施\n1）明确气候转型风险情景分析清单、关键数据及假设：依据国际能源署（IEA）《世界能源展望报告》中的气候情景设置，公司采用2050年净零排放情景（NZE，温升限制在1.5℃及以下）作为低排放情景、已宣布承诺情景（APS，温升低于2℃）作为中间排放情景，以及与各国现行气候政策目标对齐的既定政策情景（STEPS，温升高于2℃）作为高排放情景，根据公司当前气候相关目标，基于过往年度温室气体排放量数据（范围一、范围二）进行模拟。2）根据公司当前气候相关目标，对碳排放交易给公司带来的当前及预期财务影响（潜在碳减排成本）开展情景分析，分析公司在当前减碳战略路径下的转型风险，并制定应对措施。结合公司气候战略目标综合分析，当前转型风险财务影响不超过100万元，低于公司营业收入的0.01%，在三种气候情景下，未来碳减排成本虽有差异，但均自2040年起随碳价上升而持续增长。其中，在2050年净零排放（NZE）情景下，因政策要求最严格、减排路径更紧迫，公司将面临较高碳减排成本压力。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![案例原文配图：案例集第 38 页](assets/ashare-cases/p038-045.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：均胜电子2025年度可持续发展报告（案例集第 39 页）](assets/ashare-cases/p039-046.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "• 基于国际能源署（IEA）对未来全球能源转型路径的预测，并结合公司新能源管理业务发展规划，量化分析不同气候情景下该业务板块可能面临的转型机遇、预期财务影响\n1）明确气候相关机遇情景分析清单、关键参数及假设：选取IEA的2050年净零排放情景（NZE）作为低排放情景，代表符合《巴黎协定》1.5℃温升目标的激进脱碳路径；选取宣布承诺情景（APS）作为中等排放情景，反映各国当前政策承诺下新能源汽车的发展趋势；既定政策情景（STEPS）作为高排放情景，模拟现行政策延续下的市场演进。在分析中，情景参数采用国际能源署（IEA）不同情景下的电动汽车销量增长率，用于推演未来市场规模变化；假设公司新能源管理业务的既定发展战略在分析期内保持不变，主营业务的发展路径亦不因排放情景不同而调整，单位产品或服务的平均营收水平保持稳定。同时，在全球相关市场中的份额将根据不同情景下的政策支持力度与本地化市场需求进行相应动态调整。2）以营业收入规模为主要财务量化指标，在不同情景下分析新能源管理业务营业收入规模。情景分析结果显示，在三种情景下，公司新能源管理业务均呈现显著增长趋势，体现出较强的发展潜力。其中，在NZE情景下，受全球加速电动化驱动，新能源汽车渗透率快速提升，带动电驱动系统、电池管理系统、智能座舱域控系统等需求激增。即便在减碳力度相对温和的STEPS情景下，受益于部分区域市场由消费趋势和技术进步推动的自发性转型，公司新能源管理业务仍将在2035年前迎来重要增长窗口。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：均胜电子2025年度可持续发展报告（案例集第 40 页）](assets/ashare-cases/p040-047.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：均胜电子2025年度可持续发展报告（案例集第 40 页）](assets/ashare-cases/p040-048.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n**三、气候风险与机遇管理**\n• 公司气候风险管理流程覆盖风险与机遇识别、评估、优先级排序、情景分析、应对措施制定及整体风险管理体系全环节\n1）风险识别：基于TCFD框架及IFRSS2标准，系统识别公司战略、运营、供应链及产品全生命周期相关的气候风险与机遇，并形成清单。2）风险分析：构建定性与定量相结合的风险评估体系，对已识别的气候风险与机遇，从发生可能性及财务、运营、战略等维度评估影响程度，结合部门访谈及专家意见完成优先级排序。3）风险评估：基于气候相关情景分析，量化气候风险与机遇对公司运营、资产及财务表现的潜在影响。4）风险应对：针对识别出来的气候相关风险与机遇采取韧性建设举措。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：均胜电子2025年度可持续发展报告（案例集第 41 页）](assets/ashare-cases/p041-049.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n**四、气候指标与目标**\n• 提出力争于2040年实现核心运营碳中和（范围一、范围二）的气候目标\n1）完成当前年度温室气体盘查：公司依据ISO14064标准及GHGProtocol（《温室气体核算体系：企业核算与报告标准》）要求，完成2025年度公司范围一、二的温室气体盘查工作，以及均胜普瑞的范围三计算。2025年，范围一、范围二（基于市场）排放量较去年下降7.17%，排放强度较去年下降6.60%。2）呼应国家战略、结合公司实际业务特点和行业特性制定气候目标：公司的气候目标以科学为基础，呼应《巴黎协定》的温控目标及中国“双碳”战略，并结合公司实际业务特点和行业特性制定。在当前气候相关行动计划下，以2024年为基准年，到2040年，公司范围一、二的温室气体排放量力争减排90%，其余排放量计划通过碳信用进行抵消。同时，公司内部设定阶段性里程碑，根据绿色电力应用进展、技术可行性及公司整体减排节奏动态调整路径，并持续披露进展。3）持续做好目标进展跟踪及动态校准：公司基于年度温室气体盘查核查结果，结合实际碳排放数据、历史减排措施效果及未来行动计划，对气候目标进行动态校准，每年由ESG工作小组审议目标进展并定期向战略与ESG委员会汇报。在进度监察方面，核心进度指标包括单位营收碳排放强度，绿色电力占总用电量的比例等。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：均胜电子2025年度可持续发展报告（案例集第 42 页）](assets/ashare-cases/p042-050.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n来源：上海证券交易所《沪市出海企业ESG管理实践案例集》（2026年11月），案例 3；图表出处见各图下方标注"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "**案例 4　中国海油（中证 ESG 评级 AAA，案例集第 43 页起）**\n中国海油为中国最大的海上原油及天然气生产商，主要业务为勘探、开发、生产及销售原油和天然气。目前，中国海油以中国海域的渤海、南海西部、南海东部和东海为核心区域，资产分布遍及亚洲、非洲、北美洲、南美洲、大洋洲和欧洲。\n\n**一、将气候绩效指标纳入董事及高级管理人员薪酬体系**\n• 持续完善针对董事会及高级管理人员的气候相关薪酬指标\n中国海油将减碳量、新能源业务发展情况、天然气产量等考核指标纳入公司董事及高级管理人员薪酬体系。对于执行董事或首席执行官，气候相关绩效指标在2025年绩效年薪中占比达20%；针对负责ESG、安全管理及新能源业务发展的高级管理人员，设立责任事故、新能源发电量、绿电采购量及天然气产量等薪酬指标，气候相关绩效指标在上述高级管理人员的绩效薪酬占比中最高可达35%。\n\n**二、运用国际情景评估气候风险与韧性**\n• 采用IPCC与IEA国际情景框架\n中国海油使用联合国政府间气候变化专门委员会（IPCC）SSP1-2.6、SSP2-4.5、SSP5-8.5情景作为物理情景，使用国际能源署（IEA）净零排放情景（NZE）和气候承诺情景（APS）作为转型情景，用于气候相关风险的压力测试和气候韧性分析，并综合国家双碳战略目标明确短、中、长期时间范畴。公司分别评估在SSP5-8.5高排放情景和NZE净零排放情景下易受物理风险和转型风险影响的业务及最大风险敞口。评估结果表明，公司易受物理风险影响的资产主要为位于中国北部湾、南海、东海的海上油气平台，易受转型风险影响的资产主要为石油资产。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：中国海油2025年度可持续发展报告（案例集第 44 页）](assets/ashare-cases/p044-051.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n**三、落实海外碳市场履约与内部碳定价**\n• 履行海外碳市场要求\n中国海油按照英国、加拿大和澳大利亚当地碳市场政策合规完成碳履约，将海外经营主体纳入所在国碳市场合规管理。\n• 评估海外项目碳成本\n公司建立内部碳定价机制，依据内部碳价估算项目温室气体排放成本，在碳排放评价、规划研究、跟踪经济评价等环节中发挥作用，明确2025年内部碳价为110元人民币/吨CO2e；对于海外项目，则根据项目所在国的碳定价政策开展评估。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：中国海油2025年度可持续发展报告（案例集第 45 页）](assets/ashare-cases/p045-052.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：中国海油2025年度可持续发展报告（案例集第 45 页）](assets/ashare-cases/p045-053.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n来源：上海证券交易所《沪市出海企业ESG管理实践案例集》（2026年11月），案例 4；图表出处见各图下方标注"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "**案例 5　宝钢股份（中证 ESG 评级 AAA，案例集第 45 页起）**\n宝钢股份是中国特大型钢铁联合企业，也是国际领先的世界级钢铁联合企业。公司专注于钢铁业，拥有上海宝山、武汉青山、湛江东山、南京梅山等主要制造基地，同时通过股权合作进一步拓展产能布局，是全球碳钢品种最为齐全的钢铁企业之一。\n\n**一、识别并量化欧盟CBAM转型风险**\n• 识别欧盟碳边境调节机制（CBAM）下的公司中长期转型风险，并按照欧盟法规要求开展计算和申报\n公司依据气候相关财务信息披露工作组（TCFD）的披露方法及建议，参考中国钢铁工业协会和国际能源署（IEA）所模拟的情景，对气候变化趋势及其与公司运营之间的关系进行预测，评估转型风险对公司业务的影响。其中，宝钢股份将欧盟碳边境调节机制（CBAM）\n识别为中长期转型风险，并按照欧盟法规要求开展计算和申报。公司预计，2026年度出口欧盟产品的CBAM成本约为每年1.5亿—6.7亿元人民币，至2035年可能达到每年7.8亿—13.2亿元人民币。针对相关风险，公司按照CBAM法规，建立并持续完善CBAM碳排放测算、监测计划、碳排放报告等，并计划开展预核查。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![案例原文配图：案例集第 46 页](assets/ashare-cases/p046-054.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：宝钢股份2025年度可持续发展报告（案例集第 47 页）](assets/ashare-cases/p047-055.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n**二、聚焦低碳产品研发与生产工艺革新**\n• 与供应链协同推进全链条减排，打造具有市场影响力的绿色产品\n公司积极响应国家“双碳”战略目标及国际市场绿色贸易规则，紧密围绕下游产业绿色升级需求，聚焦低碳产品研发与生产工艺革新，着力突破技术瓶颈。公司将富氢碳循环高炉、氢还原电熔炼及高效电炉等生产工艺，融入低碳冶金产线中，打造绿色、高效、可持续的钢铁生产冶炼路径。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：宝钢股份2025年度可持续发展报告（案例集第 48 页）](assets/ashare-cases/p048-056.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：宝钢股份2025年度可持续发展报告（案例集第 48 页）](assets/ashare-cases/p048-057.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n**三、以国际绿色认证支持低碳产品出海**\n• 构建系统化、国际化的绿色产品认证体系\n宝钢股份已构建系统化、国际化的绿色产品认证体系，多个基地的产品通过国内外多项权威绿色认证，包括产品碳足迹减碳认证、低碳排放钢等级认证，以及SCS翠鸟认证、EPD（环境产品声明）和BeyondECO®品牌授权等。产品认证广泛覆盖从热轧、冷轧到硅钢、棒线材的多个系列，为公司产品获取国际市场的“绿色通行证”、满足下游行业严格的绿色供应链要求奠定基础。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：宝钢股份2025年度可持续发展报告（案例集第 49 页）](assets/ashare-cases/p049-058.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：宝钢股份2025年度可持续发展报告（案例集第 49 页）](assets/ashare-cases/p049-059.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "• 低碳冶炼工艺实现突破，产品绿色竞争力显著增强\n在低碳冶炼工艺突破方面，东山基地探索并掌握高炉转炉大废钢比和氢基竖炉+电炉两大技术路径，产品减碳比例达到30—80%，为从生产源头降低碳强度提供了可靠的技术解决方案。此外，梅山基地采用高转炉40%废钢比工艺稳定生产出供欧洲市场的低碳汽车钢产品，并通过攻克大废钢比超低碳钢冶炼技术，成功生产出多个电子用钢系列产品，并获得美国SCS废钢比认证。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：宝钢股份2025年度可持续发展报告（案例集第 50 页）](assets/ashare-cases/p050-060.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n**四、完善内部碳定价机制，构建智慧碳数据平台**\n• 设定内部碳价，引导公司内资源配置\n2025年，公司将内部碳价设定为120元/吨二氧化碳，旨在激励各部门优先实施节能技术改造与维修改善项目，引导资源向碳减排效益更高的领域配置，并推动低碳项目加快落地。\n• 推出智慧碳数据平台，为评估及决策提供量化分析工具与数据支撑\n为提高管理效率与决策科学性，公司推出智慧碳数据平台。该平台整合内外部碳排放数据，并面向碳市场履约、产品碳足迹核算、应对欧盟碳边境调节机制等构建计算模型，为公司评估减排项目效益、制定战略决策提供量化分析工具与数据支撑。"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：宝钢股份2025年度可持续发展报告（案例集第 51 页）](assets/ashare-cases/p051-061.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "![来源：宝钢股份2025年度可持续发展报告（案例集第 51 页）](assets/ashare-cases/p051-062.jpg)"
+    },
+    {
+     "type": "text",
+     "provenance": "official",
+     "content_cn": "\n来源：上海证券交易所《沪市出海企业ESG管理实践案例集》（2026年11月），案例 5；图表出处见各图下方标注"
+    }
+   ]
+  }
+ ],
+ "relations": {
+  "internal": [
+   {
+    "id": "ashare-framework",
+    "title": "整体框架结构"
+   },
+   {
+    "id": "ashare-materiality",
+    "title": "双重重要性评估"
+   }
+  ],
+  "external": []
+ },
+ "group": "环境",
+ "titleEn": "",
+ "clauses": [
+  "第二十一条",
+  "第二十二条",
+  "第二十三条",
+  "第二十四条",
+  "第二十五条",
+  "第二十六条",
+  "第二十七条",
+  "第二十八条"
+ ],
+ "guideScope": "对应议题的专题指南",
+ "learningLayers": [
+  "original",
+  "guide",
+  "practical"
+ ],
+ "sourceStatus": "structured_primary_source"
+}

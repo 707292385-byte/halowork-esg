@@ -1,0 +1,402 @@
+{
+ "id": "sasb-sec-05",
+ "title": "医疗保健板块（Health Care）",
+ "eyebrow": "SICS 板块 · 6 个行业",
+ "summary": "覆盖 医疗保健板块 6 个行业（HC-BP, HC-DR, HC-HD, HC-HC, HC-MC, HC-MS）；逐行业列出披露主题、会计指标代码与活动指标。本板块行业标准版本：2023-12。",
+ "tags": [
+  "SASB",
+  "行业标准"
+ ],
+ "group": "11 个板块",
+ "status": "",
+ "officialUrl": "https://sasb.ifrs.org/standards/download/",
+ "sourceNote": "IFRS 基金会 ISSB《SASB Standards》（SICS 行业标准）；本页为官方文件的结构化整理，请以 ISSB 现行文件为准。",
+ "learningLayers": [
+  "original"
+ ],
+ "sections": [
+  {
+   "id": "ind-1",
+   "title": "生物技术与制药（Biotechnology & Pharmaceuticals）",
+   "groupTitle": "医疗保健",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "HC-BP · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "临床试验受试者安全",
+       "content": "原文 Safety of Clinical Trial Participants；会计指标 22 项：HC-BP-210a.1、HC-BP-210a.2、HC-BP-210a.3、HC-BP-240a.1…",
+       "titleEn": "Safety of Clinical Trial Participants"
+      },
+      {
+       "title": "药品可及性",
+       "content": "原文 Access to Medicines；会计指标 19 项：HC-BP-240a.1、HC-BP-240a.2、HC-BP-240b.2、HC-BP-240b.3…",
+       "titleEn": "Access to Medicines"
+      },
+      {
+       "title": "可负担性与定价",
+       "content": "原文 Affordability & Pricing；会计指标 17 项：HC-BP-240b.2、HC-BP-240b.3、HC-BP-250a.1、HC-BP-250a.2…",
+       "titleEn": "Affordability & Pricing"
+      },
+      {
+       "title": "药品安全",
+       "content": "原文 Drug Safety；会计指标 15 项：HC-BP-250a.1、HC-BP-250a.2、HC-BP-250a.3、HC-BP-250a.4…",
+       "titleEn": "Drug Safety"
+      },
+      {
+       "title": "假药管理",
+       "content": "原文 Counterfeit Drugs；会计指标 10 项：HC-BP-260a.1、HC-BP-260a.2、HC-BP-260a.3、HC-BP-270a.1…",
+       "titleEn": "Counterfeit Drugs"
+      },
+      {
+       "title": "诚信营销",
+       "content": "原文 Ethical Marketing；会计指标 7 项：HC-BP-270a.1、HC-BP-270a.2、HC-BP-330a.1、HC-BP-330a.2…",
+       "titleEn": "Ethical Marketing"
+      },
+      {
+       "title": "员工招聘、发展与保留",
+       "content": "原文 Employee Recruitment, Development & Retention；会计指标 5 项：HC-BP-330a.1、HC-BP-330a.2、HC-BP-430a.1、HC-BP-510a.1…",
+       "titleEn": "Employee Recruitment, Development & Retention"
+      },
+      {
+       "title": "供应链管理",
+       "content": "原文 Supply Chain Management；会计指标 3 项：HC-BP-430a.1、HC-BP-510a.1、HC-BP-510a.2",
+       "titleEn": "Supply Chain Management"
+      },
+      {
+       "title": "商业道德",
+       "content": "原文 Business Ethics；会计指标 2 项：HC-BP-510a.1、HC-BP-510a.2",
+       "titleEn": "Business Ethics"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB HC-BP Biotechnology & Pharmaceuticals 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-2",
+   "title": "药品零售商（Drug Retailers）",
+   "groupTitle": "医疗保健",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "HC-DR · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "零售环节能源管理",
+       "content": "原文 Energy Management in Retail；会计指标 10 项：HC-DR-130a.1、HC-DR-230a.1、HC-DR-230a.2、HC-DR-230a.3…",
+       "titleEn": "Energy Management in Retail"
+      },
+      {
+       "title": "数据安全与隐私",
+       "content": "原文 Data Security & Privacy；会计指标 9 项：HC-DR-230a.1、HC-DR-230a.2、HC-DR-230a.3、HC-DR-250a.1…",
+       "titleEn": "Data Security & Privacy"
+      },
+      {
+       "title": "药品供应链完整性",
+       "content": "原文 Drug Supply Chain Integrity；会计指标 6 项：HC-DR-250a.1、HC-DR-250a.2、HC-DR-260a.2、HC-DR-260b.1…",
+       "titleEn": "Drug Supply Chain Integrity"
+      },
+      {
+       "title": "管制药品管理",
+       "content": "原文 Management of Controlled Substances；会计指标 4 项：HC-DR-260a.2、HC-DR-260b.1、HC-DR-260b.2、HC-DR-260b.3",
+       "titleEn": "Management of Controlled Substances"
+      },
+      {
+       "title": "患者健康结果",
+       "content": "原文 Patient Health Outcomes；会计指标 3 项：HC-DR-260b.1、HC-DR-260b.2、HC-DR-260b.3",
+       "titleEn": "Patient Health Outcomes"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB HC-DR Drug Retailers 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-3",
+   "title": "医疗服务提供（Health Care Delivery）",
+   "groupTitle": "医疗保健",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "HC-HD · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "能源管理",
+       "content": "原文 Energy Management；会计指标 19 项：HC-DY-130a.1、HC-DY-150a.1、HC-DY-150a.2、HC-DY-230a.2…",
+       "titleEn": "Energy Management"
+      },
+      {
+       "title": "废弃物管理",
+       "content": "原文 Waste Management；会计指标 18 项：HC-DY-150a.1、HC-DY-150a.2、HC-DY-230a.2、HC-DY-230a.3…",
+       "titleEn": "Waste Management"
+      },
+      {
+       "title": "患者隐私与电子病历",
+       "content": "原文 Patient Privacy & Electronic Health Records；会计指标 16 项：HC-DY-230a.2、HC-DY-230a.3、HC-DY-230a.4、HC-DY-240a.1…",
+       "titleEn": "Patient Privacy & Electronic Health Records"
+      },
+      {
+       "title": "低收入患者用药可及性",
+       "content": "原文 Access for Low-Income Patients；会计指标 13 项：HC-DY-240a.1、HC-DY-250a.2、HC-DY-250a.3、HC-DY-250a.6…",
+       "titleEn": "Access for Low-Income Patients"
+      },
+      {
+       "title": "医疗质量与患者满意度",
+       "content": "原文 Quality of Care & Patient Satisfaction；会计指标 12 项：HC-DY-250a.2、HC-DY-250a.3、HC-DY-250a.6、HC-DY-260a.1…",
+       "titleEn": "Quality of Care & Patient Satisfaction"
+      },
+      {
+       "title": "管制药品管理",
+       "content": "原文 Management of Controlled Substances；会计指标 9 项：HC-DY-260a.1、HC-DY-270a.1、HC-DY-270a.2、HC-DY-270a.3…",
+       "titleEn": "Management of Controlled Substances"
+      },
+      {
+       "title": "定价与账单透明度",
+       "content": "原文 Pricing & Billing Transparency；会计指标 8 项：HC-DY-270a.1、HC-DY-270a.2、HC-DY-270a.3、HC-DY-320a.1…",
+       "titleEn": "Pricing & Billing Transparency"
+      },
+      {
+       "title": "员工健康与安全",
+       "content": "原文 Workforce Health & Safety；会计指标 5 项：HC-DY-320a.1、HC-DY-330a.1、HC-DY-330a.2、HC-DY-450a.1…",
+       "titleEn": "Workforce Health & Safety"
+      },
+      {
+       "title": "员工招聘、发展与保留",
+       "content": "原文 Employee Recruitment, Development & Retention；会计指标 4 项：HC-DY-330a.1、HC-DY-330a.2、HC-DY-450a.1、HC-DY-510a.1",
+       "titleEn": "Employee Recruitment, Development & Retention"
+      },
+      {
+       "title": "气候变化对健康与基础设施的影响",
+       "content": "原文 Climate Change Impacts on Human Health & Infrastructure；会计指标 2 项：HC-DY-450a.1、HC-DY-510a.1",
+       "titleEn": "Climate Change Impacts on Human Health & Infrastructure"
+      },
+      {
+       "title": "欺诈与过度医疗",
+       "content": "原文 Fraud & Unnecessary Procedures；会计指标 1 项：HC-DY-510a.1",
+       "titleEn": "Fraud & Unnecessary Procedures"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB HC-HD Health Care Delivery 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-4",
+   "title": "医疗保健分销商（Health Care Distributors）",
+   "groupTitle": "医疗保健",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "HC-HC · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "车队燃料管理",
+       "content": "原文 Fleet Fuel Management；会计指标 11 项：HC-DI-110a.1、HC-DI-110a.2、HC-DI-250a.1、HC-DI-250a.2…",
+       "titleEn": "Fleet Fuel Management"
+      },
+      {
+       "title": "产品安全",
+       "content": "原文 Product Safety；会计指标 9 项：HC-DI-250a.1、HC-DI-250a.2、HC-DI-260a.1、HC-DI-260a.2…",
+       "titleEn": "Product Safety"
+      },
+      {
+       "title": "假药管理",
+       "content": "原文 Counterfeit Drugs；会计指标 7 项：HC-DI-260a.1、HC-DI-260a.2、HC-DI-260a.3、HC-DI-410a.1…",
+       "titleEn": "Counterfeit Drugs"
+      },
+      {
+       "title": "产品全生命周期管理",
+       "content": "原文 Product Lifecycle Management；会计指标 4 项：HC-DI-410a.1、HC-DI-410a.2、HC-DI-510a.1、HC-DI-510a.2",
+       "titleEn": "Product Lifecycle Management"
+      },
+      {
+       "title": "商业道德",
+       "content": "原文 Business Ethics；会计指标 2 项：HC-DI-510a.1、HC-DI-510a.2",
+       "titleEn": "Business Ethics"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB HC-HC Health Care Distributors 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-5",
+   "title": "管理式医疗（Managed Care）",
+   "groupTitle": "医疗保健",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "HC-MC · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "客户隐私与技术标准",
+       "content": "原文 Customer Privacy & Technology Standards；会计指标 12 项：HC-MC-230a.1、HC-MC-230a.2、HC-MC-230a.3、HC-MC-240a.1…",
+       "titleEn": "Customer Privacy & Technology Standards"
+      },
+      {
+       "title": "保险覆盖可及性",
+       "content": "原文 Access to Coverage；会计指标 9 项：HC-MC-240a.1、HC-MC-240a.4、HC-MC-250a.2、HC-MC-250a.3…",
+       "titleEn": "Access to Coverage"
+      },
+      {
+       "title": "医保计划绩效",
+       "content": "原文 Plan Performance；会计指标 7 项：HC-MC-250a.2、HC-MC-250a.3、HC-MC-250a.4、HC-MC-250a.5…",
+       "titleEn": "Plan Performance"
+      },
+      {
+       "title": "健康结果改善",
+       "content": "原文 Improved Outcomes；会计指标 3 项：HC-MC-260a.1、HC-MC-260a.4、HC-MC-450a.1",
+       "titleEn": "Improved Outcomes"
+      },
+      {
+       "title": "气候变化对人体健康的影响",
+       "content": "原文 Climate Change Impacts on Human Health；会计指标 1 项：HC-MC-450a.1",
+       "titleEn": "Climate Change Impacts on Human Health"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB HC-MC Managed Care 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-6",
+   "title": "医疗设备与用品（Medical Equipment & Supplies）",
+   "groupTitle": "医疗保健",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "HC-MS · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "可负担性与定价",
+       "content": "原文 Affordability & Pricing；会计指标 15 项：HC-MS-240a.2、HC-MS-240a.3、HC-MS-250a.1、HC-MS-250a.2…",
+       "titleEn": "Affordability & Pricing"
+      },
+      {
+       "title": "产品安全",
+       "content": "原文 Product Safety；会计指标 13 项：HC-MS-250a.1、HC-MS-250a.2、HC-MS-250a.3、HC-MS-250a.4…",
+       "titleEn": "Product Safety"
+      },
+      {
+       "title": "诚信营销",
+       "content": "原文 Ethical Marketing；会计指标 9 项：HC-MS-270a.1、HC-MS-270a.2、HC-MS-410a.1、HC-MS-410a.2…",
+       "titleEn": "Ethical Marketing"
+      },
+      {
+       "title": "产品设计与全生命周期管理",
+       "content": "原文 Product Design & Lifecycle Management；会计指标 7 项：HC-MS-410a.1、HC-MS-410a.2、HC-MS-430a.1、HC-MS-430a.2…",
+       "titleEn": "Product Design & Lifecycle Management"
+      },
+      {
+       "title": "供应链管理",
+       "content": "原文 Supply Chain Management；会计指标 5 项：HC-MS-430a.1、HC-MS-430a.2、HC-MS-430a.3、HC-MS-510a.1…",
+       "titleEn": "Supply Chain Management"
+      },
+      {
+       "title": "商业道德",
+       "content": "原文 Business Ethics；会计指标 2 项：HC-MS-510a.1、HC-MS-510a.2",
+       "titleEn": "Business Ethics"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB HC-MS Medical Equipment & Supplies 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  }
+ ],
+ "relations": {
+  "internal": [],
+  "external": []
+ }
+}

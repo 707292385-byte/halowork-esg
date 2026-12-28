@@ -1,0 +1,346 @@
+{
+ "id": "sasb-sec-09",
+ "title": "服务业板块（Services）",
+ "eyebrow": "SICS 板块 · 7 个行业",
+ "summary": "覆盖 服务业板块 7 个行业（SV-AM, SV-CG, SV-ED, SV-HL, SV-LF, SV-ME, SV-PC）；逐行业列出披露主题、会计指标代码与活动指标。本板块行业标准版本：2023-12。",
+ "tags": [
+  "SASB",
+  "行业标准"
+ ],
+ "group": "11 个板块",
+ "status": "",
+ "officialUrl": "https://sasb.ifrs.org/standards/download/",
+ "sourceNote": "IFRS 基金会 ISSB《SASB Standards》（SICS 行业标准）；本页为官方文件的结构化整理，请以 ISSB 现行文件为准。",
+ "learningLayers": [
+  "original"
+ ],
+ "sections": [
+  {
+   "id": "ind-1",
+   "title": "广告与营销（Advertising & Marketing）",
+   "groupTitle": "服务业",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "SV-AM · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "数据隐私",
+       "content": "原文 Data Privacy；会计指标 7 项：SV-AD-220a.1、SV-AD-220a.2、SV-AD-220a.3、SV-AD-270a.1…",
+       "titleEn": "Data Privacy"
+      },
+      {
+       "title": "广告诚信",
+       "content": "原文 Advertising Integrity；会计指标 4 项：SV-AD-270a.1、SV-AD-270a.2、SV-AD-270a.3、SV-AD-330a.1",
+       "titleEn": "Advertising Integrity"
+      },
+      {
+       "title": "员工多元与包容",
+       "content": "原文 Workforce Diversity & Inclusion；会计指标 1 项：SV-AD-330a.1",
+       "titleEn": "Workforce Diversity & Inclusion"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB SV-AM Advertising & Marketing 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-2",
+   "title": "赌场与博彩（Casinos & Gaming）",
+   "groupTitle": "服务业",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "SV-CG · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "能源管理",
+       "content": "原文 Energy Management；会计指标 7 项：SV-CA-130a.1、SV-CA-260a.1、SV-CA-260a.2、SV-CA-320a.1…",
+       "titleEn": "Energy Management"
+      },
+      {
+       "title": "负责任博彩",
+       "content": "原文 Responsible Gaming；会计指标 6 项：SV-CA-260a.1、SV-CA-260a.2、SV-CA-320a.1、SV-CA-320a.2…",
+       "titleEn": "Responsible Gaming"
+      },
+      {
+       "title": "无烟赌场",
+       "content": "原文 Smoke-free Casinos；会计指标 4 项：SV-CA-320a.1、SV-CA-320a.2、SV-CA-510a.1、SV-CA-510a.2",
+       "titleEn": "Smoke-free Casinos"
+      },
+      {
+       "title": "反洗钱内控",
+       "content": "原文 Internal Controls on Money Laundering；会计指标 2 项：SV-CA-510a.1、SV-CA-510a.2",
+       "titleEn": "Internal Controls on Money Laundering"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB SV-CG Casinos & Gaming 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-3",
+   "title": "教育（Education）",
+   "groupTitle": "服务业",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "SV-ED · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "数据安全",
+       "content": "原文 Data Security；会计指标 11 项：SV-ED-230a.1、SV-ED-230a.2、SV-ED-230a.3、SV-ED-260a.1…",
+       "titleEn": "Data Security"
+      },
+      {
+       "title": "教育质量与就业成果",
+       "content": "原文 Quality of Education & Gainful Employment；会计指标 8 项：SV-ED-260a.1、SV-ED-260a.2、SV-ED-260a.3、SV-ED-260a.6…",
+       "titleEn": "Quality of Education & Gainful Employment"
+      },
+      {
+       "title": "营销与招生实践",
+       "content": "原文 Marketing & Recruiting Practices；会计指标 4 项：SV-ED-270a.1、SV-ED-270a.2、SV-ED-270a.3、SV-ED-270a.4",
+       "titleEn": "Marketing & Recruiting Practices"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB SV-ED Education 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-4",
+   "title": "酒店与住宿（Hotels & Lodging）",
+   "groupTitle": "服务业",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "SV-HL · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "能源管理",
+       "content": "原文 Energy Management；会计指标 9 项：SV-HL-130a.1、SV-HL-140a.1、SV-HL-160a.1、SV-HL-160a.2…",
+       "titleEn": "Energy Management"
+      },
+      {
+       "title": "水资源管理",
+       "content": "原文 Water Management；会计指标 8 项：SV-HL-140a.1、SV-HL-160a.1、SV-HL-160a.2、SV-HL-310a.1…",
+       "titleEn": "Water Management"
+      },
+      {
+       "title": "生态影响",
+       "content": "原文 Ecological Impacts；会计指标 7 项：SV-HL-160a.1、SV-HL-160a.2、SV-HL-310a.1、SV-HL-310a.2…",
+       "titleEn": "Ecological Impacts"
+      },
+      {
+       "title": "劳工实践",
+       "content": "原文 Labour Practices；会计指标 5 项：SV-HL-310a.1、SV-HL-310a.2、SV-HL-310a.3、SV-HL-310a.4…",
+       "titleEn": "Labour Practices"
+      },
+      {
+       "title": "气候变化适应",
+       "content": "原文 Climate Change Adaptation；会计指标 1 项：SV-HL-450a.1",
+       "titleEn": "Climate Change Adaptation"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB SV-HL Hotels & Lodging 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-5",
+   "title": "休闲设施（Leisure Facilities）",
+   "groupTitle": "服务业",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "SV-LF · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "能源管理",
+       "content": "原文 Energy Management；会计指标 4 项：SV-LF-130a.1、SV-LF-250a.1、SV-LF-250a.2、SV-LF-320a.1",
+       "titleEn": "Energy Management"
+      },
+      {
+       "title": "客户安全",
+       "content": "原文 Customer Safety；会计指标 3 项：SV-LF-250a.1、SV-LF-250a.2、SV-LF-320a.1",
+       "titleEn": "Customer Safety"
+      },
+      {
+       "title": "员工健康与安全",
+       "content": "原文 Workforce Health & Safety；会计指标 1 项：SV-LF-320a.1",
+       "titleEn": "Workforce Health & Safety"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB SV-LF Leisure Facilities 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-6",
+   "title": "媒体与娱乐（Media & Entertainment）",
+   "groupTitle": "服务业",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "SV-ME · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "媒体多元性",
+       "content": "原文 Media Pluralism；会计指标 6 项：SV-ME-260a.1、SV-ME-260a.2、SV-ME-270a.1、SV-ME-270a.2…",
+       "titleEn": "Media Pluralism"
+      },
+      {
+       "title": "新闻操守与赞助标识",
+       "content": "原文 Journalistic Integrity & Sponsorship Identification；会计指标 4 项：SV-ME-270a.1、SV-ME-270a.2、SV-ME-270a.3、SV-ME-520a.1",
+       "titleEn": "Journalistic Integrity & Sponsorship Identification"
+      },
+      {
+       "title": "知识产权保护与媒体盗版",
+       "content": "原文 Intellectual Property Protection & Media Piracy；会计指标 1 项：SV-ME-520a.1",
+       "titleEn": "Intellectual Property Protection & Media Piracy"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB SV-ME Media & Entertainment 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  },
+  {
+   "id": "ind-7",
+   "title": "专业与商业服务（Professional & Commercial Services）",
+   "groupTitle": "服务业",
+   "learningLayer": "original",
+   "blocks": [
+    {
+     "type": "standard",
+     "content_cn": "SV-PC · 原件版本页标注 Version 2023-12",
+     "title": "版本与生效",
+     "source": "SASB 行业标准原件",
+     "sourceScope": "official",
+     "provenance": "official",
+     "language": "zh",
+     "learningLayer": "original"
+    },
+    {
+     "type": "card_grid",
+     "cards": [
+      {
+       "title": "数据安全",
+       "content": "原文 Data Security；会计指标 8 项：SV-PS-230a.1、SV-PS-230a.2、SV-PS-230a.3、SV-PS-330a.1…",
+       "titleEn": "Data Security"
+      },
+      {
+       "title": "员工多元与敬业度",
+       "content": "原文 Workforce Diversity & Engagement；会计指标 5 项：SV-PS-330a.1、SV-PS-330a.2、SV-PS-330a.3、SV-PS-510a.1…",
+       "titleEn": "Workforce Diversity & Engagement"
+      },
+      {
+       "title": "职业操守",
+       "content": "原文 Professional Integrity；会计指标 2 项：SV-PS-510a.1、SV-PS-510a.2",
+       "titleEn": "Professional Integrity"
+      }
+     ],
+     "content_cn": "",
+     "content": "",
+     "source": "SASB SV-PC Professional & Commercial Services 行业标准原件（Version 2023-12）",
+     "provenance": "official",
+     "language": "en",
+     "learningLayer": "original"
+    }
+   ]
+  }
+ ],
+ "relations": {
+  "internal": [],
+  "external": []
+ }
+}
