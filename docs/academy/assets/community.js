@@ -28,6 +28,10 @@
   };
   const svgIcon = name => '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + iconPaths[name] + '</svg>';
   const embedded = new URLSearchParams(location.search).get('embed') === '1';
+  const academyPath = document.documentElement?.dataset.academy || '';
+  if (academyPath && window.parent === window && ['/index.html', '/academy/community.html'].includes(location.pathname)) {
+    history.replaceState(history.state, '', '/' + location.search + location.hash);
+  }
   let lastActivitySignal = 0;
   function notifyActivity() {
     if (!embedded || window.parent === window || !window.parent?.postMessage) return;
@@ -45,7 +49,7 @@
     if (page === 'ai.html') url.searchParams.set('build', '20261027-account-risk-v1');
     Object.entries(values).forEach(([key, value]) => url.searchParams.set(key, value));
     if (embedded) url.searchParams.set('embed', '1');
-    return url.pathname.split('/').pop() + url.search;
+    return academyPath + url.pathname.split('/').pop() + url.search;
   }
   const publicReportsUrl = 'https://707292385-byte.github.io/aiesg-workbench-downloads/academy/reports.html';
   function reportPageHref(values = {}) {
@@ -53,7 +57,7 @@
     const url = new URL(localPreview ? publicReportsUrl : 'reports.html', location.href);
     Object.entries(values).forEach(([key, value]) => url.searchParams.set(key, value));
     if (embedded) url.searchParams.set('embed', '1');
-    return localPreview ? url.href : url.pathname.split('/').pop() + url.search;
+    return localPreview ? url.href : academyPath + url.pathname.split('/').pop() + url.search;
   }
   const standards = [
     { id: 'msci', type: '评级方法', title: 'MSCI ESG评级方法论', detail: '行业权重 · 关键议题 · 评级流程', summary: '围绕行业关键议题，了解企业面临的环境、社会与治理风险及其管理能力，梳理议题权重、评分逻辑与评级流程。' },
@@ -131,13 +135,15 @@
   function remember(kind, key) {
     try { window[kind].setItem(key, '1'); } catch (_) {}
   }
-  function countText(selector, label, count) {
-    const node = document.querySelector(selector);
-    if (node) node.textContent = count == null ? label + '暂不可用' : label + count + ' 次';
+  function renderViews(views) {
+    const node = document.querySelector('[data-community-views]');
+    if (node) node.textContent = '浏览 ' + views;
   }
   function countStatus(message = '') {
-    const node = document.querySelector('[data-count-status]');
-    if (node) node.textContent = message;
+    for (const selector of ['[data-count-status]', '[data-footer-status]']) {
+      const node = document.querySelector(selector);
+      if (node) node.textContent = message;
+    }
   }
   async function counterRequest(path, method = 'GET') {
     const controller = new AbortController();
@@ -154,17 +160,25 @@
       clearTimeout(timer);
     }
   }
-  function showLiked(button) {
-    likedInMemory = true;
-    renderLikeButton(button);
-  }
-  function renderLikeButton(button) {
-    if (!button) return;
-    const label = likedInMemory ? '♥ 已点赞' : '♡ 给作者点赞';
-    const count = knownLikes == null ? '' : '<small>' + knownLikes + ' 次</small>';
-    button.innerHTML = label + count;
-    button.setAttribute('aria-pressed', String(likedInMemory));
-    button.disabled = likedInMemory;
+  function renderLikes() {
+    const menu = document.querySelector('[data-author-like]');
+    const footer = document.querySelector('[data-footer-like]');
+    const label = likePending ? '正在提交…' : likedInMemory ? '已点赞' : '给作者点赞';
+    for (const button of [menu, footer]) {
+      if (!button) continue;
+      button.disabled = likedInMemory || likePending;
+      button.setAttribute('aria-pressed', String(likedInMemory));
+      button.setAttribute('aria-busy', String(likePending));
+    }
+    if (menu) {
+      const count = knownLikes == null ? '' : '<small>' + knownLikes + ' 次</small>';
+      menu.innerHTML = (likedInMemory ? '♥ ' : '♡ ') + label + count;
+    }
+    if (footer) {
+      footer.querySelector('[data-like-total]').textContent = knownLikes == null ? '—' : String(knownLikes);
+      footer.title = label;
+      footer.setAttribute('aria-label', knownLikes == null ? label : label + '，共 ' + knownLikes + ' 次');
+    }
   }
   async function recordView() {
     if (viewSubmitted || viewPending || stored('sessionStorage', viewKey)) return;
@@ -175,7 +189,7 @@
       if (data.metric !== 'view' || total == null) throw new Error('浏览计数结果无效');
       viewSubmitted = true;
       remember('sessionStorage', viewKey);
-      countText('[data-community-views]', '页面浏览 ', total);
+      renderViews(total);
     } catch (_) {
       countStatus('本次浏览暂未记录，稍后刷新可重试。');
     } finally {
@@ -183,32 +197,32 @@
     }
   }
   async function initializeCounters() {
-    const button = document.querySelector('[data-author-like]');
-    if (likedInMemory || stored('localStorage', likeKey)) {
-      likedInMemory = true;
-      showLiked(button);
-    }
+    likedInMemory = likedInMemory || stored('localStorage', likeKey);
+    renderLikes();
     try {
       const data = await counterRequest('/v1/community/stats');
       const views = validCounter(data.views);
       const likes = validCounter(data.likes);
       if (views == null || likes == null) throw new Error('统计数据无效');
-      countText('[data-community-views]', '页面浏览 ', views);
-      knownLikes = likes;
-      renderLikeButton(button);
+      renderViews(views);
+      // A like can finish while the initial request is still in flight.
+      knownLikes = Math.max(knownLikes ?? 0, likes);
+      renderLikes();
     } catch (_) {
-      countText('[data-community-views]', '页面浏览次数', null);
-      renderLikeButton(button);
-      countStatus('统计暂不可用，仍可阅读社区内容。');
+      countStatus('统计暂不可用，稍后刷新可重试。');
     }
     await recordView();
   }
-  async function recordLike(button) {
-    if (!button || likedInMemory || likePending || stored('localStorage', likeKey)) return;
+  async function recordLike() {
+    if (likedInMemory || likePending) return;
+    if (stored('localStorage', likeKey)) {
+      likedInMemory = true;
+      renderLikes();
+      return;
+    }
     likePending = true;
-    button.disabled = true;
-    button.textContent = '正在提交…';
-    countStatus('');
+    renderLikes();
+    countStatus();
     try {
       const data = await counterRequest('/v1/community/like', 'POST');
       const total = validCounter(data.total);
@@ -216,20 +230,18 @@
       knownLikes = total;
       likedInMemory = true;
       remember('localStorage', likeKey);
-      showLiked(button);
     } catch (_) {
-      button.disabled = false;
-      button.textContent = '♡ 给作者点赞';
       countStatus('点赞暂未保存，请稍后再试。');
     } finally {
       likePending = false;
+      renderLikes();
     }
   }
 
   async function loadPublicData(strict = false) {
     if (location.protocol !== 'file:') {
       try {
-        const response = await fetch('assets/community-public.json', { cache: 'no-store', signal: strict ? AbortSignal.timeout?.(15000) : undefined });
+        const response = await fetch(academyPath + 'assets/community-public.json', { cache: 'no-store', signal: strict ? AbortSignal.timeout?.(15000) : undefined });
         if (response.ok) return await response.json();
         if (strict) throw new Error('HTTP ' + response.status);
       } catch (error) {
@@ -299,11 +311,11 @@
 </dialog>
 <dialog id="co-support-dialog" aria-labelledby="support-title">
   <header class="action-head"><h2 id="support-title">打赏作者</h2><button class="dismiss" aria-label="关闭"><svg class="ic"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header>
-  <img src="assets/community/qr-support-wechat.jpg" loading="lazy" alt="微信收款码">
+  <img src="${academyPath}assets/community/qr-support-wechat.jpg" loading="lazy" alt="微信收款码">
 </dialog>
 <dialog id="co-wechat-dialog" aria-labelledby="wechat-title">
   <header class="action-head"><h2 id="wechat-title">我的微信</h2><button class="dismiss" aria-label="关闭"><svg class="ic"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header>
-  <img src="assets/community/qr-wechat-source.jpg" loading="lazy" alt="Xiao〇 的个人微信二维码">
+  <img src="${academyPath}assets/community/qr-wechat-source.jpg" loading="lazy" alt="Xiao〇 的个人微信二维码">
 </dialog>`);
     const form = document.getElementById('form');
     const frame = form.querySelector('.frame');
@@ -796,9 +808,9 @@
       const destination = new URL(internalLink.href, location.href);
       if (destination.origin === location.origin && /\.html$/.test(destination.pathname)) notifyHost(destination.pathname.split('/').pop());
     }
-    const like = event.target.closest('#community-page [data-author-like]');
+    const like = event.target.closest('#community-page [data-author-like], #community-page [data-footer-like]');
     if (like) {
-      void recordLike(like);
+      void recordLike();
       return;
     }
   });

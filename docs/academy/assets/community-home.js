@@ -15,7 +15,7 @@ window.HaloCommunityHome = function({embedded, standards, projectTools, pageHref
   function link(url, label) {
     if (!url) return '';
     const external = /^https:\/\//i.test(url);
-    if (!external && !/^[a-z-]+\.html(?:\?|$)/.test(url)) return '';
+    if (!external && !/^(?:\/academy\/)?[a-z-]+\.html(?:\?|$)/.test(url)) return '';
     const extra = external ? ' target="_blank" rel="noopener noreferrer"' : '';
     return '<a href="'+esc(url)+'"'+extra+'>'+esc(label)+icon(external?'up':'chev')+'</a>';
   }

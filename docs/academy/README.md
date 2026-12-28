@@ -8,7 +8,9 @@
 
 ## Halo ESG 社区首页
 
-浏览器和 HaloWork 共用 `community.html`。工作台入口带有 `?embed=1`，站内跳转保留此参数。首页从 `assets/community-public.json` 按日期读取资讯和研究洞察，从 `assets/ai-practice-data.js` 读取 AI 文章。
+[社区首页](https://esg.haloworkai.com/)直接使用根域名。两种发布脚本从 `community.html` 生成站点首页和兼容旧地址的页面。旧链接保留参数和栏目锚点，知识学堂与各详情页继续使用 `/academy/` 路径。
+
+页脚右侧展示腾讯云统计的累计浏览量和点赞数。点击爱心或「联系 Xiao〇」中的点赞按钮后，两处状态同步更新。工作台入口带有 `?embed=1`，站内跳转保留此参数。首页从 `assets/community-public.json` 按日期读取资讯和研究洞察，从 `assets/ai-practice-data.js` 读取 AI 文章。
 
 优秀案例和交流活动维护在 `assets/community-showcase.js`。数组为空时保留栏目，隐藏全部入口，搜索仅包含已发布条目。首页选取前四个带 `featured` 的案例。首页卡片、全站搜索与全部案例统一链接到 `cases.html?id=编号`。无编号时进入案例目录，支持按环境、社会、治理筛选，搜索企业、行业、议题和摘要，返回后保留筛选和位置。工作台访问时保留 `embed=1`。
 

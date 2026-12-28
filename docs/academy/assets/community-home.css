@@ -356,3 +356,20 @@ main h2{font-size:18px;letter-spacing:0;font-weight:600}
 /* Leave the right corner clear for the HaloWork floating assistant. */
 .embedded-home footer{padding-right:max(0px,calc(98px - var(--edge)))}
 @media(max-width:760px){.embedded-home footer{padding-block:14px 30px}}
+#community-page footer{flex-wrap:wrap;column-gap:12px}
+footer .footer-actions{margin-left:auto;gap:0 12px;flex-wrap:wrap;justify-content:flex-end;white-space:nowrap;font-variant-numeric:tabular-nums}
+.footer-actions button{display:inline-flex;align-items:center;min-height:32px}
+.footer-actions [data-footer-like]{gap:5px;justify-content:center;min-width:32px;text-decoration:none}
+.footer-actions [data-footer-like] .ic{width:16px;height:16px}
+.footer-actions [data-footer-like][aria-pressed="true"] .ic{fill:#ce4459;stroke:#ce4459}
+.footer-actions button:disabled{cursor:default;color:inherit}
+.footer-actions [aria-busy="true"]{opacity:.6}
+.footer-actions [data-contact]::before{content:"";height:12px;border-left:1px solid #d8dbe0;margin-right:14px}
+footer [data-footer-status]{width:100%;text-align:right;font-size:inherit}
+footer [data-footer-status]:empty{display:none}
+@media(max-width:760px){
+ footer .footer-actions{column-gap:8px}
+ .footer-actions button{min-height:40px}
+ .footer-actions [data-footer-like]{min-width:40px}
+ .footer-actions [data-contact]::before{margin-right:10px}
+}
