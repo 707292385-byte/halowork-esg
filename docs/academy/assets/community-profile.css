@@ -130,7 +130,7 @@ html:has(dialog[open]){overflow:hidden}
   .intro{display:grid;grid-template-columns:78px 1fr;grid-template-rows:78px auto;column-gap:14px;row-gap:12px;padding-block:24px 28px}
   .avatar{width:78px}.bio{display:contents}.bio h1{grid-row:1;grid-column:2;align-self:center;font-size:22px}
   .halo{width:24%;top:16px;bottom:auto;height:90px;right:0}
-  .about,.intro .actions{grid-column:1/-1;margin:0}.bio p{line-height:1.8}.bio p+p{margin-top:6px}.bio p:first-child{text-wrap:balance}
+  .about,.intro .actions{grid-column:1/-1;margin:0}.bio p{line-height:1.8}.bio p+p{margin-top:6px}.identity{display:inline-block;max-width:100%;text-wrap:balance}
   .intro .actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;max-width:390px;margin-top:3px}
   .actions button{gap:5px;font-size:13px}.intro .actions button{padding:8px 4px}.intro .actions .ic{width:15px;height:15px}
   h2{font-size:17px}.section-head,.section-head span{gap:10px}
