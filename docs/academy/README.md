@@ -20,7 +20,7 @@
 
 ## 关于 Xiao〇
 
-`profile.html` 使用 `assets/community-profile.css` 和 `assets/community-profile.js`。右上角使用 HaloWork 原版圆环 `assets/halowork-ring.png`，头像与四项服务插画沿用 `assets/community/` 的原图。首页和个人页共用 `assets/community-actions.css`。我的微信展示个人二维码，打赏作者使用原微信收款码。独立网页直接弹出飞书表单，工作台通过专用消息通道接收提问与纠错请求，在社区外层打开固定表单。`?open-form=question` 可直达提问表单。
+`profile.html` 使用 `assets/community-profile.css` 和 `assets/community-profile.js`。右上角使用 HaloWork 原版圆环 `assets/halowork-ring.png`，头像与四项服务插画沿用 `assets/community/` 的原图。企业 AI 落地配团队讨论插画和流程图形，服务详情由 `data-service` 对应的条目提供。最近在做的四张封面来自工作台首页、社区评级方法、优秀案例和广州小聚，保存在 `assets/community/profile-*`。工作台体验在新窗口打开，社区内的动态继续使用 `data-page` 保留嵌入状态。首页和个人页共用 `assets/community-actions.css`。我的微信展示个人二维码，打赏作者使用原微信收款码。独立网页直接弹出飞书表单，工作台通过专用消息通道接收提问与纠错请求，在社区外层打开固定表单。`?open-form=question` 可直达提问表单。
 
 ## 更新知识学堂数据
 
