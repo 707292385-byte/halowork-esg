@@ -1,0 +1,1659 @@
+{
+  "documents": {
+    "1": "https://www.msci.com/documents/1296102/34424357/MSCI%2BESG%2BRatings%2BMethodology.pdf",
+    "3": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/core-methodologies/msci-esg-ratings-process.pdf",
+    "6": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/environmental-pillar/biodiversity-and-land-use-key-issue.pdf",
+    "7": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/environmental-pillar/carbon-emissions-key-issue.pdf",
+    "8": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/environmental-pillar/climate-change-vulnerability-key-issue.pdf",
+    "9": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/environmental-pillar/electronic-waste-key-issue.pdf",
+    "10": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/environmental-pillar/financing-environmental-impact-key-issue.pdf",
+    "11": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/environmental-pillar/opportunities-in-clean-tech-key-issue.pdf",
+    "12": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/environmental-pillar/opportunities-in-green-building-key-issue.pdf",
+    "13": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/environmental-pillar/opportunities-in-renewable-energy-key-issue.pdf",
+    "14": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/environmental-pillar/packaging-material-and-waste-key-issue.pdf",
+    "15": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/environmental-pillar/product-carbon-footprint-key-issue.pdf",
+    "16": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/environmental-pillar/raw-materials-sourcing-key-issue.pdf",
+    "17": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/environmental-pillar/toxic-emissions-and-waste-key-issue.pdf",
+    "18": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/environmental-pillar/water-stress-key-issue.pdf",
+    "19": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/social-pillar/access-to-finance-key-issue.pdf",
+    "20": "https://www.msci.com/documents/1296102/34424357/MSCI%2BESG%2BRatings%2BMethodology%2B-%2BAccess%2Bto%2BHealth%2BCare%2BKey%2BIssue.pdf",
+    "21": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/social-pillar/chemical-safety-key-issue.pdf",
+    "22": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/social-pillar/community-relations-key-issue.pdf",
+    "23": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/social-pillar/consumer-financial-protection-key-issue.pdf",
+    "24": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/social-pillar/controversial-sourcing-key-issue.pdf",
+    "25": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/social-pillar/health-and-safety-key-issue.pdf",
+    "26": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/social-pillar/human-capital-development-key-issue.pdf",
+    "27": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/social-pillar/labor-management-key-issue.pdf",
+    "28": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/social-pillar/opportunities-in-nutrition-and-health-key-issue.pdf",
+    "29": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/social-pillar/privacy-and-data-security-key-issue.pdf",
+    "30": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/social-pillar/product-safety-and-quality-key-issue.pdf",
+    "31": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/social-pillar/responsible-investment-key-issue.pdf",
+    "32": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/social-pillar/supply-chain-labor-standards-key-issue.pdf",
+    "33": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/governance-pillar/accounting-key-issue.pdf",
+    "34": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/governance-pillar/board-key-issue.pdf",
+    "35": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/governance-pillar/business-ethics-key-issue.pdf",
+    "36": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/governance-pillar/ownership-and-control-key-issue.pdf",
+    "37": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/governance-pillar/pay-key-issue.pdf",
+    "38": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/esg-key-issue-methodologies/governance-pillar/tax-transparency-key-issue.pdf",
+    "41": "https://www.msci.com/data-and-analytics/sustainability-solutions/esg-industry-materiality-map"
+  },
+  "topics": [
+    {
+      "id": 7,
+      "p": "环境",
+      "name": "碳排放",
+      "theme": "气候变化",
+      "label": "Carbon Emissions",
+      "summary": "关注企业自身运营产生的温室气体排放。MSCI 既看减排计划，也比较实际排放强度。",
+      "basis": "业务活动的排放强度越高，基础风险越大。经营地的碳定价和化石燃料补贴等因素也会影响敞口。",
+      "items": [
+        [
+          "减排措施",
+          "企业是否改用低碳能源、提高生产能效，或采用温室气体捕集技术。"
+        ],
+        [
+          "减排目标",
+          "目标覆盖哪些排放，完成了多少，是否经过核验。"
+        ],
+        [
+          "减排成效",
+          "比较近三年每单位收入或产量的排放量，看排放强度和变化趋势在同行中处于什么水平。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "carbon intensity of their operations"
+        ],
+        [
+          13,
+          "carbon pricing score and fossil fuel subsidies score"
+        ],
+        [
+          5,
+          "Energy Consumption Management & Operational Efficiency"
+        ],
+        [
+          5,
+          "Carbon emissions target progress"
+        ],
+        [
+          8,
+          "trend in GHG emissions intensity, relative to its peers"
+        ]
+      ],
+      "epage": 9,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-ENV-01"
+    },
+    {
+      "id": 15,
+      "p": "环境",
+      "name": "产品碳足迹",
+      "theme": "气候变化",
+      "label": "Product Carbon Footprint",
+      "summary": "沿着产品价值链追踪排放，重点看原材料、供应商、运输和销售环节。",
+      "basis": "多数行业只看业务构成。汽车及摩托车制造业还要考虑地区因素，不同车型按销量占比计入。",
+      "items": [
+        [
+          "足迹核算",
+          "企业评估了哪些产品的碳足迹，是否掌握供应商的能耗和排放。"
+        ],
+        [
+          "上游目标",
+          "是否为采购等上游活动产生的间接排放设定减排目标。这部分排放属于范围三。"
+        ],
+        [
+          "减排范围",
+          "核对减排项目是否覆盖原料采购、生产、物流、配送中心和门店。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "carbon intensity of their products"
+        ],
+        [
+          11,
+          "except for the automobile and motorcycle manufacturing industry"
+        ],
+        [
+          5,
+          "Extent of product carbon footprint assessments"
+        ],
+        [
+          5,
+          "Targets to reduce Scope 3 upstream carbon emissions"
+        ],
+        [
+          5,
+          "programs in transportation and logistics"
+        ]
+      ],
+      "epage": 11,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-ENV-02"
+    },
+    {
+      "id": 8,
+      "p": "环境",
+      "name": "气候变化脆弱性",
+      "theme": "气候变化",
+      "label": "Climate Change Vulnerability",
+      "summary": "面向保险公司，评估洪水、风暴等灾害可能给承保业务带来的损失。",
+      "basis": "先综合业务类型和公司自身的险种构成，再考虑承保地区的灾害风险。财产与意外险、再保险的保费占比都会影响结果。",
+      "items": [
+        [
+          "风险识别",
+          "公司是否明确认识到气候变化可能增加承保风险。"
+        ],
+        [
+          "损失测算",
+          "是否通过研究或模拟量化损失，有没有实际使用气候模型。"
+        ],
+        [
+          "承保表现",
+          "看三年平均综合成本率，也就是赔款与费用合计相对已赚保费的比例。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "physical risk that climate change may pose to insured assets or individuals"
+        ],
+        [
+          7,
+          "average of the Business and Company-Specific Exposure scores"
+        ],
+        [
+          5,
+          "Recognition that physical risk of climate change may increase underwriting risks"
+        ],
+        [
+          5,
+          "Evidence of using climate change models"
+        ],
+        [
+          7,
+          "three-year average combined ratio"
+        ]
+      ],
+      "epage": 7,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-ENV-03"
+    },
+    {
+      "id": 10,
+      "p": "环境",
+      "name": "影响环境的融资",
+      "theme": "气候变化",
+      "label": "Financing Environmental Impact",
+      "summary": "金融机构为哪些企业和项目提供资金，会影响其承担的环境风险。",
+      "basis": "结合贷款、承销等业务的占比和贷款组合的行业分布。贷款集中于高环境风险行业时，组合风险也会升高。",
+      "items": [
+        [
+          "风险审查",
+          "哪些融资业务纳入审查，什么情况下须启动尽职调查、上报风险。"
+        ],
+        [
+          "信贷决策",
+          "信贷风险团队是否参与尽调，环境信贷政策和气候风险分析是否落实。"
+        ],
+        [
+          "绿色融资",
+          "看绿色贷款、绿色证券等业务的参与情况，以及可持续金融产品的开发。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "environmental risks of their lending and underwriting activities"
+        ],
+        [
+          11,
+          "industry exposures of a loan portfolio"
+        ],
+        [
+          5,
+          "ESG due diligence triggers and risk escalation process"
+        ],
+        [
+          5,
+          "Involvement of group credit risk in ESG due diligence"
+        ],
+        [
+          5,
+          "Involvement in green financing and securities"
+        ]
+      ],
+      "epage": 10,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-ENV-04"
+    },
+    {
+      "id": 18,
+      "p": "环境",
+      "name": "水资源压力",
+      "theme": "自然资本",
+      "label": "Water Stress",
+      "summary": "用水量相同的两家企业，在缺水地区经营的那一家可能面临更大的供水压力。",
+      "basis": "把各项业务的用水需求与运营地的水资源紧张程度结合起来评估。",
+      "items": [
+        [
+          "节水措施",
+          "谁负责用水管理，在自身运营和价值链中如何节水，有没有回用水或替代水源。"
+        ],
+        [
+          "用水目标",
+          "目标覆盖的范围有多大，已取得的进展离目标还有多远。"
+        ],
+        [
+          "实际表现",
+          "按业务适用情况，与同行比较淡水取用、实际消耗和管网漏损表现。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "water stress in their areas of operations"
+        ],
+        [
+          14,
+          "baseline water stress of the region"
+        ],
+        [
+          5,
+          "Water recycling rate score"
+        ],
+        [
+          5,
+          "Water stress target comprehensiveness"
+        ],
+        [
+          5,
+          "Freshwater withdrawal performance relative to peers"
+        ]
+      ],
+      "epage": 12,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-ENV-05"
+    },
+    {
+      "id": 6,
+      "p": "环境",
+      "name": "生物多样性与土地利用",
+      "theme": "自然资本",
+      "label": "Biodiversity & Land Use",
+      "summary": "评估经营活动对栖息地和物种的干扰，以及企业如何保护与修复受影响的土地。",
+      "basis": "结合业务类型和经营地情况。地区风险会参考森林面积损失和受威胁物种数量。",
+      "items": [
+        [
+          "保护承诺",
+          "是否承诺减少对物种的干扰、修复受损栖息地，并让外部相关方参与。"
+        ],
+        [
+          "影响评估",
+          "企业有没有评估生物多样性影响，保护生态系统的项目覆盖多大范围。"
+        ],
+        [
+          "事故表现",
+          "对存在漏油风险的业务，还会比较企业与同行的漏油事故表现。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "potential impact of their operations on biodiversity"
+        ],
+        [
+          9,
+          "Business and Geographic Exposure scores"
+        ],
+        [
+          5,
+          "Commitment to reclaim habitat on disturbed land"
+        ],
+        [
+          5,
+          "Conducts biodiversity impact assessments"
+        ],
+        [
+          5,
+          "Oil spills performance relative to peers"
+        ]
+      ],
+      "epage": 9,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-ENV-06"
+    },
+    {
+      "id": 16,
+      "p": "环境",
+      "name": "原材料采购",
+      "theme": "自然资本",
+      "label": "Raw Material Sourcing",
+      "summary": "关注牛肉、乳制品、棉花、皮革、棕榈油、水产品和木材纸品等原料的采购。",
+      "basis": "按公司自身情况评估。既看依赖相关原料的销售占比，也看这些原料对应的销售规模。",
+      "items": [
+        [
+          "采购承诺",
+          "分原料核对负责任采购政策和未来目标。例如，棉花和棕榈油分别有何采购承诺。"
+        ],
+        [
+          "认证覆盖",
+          "看采购量中经过第三方认证的比例，以及采用的认证标准有多严格。"
+        ],
+        [
+          "产地追溯",
+          "能追溯到原产地的原料占多少，企业还采取了哪些措施降低生产环节的环境影响。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "supply-chain traceability and certification"
+        ],
+        [
+          15,
+          "percentage of sales reliant on all raw materials of concern"
+        ],
+        [
+          5,
+          "Commitments towards responsible palm oil sourcing"
+        ],
+        [
+          5,
+          "certification against the most stringent sustainable criteria"
+        ],
+        [
+          5,
+          "Extent of cotton traceability to place of origin"
+        ]
+      ],
+      "epage": 14,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-ENV-07"
+    },
+    {
+      "id": 17,
+      "p": "环境",
+      "name": "有毒排放与废弃物",
+      "theme": "污染与废弃物",
+      "label": "Toxic Emissions & Waste",
+      "summary": "考察生产过程中污染物排放和废弃物的控制情况。",
+      "basis": "敞口按业务活动评估。业务构成决定基础污染风险，企业的管理措施和排放表现另行评价。",
+      "items": [
+        [
+          "环境管理",
+          "有无环境管理体系和认证，环境审核多频繁，是否覆盖供应链减排。"
+        ],
+        [
+          "减排目标",
+          "有毒排放与废弃物削减目标是否全面，目前进度如何。"
+        ],
+        [
+          "污染表现",
+          "与同行比较氮氧化物、硫氧化物、挥发性有机物、颗粒物及危险与非危险废弃物的产生情况。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "strength of their environmental management systems"
+        ],
+        [
+          13,
+          "Business Exposure score only"
+        ],
+        [
+          5,
+          "Scope and frequency of environmental impact audits"
+        ],
+        [
+          5,
+          "Toxic emissions & waste target progress"
+        ],
+        [
+          5,
+          "Hazardous waste performance relative to peers"
+        ]
+      ],
+      "epage": 13,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-ENV-08"
+    },
+    {
+      "id": 14,
+      "p": "环境",
+      "name": "包装材料与废弃物",
+      "theme": "污染与废弃物",
+      "label": "Packaging Material & Waste",
+      "summary": "评估企业对包装材料的依赖，以及减少包装废弃物的实际效果。",
+      "basis": "业务端看塑料包装用量、废弃物产生强度和依赖程度。地区端看回收要求、生产者责任和限塑政策等。",
+      "items": [
+        [
+          "材料与目标",
+          "是否披露包装材料构成，并设定材料使用、循环利用或减废目标。"
+        ],
+        [
+          "回收安排",
+          "如何帮助消费者减少废弃物，在法律未强制要求的地区是否也安排回收。"
+        ],
+        [
+          "改进成效",
+          "考察包装改良覆盖了多少产品，实际回收产品或包装的范围有多大。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "reduce the environmental impact of packaging materials"
+        ],
+        [
+          10,
+          "Plastic Packaging Reliance score"
+        ],
+        [
+          5,
+          "Targets related to packaging material circularity or waste elimination"
+        ],
+        [
+          5,
+          "Scope of recycling programs where not mandated by law"
+        ],
+        [
+          5,
+          "Scope of product or packaging recovery"
+        ]
+      ],
+      "epage": 8,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-ENV-09"
+    },
+    {
+      "id": 9,
+      "p": "环境",
+      "name": "电子废弃物",
+      "theme": "污染与废弃物",
+      "label": "Electronic Waste",
+      "summary": "电子产品报废后，重点看企业的回收网络，以及它如何处理收回的产品。",
+      "basis": "经营方式和产品类型影响废弃物风险，销售地的电子废弃物监管要求也会影响敞口。",
+      "items": [
+        [
+          "回收覆盖",
+          "看哪些产品可以交回，回收计划覆盖哪些地区。"
+        ],
+        [
+          "处理去向",
+          "核对回收设施，以及企业是否明确禁止向非经合组织成员国出口电子废弃物。"
+        ],
+        [
+          "回收表现",
+          "考察产品寿命结束后，电子废弃物实际得到回收利用的情况。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "efforts at product collection and recycling"
+        ],
+        [
+          10,
+          "Type of Operations score and Type of Product score"
+        ],
+        [
+          5,
+          "take-back program by product type"
+        ],
+        [
+          5,
+          "Explicit ban on electronic waste exports to non-OECD countries"
+        ],
+        [
+          5,
+          "End of life electronic waste recycling"
+        ]
+      ],
+      "epage": 9,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-ENV-10"
+    },
+    {
+      "id": 11,
+      "p": "环境",
+      "name": "清洁技术机遇",
+      "theme": "环境机遇",
+      "label": "Opportunities in Clean Tech",
+      "summary": "看企业能否把环保技术研发转化为产品、服务和收入。",
+      "basis": "只按业务构成评估。MSCI 先看各类业务的研发特点和清洁技术潜力，再按企业的业务组合汇总。",
+      "items": [
+        [
+          "发展方向",
+          "企业重点发展哪些清洁技术，是否设定增加投资的目标。"
+        ],
+        [
+          "研发投入",
+          "研发支出占销售额的比例称为研发强度。对照同行，看三年平均水平和变化趋势。"
+        ],
+        [
+          "收入贡献",
+          "清洁技术产品和服务带来多少收入，占公司总收入的比例有多大。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "market demand for products with environmental benefits"
+        ],
+        [
+          7,
+          "Business Exposure score only"
+        ],
+        [
+          5,
+          "Targets to increase investment in clean tech"
+        ],
+        [
+          7,
+          "three-year average of year-over-year R&D intensity"
+        ],
+        [
+          7,
+          "percentage of the company's revenue from clean tech activities"
+        ]
+      ],
+      "epage": 7,
+      "mpage": 5,
+      "kind": "机遇",
+      "code": "MSCI-ENV-11"
+    },
+    {
+      "id": 12,
+      "p": "环境",
+      "name": "绿色建筑机遇",
+      "theme": "环境机遇",
+      "label": "Opportunities in Green Building",
+      "summary": "考察地产企业如何改善建筑能耗、用水和排放，把握绿色建筑需求。",
+      "basis": "楼宇能耗强度、能源认证和用水强度都会影响业务敞口，所在地区的减排要求也会影响结果。",
+      "items": [
+        [
+          "认证承诺",
+          "绿色认证目标是否同时覆盖待开发项目和已投入使用的建筑。"
+        ],
+        [
+          "运营安排",
+          "看企业如何通过绿色租约等商业安排，与租户共同改善物业的环境表现。"
+        ],
+        [
+          "建筑表现",
+          "核对实际获得绿色认证的情况，并将碳排放表现与同行比较。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "resource consumption and carbon intensity of their property assets"
+        ],
+        [
+          10,
+          "Energy Use Intensity score, Energy Certification score and Water Use Intensity score"
+        ],
+        [
+          5,
+          "Green building commitment extends to existing buildings"
+        ],
+        [
+          5,
+          "Use of green or triple-net leases"
+        ],
+        [
+          5,
+          "Carbon emissions performance relative to peers"
+        ]
+      ],
+      "epage": 9,
+      "mpage": 5,
+      "kind": "机遇",
+      "code": "MSCI-ENV-12"
+    },
+    {
+      "id": 13,
+      "p": "环境",
+      "name": "可再生能源机遇",
+      "theme": "环境机遇",
+      "label": "Opportunities in Renewable Energy",
+      "summary": "考察企业扩大可再生能源发电和并网能力、满足绿色电力需求的情况。",
+      "basis": "看发电是否属于核心业务，以及所在国家或市场为可再生能源提供的激励。",
+      "items": [
+        [
+          "装机计划",
+          "企业计划增加多少可再生能源发电能力，与现有总装机规模相比有多大。"
+        ],
+        [
+          "并网与供电",
+          "看并网投资、可再生能源设备销售，以及客户能否选择绿色电力。"
+        ],
+        [
+          "装机表现",
+          "把可再生能源装机占总装机的比例及其变化趋势与同行比较。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "capacity additions and network expansion"
+        ],
+        [
+          10,
+          "core involvement in power generation"
+        ],
+        [
+          5,
+          "Targets to increase renewable capacity"
+        ],
+        [
+          5,
+          "Offers customers a green power option"
+        ],
+        [
+          8,
+          "percentage of total installed capacity"
+        ]
+      ],
+      "epage": 8,
+      "mpage": 5,
+      "kind": "机遇",
+      "code": "MSCI-ENV-13"
+    },
+    {
+      "id": 27,
+      "p": "社会",
+      "name": "劳工管理",
+      "theme": "人力资本",
+      "label": "Labor Management",
+      "summary": "评估大规模用工、员工激励和岗位调整带来的劳动关系风险。",
+      "basis": "关注业务有多依赖人力、员工规模、裁员情况，以及经营地的罢工和停工记录。",
+      "items": [
+        [
+          "薪酬与福利",
+          "考察员工持股、浮动绩效薪酬和带薪育儿假的覆盖范围。"
+        ],
+        [
+          "沟通与安置",
+          "看员工满意度调查的频率，以及企业在业务重组、裁员时如何支持员工。"
+        ],
+        [
+          "技能提升",
+          "企业提供哪些在岗培训，是否支持员工攻读学位或取得职业资格。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "workforce size, labor intensity, and geographic footprint"
+        ],
+        [
+          10,
+          "Total Employees score and the Layoffs Incidence score"
+        ],
+        [
+          5,
+          "Workforce eligible for paid parental leave policy"
+        ],
+        [
+          5,
+          "Restructuring policies and programs"
+        ],
+        [
+          5,
+          "Skills and knowledge development training"
+        ]
+      ],
+      "epage": 7,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-SOC-01"
+    },
+    {
+      "id": 25,
+      "p": "社会",
+      "name": "健康与安全",
+      "theme": "人力资本",
+      "label": "Health & Safety",
+      "summary": "关注工作场所的事故风险，以及企业对员工和承包商采取的安全措施。",
+      "basis": "看业务活动的事故率和经营地的职业死亡风险。后者参考每十万名劳动者的年均死亡人数。",
+      "items": [
+        [
+          "安全责任",
+          "谁负责安全管理，政策和事故统计是否包括承包商，安全制度是否接受审核。"
+        ],
+        [
+          "目标与考核",
+          "有没有明确的安全改善目标，安全表现是否纳入首席执行官的薪酬考核。"
+        ],
+        [
+          "伤亡表现",
+          "与同行比较导致员工停工的事故率、可记录工伤率及因工死亡情况。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "management of workplace safety"
+        ],
+        [
+          13,
+          "average annual fatalities per 100,000 workers"
+        ],
+        [
+          5,
+          "Applicability of health and safety policy to contractors"
+        ],
+        [
+          5,
+          "Target to improve health and safety performance"
+        ],
+        [
+          5,
+          "Lost time incident rate performance relative to peers"
+        ]
+      ],
+      "epage": 11,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-SOC-02"
+    },
+    {
+      "id": 26,
+      "p": "社会",
+      "name": "人力资本发展",
+      "theme": "人力资本",
+      "label": "Human Capital Development",
+      "summary": "考察企业在吸引、培养和留住专业人才方面的能力。",
+      "basis": "看业务对高技能人才的依赖程度，也考虑近三年裁员和重大并购对员工的影响。",
+      "items": [
+        [
+          "人才储备",
+          "是否有正式的人才梯队培养计划，多久听取一次员工对工作的反馈。"
+        ],
+        [
+          "培养与激励",
+          "看技能培训、定期绩效反馈，以及员工持股、绩效薪酬和带薪育儿假安排。"
+        ],
+        [
+          "留人表现",
+          "比较员工流失率与同行的差距，并看近三年是否获得外部雇主认可。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "attract, retain and develop a highly skilled workforce"
+        ],
+        [
+          12,
+          "Incidence of Major Mergers and Acquisitions"
+        ],
+        [
+          5,
+          "Formal talent pipeline development strategy"
+        ],
+        [
+          5,
+          "Regular performance appraisals and feedback"
+        ],
+        [
+          5,
+          "Employee turnover rate performance relative to peers"
+        ]
+      ],
+      "epage": 9,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-SOC-03"
+    },
+    {
+      "id": 32,
+      "p": "社会",
+      "name": "供应链劳工标准",
+      "theme": "人力资本",
+      "label": "Supply Chain Labor Standards",
+      "summary": "考察企业如何发现并纠正供应商使用童工、强迫劳动等问题。",
+      "basis": "结合业务构成和企业自身的采购情况，估算供应链中有多少来自童工或强迫劳动风险较高的市场。",
+      "items": [
+        [
+          "供应商准入",
+          "供应商行为准则涵盖哪些用工要求，筛选供应商时是否参考劳动管理表现。"
+        ],
+        [
+          "审核与整改",
+          "核对审核覆盖面、发现违规后采取的措施，以及企业公开违规情况的程度。"
+        ],
+        [
+          "劳动者保障",
+          "看申诉机制是否有效，企业是否承诺让供应链工人获得足以维持基本生活的工资。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "working standards in the regions in which their suppliers are located"
+        ],
+        [
+          11,
+          "markets with child or forced labor risk"
+        ],
+        [
+          5,
+          "Supplier selection based on labor management performance"
+        ],
+        [
+          5,
+          "Action taken to address supplier misconduct"
+        ],
+        [
+          5,
+          "Effectiveness of grievance mechanisms"
+        ]
+      ],
+      "epage": 9,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-SOC-04"
+    },
+    {
+      "id": 30,
+      "p": "社会",
+      "name": "产品安全与质量",
+      "theme": "产品责任",
+      "label": "Product Safety & Quality",
+      "summary": "评估产品或服务可能给消费者带来的伤害，以及企业怎样避免质量事故。",
+      "basis": "按业务类型确定。例如，部分产品考虑受伤、污染或中毒风险，零售业务还要看销售的商品组合。",
+      "items": [
+        [
+          "设计与生产",
+          "看产品检测能力、质量认证、员工培训，以及出现问题时的应急安排。"
+        ],
+        [
+          "供应与销售",
+          "审核供应商认证和培训情况，并检查广告、营销和销售行为如何受到监督。"
+        ],
+        [
+          "质量表现",
+          "按适用情况，比较监管警告、保修支出、产品召回等表现与同行的差距。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "recalls or product safety concerns"
+        ],
+        [
+          15,
+          "Business Exposure score only"
+        ],
+        [
+          5,
+          "Extent of product testing capacity"
+        ],
+        [
+          5,
+          "Audit/control procedures on responsible marketing"
+        ],
+        [
+          5,
+          "Product recall performance relative to peers"
+        ]
+      ],
+      "epage": 15,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-SOC-05"
+    },
+    {
+      "id": 21,
+      "p": "社会",
+      "name": "化学品安全",
+      "theme": "产品责任",
+      "label": "Chemical Safety",
+      "summary": "评估产品中可能含有的有害化学物质，以及企业能否找到更安全的替代方案。",
+      "basis": "看产品可能涉及多少有害物质，以及销售地当前和未来的化学品监管要求。",
+      "items": [
+        [
+          "物质筛查",
+          "是否识别可能受监管的物质，危害评估覆盖多少种物质或产品。"
+        ],
+        [
+          "替代进度",
+          "是否设定淘汰计划，能否证明已减少使用、停用相关物质或调整产品配方。"
+        ],
+        [
+          "设计与披露",
+          "看新品设计中的健康与环境标准，以及受管制物质登记和使用情况的披露。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "possible presence of harmful chemicals in their product portfolio"
+        ],
+        [
+          9,
+          "harmful substances present in a business activity’s products"
+        ],
+        [
+          5,
+          "identify substances for regulatory risk"
+        ],
+        [
+          5,
+          "reformulating products with chemicals of concern"
+        ],
+        [
+          5,
+          "Environmental and health standards in new product design"
+        ]
+      ],
+      "epage": 8,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-SOC-06"
+    },
+    {
+      "id": 23,
+      "p": "社会",
+      "name": "消费者金融保护",
+      "theme": "产品责任",
+      "label": "Consumer Financial Protection",
+      "summary": "评估金融机构如何避免误导销售、不当放贷及催收行为损害客户权益。",
+      "basis": "MSCI 为本议题统一设定 7 分的默认风险敞口。同样的敞口下，管理表现会拉开议题得分。",
+      "items": [
+        [
+          "产品销售",
+          "考察产品审查、广告规范、员工培训，以及是否提供高风险贷款。"
+        ],
+        [
+          "客户保护",
+          "看催收政策、贷款条件调整选项和投诉处理程序，以及谁监督处理结果。"
+        ],
+        [
+          "投诉趋势",
+          "用三年滚动平均值判断客户投诉在增加、保持稳定还是减少。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "product stewardship and transparency"
+        ],
+        [
+          9,
+          "The default score is 7"
+        ],
+        [
+          5,
+          "Fair advertising policy"
+        ],
+        [
+          5,
+          "Company offers loan modification options"
+        ],
+        [
+          8,
+          "based on a three-year rolling average"
+        ]
+      ],
+      "epage": 9,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-SOC-07"
+    },
+    {
+      "id": 29,
+      "p": "社会",
+      "name": "隐私与数据安全",
+      "theme": "产品责任",
+      "label": "Privacy & Data Security",
+      "summary": "个人数据怎样收集、如何使用，以及一旦泄露，企业能否及时应对。",
+      "basis": "看业务涉及的数据、公司是否收集个人信息、各地的监管和泄露风险。未说明是否收集时，模型按收集处理。",
+      "items": [
+        [
+          "内部防护",
+          "谁负责数据安全，员工培训覆盖哪些人，信息安全系统多久审计一次。"
+        ],
+        [
+          "个人权利",
+          "用户能否控制自己的数据，企业将信息用于其他目的时如何取得同意。"
+        ],
+        [
+          "泄露与外包",
+          "考察数据泄露应对措施、信息安全管理体系认证，以及对供应商和合作伙伴的保护要求。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "systems for protecting personal data"
+        ],
+        [
+          12,
+          "does not disclose whether it collects the personal data"
+        ],
+        [
+          5,
+          "Frequency of audits of information security system"
+        ],
+        [
+          5,
+          "Consent policy for use of consumer data for secondary purposes"
+        ],
+        [
+          5,
+          "Data protection programs covering suppliers and business partners"
+        ]
+      ],
+      "epage": 8,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-SOC-08"
+    },
+    {
+      "id": 31,
+      "p": "社会",
+      "name": "负责任投资",
+      "theme": "产品责任",
+      "label": "Responsible Investment",
+      "summary": "资产管理机构如何在选择投资标的和与被投企业沟通时考虑环境、社会与治理因素。",
+      "basis": "看各项业务是否以资产管理和投资为核心。相关业务在公司收入中的比重会影响风险敞口。",
+      "items": [
+        [
+          "研究资源",
+          "是否由专人分析投资过程中涉及的环境、社会与治理问题。"
+        ],
+        [
+          "投资决策",
+          "看责任投资政策如何指导决策，以及各类资产的投资流程实际采用了哪些分析。"
+        ],
+        [
+          "投后沟通",
+          "是否配备专人和明确的沟通政策，推动被投企业回应环境、社会与治理问题。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "assets they manage on behalf of others"
+        ],
+        [
+          9,
+          "core involvement in asset management and investment activities"
+        ],
+        [
+          4,
+          "Dedicated ESG analysts"
+        ],
+        [
+          5,
+          "investment process across asset classes"
+        ],
+        [
+          5,
+          "Dedicated staff responsible for ESG engagement"
+        ]
+      ],
+      "epage": 7,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-SOC-09"
+    },
+    {
+      "id": 22,
+      "p": "社会",
+      "name": "社区关系",
+      "theme": "利益相关方反对",
+      "label": "Community Relations",
+      "summary": "企业进入一个地区后，商业活动可能影响当地居民的生活、人权和资源使用。",
+      "basis": "按业务类型衡量。评估会参考同类业务的人权争议、土地扰动、用水和污染风险。",
+      "items": [
+        [
+          "社区影响",
+          "进入新地区前是否评估影响，如何听取当地社区意见，是否有原住民政策。"
+        ],
+        [
+          "人权保护",
+          "如何检查人权政策是否有效，有没有培训员工并约束外包安保人员的行为。"
+        ],
+        [
+          "本地受益",
+          "考察本地采购政策，以及为当地居民提供的社区支持项目。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "management of local community relations and policies on human rights"
+        ],
+        [
+          8,
+          "Business Segment Exposure score only"
+        ],
+        [
+          5,
+          "Conducts community impact assessment prior to settling in new areas"
+        ],
+        [
+          5,
+          "Monitors the effectiveness of its human rights policy"
+        ],
+        [
+          5,
+          "Local procurement policy"
+        ]
+      ],
+      "epage": 8,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-SOC-10"
+    },
+    {
+      "id": 24,
+      "p": "社会",
+      "name": "争议性采购",
+      "theme": "利益相关方反对",
+      "label": "Controversial Sourcing",
+      "summary": "关注矿产采购与冲突地区的联系，以及企业追溯和核验矿产来源的能力。",
+      "basis": "考察业务对锡、钽、钨、金等矿产的依赖程度，并估算公司有多少销售额依赖相关矿产。",
+      "items": [
+        [
+          "采购要求",
+          "企业承诺遵守哪些采购要求，是否设定落实政策的具体目标。"
+        ],
+        [
+          "来源追踪",
+          "原料有多少能追溯至原产地，企业如何核实采购政策得到执行。"
+        ],
+        [
+          "外部认证",
+          "看供应商或原料通过外部无冲突认证的覆盖程度，以及认证标准的严格程度。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "raw materials procured from conflict areas"
+        ],
+        [
+          9,
+          "estimated sales reliant on conflict minerals"
+        ],
+        [
+          5,
+          "Targets for ensuring compliance"
+        ],
+        [
+          5,
+          "Extent of material traceability to place of origin"
+        ],
+        [
+          5,
+          "certification as conflict-free"
+        ]
+      ],
+      "epage": 7,
+      "mpage": 5,
+      "kind": "风险",
+      "code": "MSCI-SOC-11"
+    },
+    {
+      "id": 19,
+      "p": "社会",
+      "name": "金融服务可及性",
+      "theme": "社会机遇",
+      "label": "Access to Finance",
+      "summary": "金融服务怎样覆盖没有账户、难以使用银行服务的人群和中小企业。",
+      "basis": "看相关业务能否扩大金融服务覆盖，以及当地已有的服务条件，例如银行网点和自动取款机的密度。",
+      "items": [
+        [
+          "服务渠道",
+          "企业如何利用手机、网络和其他非网点渠道提供服务，有无配套的金融知识普及。"
+        ],
+        [
+          "产品设计",
+          "考察面向服务不足人群的金融方案，以及小额贷款、小额保险等业务。"
+        ],
+        [
+          "贷款表现",
+          "核对向中小企业发放贷款的情况，以及这部分贷款的增长表现。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "financial services in underserved markets"
+        ],
+        [
+          10,
+          "commercial bank branches and automated teller machines"
+        ],
+        [
+          5,
+          "Innovation in mobile/online distribution channels"
+        ],
+        [
+          5,
+          "Extent of involvement in Microfinance/Microinsurance"
+        ],
+        [
+          5,
+          "growth in lending to small and medium-size enterprises"
+        ]
+      ],
+      "epage": 8,
+      "mpage": 5,
+      "kind": "机遇",
+      "code": "MSCI-SOC-12"
+    },
+    {
+      "id": 20,
+      "p": "社会",
+      "name": "医疗可及性",
+      "theme": "社会机遇",
+      "label": "Access to Health Care",
+      "summary": "企业怎样让更多低收入和中等收入国家的患者获得所需药品和医疗服务。",
+      "basis": "结合医疗业务组合、以营收衡量的企业规模，以及各地医疗市场的情况评估。",
+      "items": [
+        [
+          "疾病覆盖",
+          "已上市产品和在研项目分别针对多少种相关疾病，业务拓展计划覆盖哪些市场。"
+        ],
+        [
+          "本地供给",
+          "是否帮助当地药企提升生产质量、培训医护人员，并通过供应链改善药品供应。"
+        ],
+        [
+          "价格与许可",
+          "定价是否考虑患者负担能力，价格是否透明，是否通过自愿许可等方式扩大供应。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "health care products and services in developing countries and underserved markets"
+        ],
+        [
+          13,
+          "Company Size score"
+        ],
+        [
+          5,
+          "Number of relevant diseases addressed by the company's commercialized products"
+        ],
+        [
+          5,
+          "Trains local healthcare workers"
+        ],
+        [
+          5,
+          "pricing policies based on affordability"
+        ]
+      ],
+      "epage": 10,
+      "mpage": 5,
+      "kind": "机遇",
+      "code": "MSCI-SOC-13"
+    },
+    {
+      "id": 28,
+      "p": "社会",
+      "name": "营养与健康机遇",
+      "theme": "社会机遇",
+      "label": "Opportunities in Nutrition & Health",
+      "summary": "食品饮料企业怎样满足消费者对更健康、更有营养产品的需求。",
+      "basis": "看产品所属的食品类别和当地消费趋势，也参考糖税、健康产品市场规模及增速。",
+      "items": [
+        [
+          "产品战略",
+          "企业是否明确规划天然、健康产品的开发方向。"
+        ],
+        [
+          "研发能力",
+          "是否有专门的研究设施和人员，用于开发更健康的产品。"
+        ],
+        [
+          "营养改良",
+          "看减少糖、钠、脂肪或每份分量的措施，以及是否用营养强化等方式改善配方。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "products with improved nutritional or health profiles"
+        ],
+        [
+          11,
+          "health and wellness market size"
+        ],
+        [
+          5,
+          "Strategy to develop natural and healthy products"
+        ],
+        [
+          6,
+          "dedicated research centers and staff"
+        ],
+        [
+          6,
+          "reduce artificial ingredients, fat, sodium, sugar, and portion size"
+        ]
+      ],
+      "epage": 8,
+      "mpage": 5,
+      "kind": "机遇",
+      "code": "MSCI-SOC-14"
+    },
+    {
+      "id": 36,
+      "p": "治理",
+      "name": "所有权与控制权",
+      "theme": "公司治理",
+      "label": "Ownership & Control",
+      "summary": "评估谁能控制公司、谁能投票，以及其他股东能否行使权利。",
+      "basis": "拥有控制权可以来自持股，也可以来自选举董事的权利。股权结构会影响哪些治理指标适用。",
+      "items": [
+        [
+          "实际控制",
+          "关注是否有股东或股东集团控制超过 30% 的有表决权股份，或能选出超过半数董事。"
+        ],
+        [
+          "表决权差异",
+          "公司是否发行表决权不同的股份，是否对境外或非居民股东另设限制。"
+        ],
+        [
+          "召集权",
+          "看股东能否要求召开临时股东大会，以及要求召开会议的门槛是否超过 10% 的表决权。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "economic exposure and voting power of the largest owner"
+        ],
+        [
+          4,
+          "Controlling Shareholder Key Metric"
+        ],
+        [
+          4,
+          "control more than 30% of the voting shares"
+        ],
+        [
+          7,
+          "Multiple Equity Classes with Different Voting Rights"
+        ],
+        [
+          10,
+          "request an EGM exceed 10% of the voting rights"
+        ]
+      ],
+      "epage": 0,
+      "mpage": 4,
+      "kind": "治理",
+      "code": "MSCI-GOV-04"
+    },
+    {
+      "id": 34,
+      "p": "治理",
+      "name": "董事会",
+      "theme": "公司治理",
+      "label": "Board",
+      "summary": "评估董事能否独立判断、投入足够时间，并对管理层和财务报告实施有效监督。",
+      "basis": "董事会结构、履职记录和股东投票可分别触发风险标记。例如，出席率低于 75% 会触发出席问题标记。",
+      "items": [
+        [
+          "独立性",
+          "分别检查过半数董事能否独立于管理层，以及能否独立于其他利益相关方。"
+        ],
+        [
+          "履职能力",
+          "核对董事在其他公司的任职情况和会议出席记录，以及选举时有多少股东投了反对票。"
+        ],
+        [
+          "审计监督",
+          "审计委员会成员是否独立于管理层，是否至少有一位具备财会专长的非执行成员。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "board’s independence from management"
+        ],
+        [
+          10,
+          "at least 75% of all board and committee meetings"
+        ],
+        [
+          6,
+          "Board Majority Independent of Management"
+        ],
+        [
+          8,
+          "Overboarded Non-Exec Directors"
+        ],
+        [
+          13,
+          "expertise in accounting or financial management"
+        ]
+      ],
+      "epage": 0,
+      "mpage": 4,
+      "kind": "治理",
+      "code": "MSCI-GOV-02"
+    },
+    {
+      "id": 37,
+      "p": "治理",
+      "name": "薪酬",
+      "theme": "公司治理",
+      "label": "Pay",
+      "summary": "评估高管薪酬与公司业绩的关系，以及薪酬方案能否约束不当激励。",
+      "basis": "比较薪酬时区分已经兑现的报酬和当年授予的报酬。MSCI 会分别检查相应金额相对薪酬同业组是否异常。",
+      "items": [
+        [
+          "长期回报",
+          "看首席执行官股权薪酬与公司过去三年和五年的股东总回报是否匹配，并与同业对照。"
+        ],
+        [
+          "激励条件",
+          "考察高管薪酬政策有没有与可持续发展表现挂钩。"
+        ],
+        [
+          "追回安排",
+          "对提供浮动薪酬的企业，检查薪酬追回政策是否同时覆盖年度激励和长期激励。"
+        ]
+      ],
+      "sources": [
+        [
+          4,
+          "levels of pay relative to peers"
+        ],
+        [
+          10,
+          "CEO Pay Total Realized"
+        ],
+        [
+          6,
+          "TSR performance over the last three and five years"
+        ],
+        [
+          7,
+          "links to sustainability performance"
+        ],
+        [
+          8,
+          "clawback policy"
+        ]
+      ],
+      "epage": 0,
+      "mpage": 5,
+      "kind": "治理",
+      "code": "MSCI-GOV-05"
+    },
+    {
+      "id": 33,
+      "p": "治理",
+      "name": "会计",
+      "theme": "公司治理",
+      "label": "Accounting",
+      "summary": "从财务报告、内部控制和外部审计中识别会计风险。",
+      "basis": "企业的会计调查、财报重述和审计意见都会提供线索。部分风险标记的保留期还与事件严重程度有关。",
+      "items": [
+        [
+          "审计意见",
+          "留意保留意见、否定意见、无法表示意见，以及强调事项段中提出的疑虑。"
+        ],
+        [
+          "内控与报送",
+          "检查内部控制是否存在重大缺陷，财报是否发生重述或延期提交。"
+        ],
+        [
+          "审计独立性",
+          "比较审计及相关服务收费与其他服务收费，并检查同一家审计机构是否已连续服务超过 20 年。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "appointment of the external audit firm"
+        ],
+        [
+          4,
+          "duration of the flag is dependent on the severity assessment"
+        ],
+        [
+          4,
+          "qualified, adverse, or disclaimer of opinion"
+        ],
+        [
+          5,
+          "material weakness in the company’s internal control systems"
+        ],
+        [
+          6,
+          "external audit firm has served in excess of 20 years"
+        ]
+      ],
+      "epage": 0,
+      "mpage": 4,
+      "kind": "治理",
+      "code": "MSCI-GOV-01"
+    },
+    {
+      "id": 35,
+      "p": "治理",
+      "name": "商业道德",
+      "theme": "企业行为",
+      "label": "Business Ethics",
+      "summary": "考察企业如何防范贿赂、欺诈和不正当竞争，以及相关事件是否暴露管理缺口。",
+      "basis": "既看制度覆盖和执行情况，也看行业与地区腐败风险、已发生的商业道德争议。",
+      "items": [
+        [
+          "责任与制度",
+          "谁监督商业道德事项，是否有正式反贿赂政策，要求覆盖哪些供应商。"
+        ],
+        [
+          "预防与举报",
+          "是否培训员工、审查行为规范的执行情况，并明确保护举报人免遭报复。"
+        ],
+        [
+          "争议事件",
+          "检查腐败、反竞争等事件，也会考虑涉及证券违规和高管不当行为的案例。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "oversight and management of business ethics issues"
+        ],
+        [
+          6,
+          "Corruption Risk Exposure & Controversies"
+        ],
+        [
+          5,
+          "Anti-Corruption Policy for Suppliers"
+        ],
+        [
+          5,
+          "protection from retaliation"
+        ],
+        [
+          7,
+          "anticompetitive and business ethics controversies"
+        ]
+      ],
+      "epage": 0,
+      "mpage": 4,
+      "kind": "治理",
+      "code": "MSCI-GOV-03"
+    },
+    {
+      "id": 38,
+      "p": "治理",
+      "name": "税务透明度",
+      "theme": "企业行为",
+      "label": "Tax Transparency",
+      "summary": "评估企业的估算税差和收入披露透明度，尤其关注是否卷入税务争议。",
+      "basis": "只有企业涉及税务争议时，估算税差才会影响企业行为主题和治理支柱得分。",
+      "items": [
+        [
+          "估算税差",
+          "用过去五年的平均实际税率估算企业的实际税负，再与按收入来源地估算的法定税率比较。"
+        ],
+        [
+          "没有税务争议",
+          "在方法表列出的三个税差区间内，这一议题均为 10 分，不因税差本身扣分。"
+        ],
+        [
+          "涉及税务争议",
+          "估算税差越大，扣分越多。税差不超过 5% 时该议题得 6 分，超过 10% 时得 0 分。"
+        ]
+      ],
+      "sources": [
+        [
+          3,
+          "involvement in tax-related controversies"
+        ],
+        [
+          3,
+          "when it is involved in a tax-related controversy"
+        ],
+        [
+          5,
+          "five-year annual average effective tax rate"
+        ],
+        [
+          5,
+          "Above 10% High 0.0 10"
+        ],
+        [
+          5,
+          "Above 10% High -2.0 0"
+        ]
+      ],
+      "epage": 0,
+      "mpage": 4,
+      "kind": "治理",
+      "code": "MSCI-GOV-06"
+    }
+  ]
+}

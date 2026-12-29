@@ -1,0 +1,318 @@
+<a href="#main" class="skip">跳到正文</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="community.html" aria-label="Halo ESG 社区"
+      ><b>Hal</b
+      ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+        <defs>
+          <linearGradient id="g">
+            <stop stop-color="#09ae9b" />
+            <stop offset=".48" stop-color="#45dccc" />
+            <stop offset="1" stop-color="#6184eb" />
+          </linearGradient>
+        </defs>
+        <circle cx="20" cy="20" r="14" fill="none" stroke="url(#g)" stroke-width="7" />
+      </svg>
+      ESG 社区</a
+    >
+    <nav aria-label="学习目录">
+      <a href="#flow">评级流程</a><a href="#industry">行业权重</a><a href="#score">计分方法</a
+      ><a href="#topics">议题评估</a><a id="academyLink" href="index.html">知识学堂</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <article id="read">
+    <section class="hero">
+      <h1>MSCI ESG 评级方法</h1>
+      <p>同一行业里，哪些企业更有能力应对影响经营的环境、社会和治理风险与机遇？</p>
+    </section>
+    <section id="flow">
+      <div class="title"><h2>企业的评级是怎么得出的？</h2></div>
+      <div class="map">
+        <div class="pair">
+          <div><b>环境与社会</b>按企业情况选 2 至 7 项<button class="note" data-ref="s">原文</button></div>
+          <div><b>治理</b>所有企业均评估，权重至少 33%<button class="note" data-ref="g">原文</button></div>
+        </div>
+        <i class="join fork"></i>
+        <div class="stage">
+          <h3>加权汇总</h3>
+          <p>各环境、社会议题与治理支柱分别按权重计入总分。<button class="note" data-ref="w">原文</button></p>
+        </div>
+        <i class="join"></i>
+        <div class="stage">
+          <h3>同行比较</h3>
+          <p>在同一评级行业内比较，得到行业调整后得分。<button class="note" data-ref="peer">原文</button></p>
+        </div>
+        <i class="join"></i>
+        <div class="stage">
+          <h3>确定等级</h3>
+          <div
+            class="grades"
+            role="group"
+            aria-label="领先为 AAA 和 AA，中等为 A、BBB 和 BB，落后为 B 和 CCC"
+          >
+            <b title="领先">AAA</b><b title="领先">AA</b><b title="中等">A</b><b title="中等">BBB</b
+            ><b title="中等">BB</b><b title="落后">B</b><b title="落后">CCC</b>
+          </div>
+          <small>分界线 ±0.1 分内保留原等级。<button class="note" data-ref="buf">原文</button></small>
+        </div>
+      </div>
+      <p class="reviewCycle">
+        评级通常每年复核一次。得分出现持续、明显的变化或发生重大事件时，也可能提前复核。<button
+          class="note"
+          data-ref="periodic"
+        >
+          原文
+        </button>
+      </p>
+    </section>
+    <section class="chapter" id="industry">
+      <div class="title">
+        <h2>行业权重</h2>
+        <button
+          class="local secondary"
+          id="compareToggle"
+          aria-controls="second"
+          aria-expanded="false"
+          hidden
+        >
+          添加对比行业
+        </button>
+      </div>
+      <p class="intro">
+        企业所处的行业不同，重要的议题也会不同。环境和社会议题分别计权，治理按整个支柱计权。权重越高，该项得分对总分的影响越大。<button
+          class="note"
+          data-ref="weights"
+        >
+          原文
+        </button>
+      </p>
+      <div id="weightStatus" role="status">正在加载行业权重…</div>
+      <div class="lookup" hidden>
+        <div class="chooser" id="first"></div>
+        <div class="chooser" id="second" hidden></div>
+      </div>
+      <div id="selected" hidden>
+        <div class="line">
+          <h3 id="resultsTitle" aria-live="polite"></h3>
+          <button id="swap" class="local secondary" hidden>互换行业</button>
+        </div>
+        <div class="compare" id="comp"></div>
+        <p class="quiet">
+          社区于 2026 年 9
+          月整理的行业平均权重，个别企业可能不同。仅显示有正权重的项目，四舍五入后合计可能略有差异。
+        </p>
+      </div>
+    </section>
+    <section class="chapter" id="score" aria-labelledby="scoringTitle">
+      <div class="title">
+        <h2 id="scoringTitle">计分方法</h2>
+        <div class="tabs" role="group" aria-label="计分类型">
+          <button data-method="carbon" aria-controls="carbon" aria-pressed="true">风险类</button
+          ><button data-method="clean" aria-controls="clean" aria-pressed="false">机遇类</button
+          ><button data-method="board" aria-controls="board" aria-pressed="false">治理类</button>
+        </div>
+      </div>
+      <div id="carbon" class="method">
+        <div class="rules">
+          <h3>以碳排放为例</h3>
+          <dl>
+            <div>
+              <dt title="Risk Exposure Score">风险敞口</dt>
+              <dd>衡量碳价上涨和排放限制给企业带来的压力。</dd>
+            </div>
+            <div>
+              <dt title="Risk Management Score">管理得分</dt>
+              <dd>
+                看减排措施、目标进度和排放强度变化。相关争议可能拉低得分。<button
+                  class="note"
+                  data-ref="risk"
+                >
+                  原文
+                </button>
+              </dd>
+            </div>
+          </dl>
+          <div class="formula">
+            <strong
+              >议题得分 = <span>7 − (<em>max(风险敞口得分, 2)</em> − 管理得分)</span></strong
+            >
+            <p>max 取较大值，敞口低于 2 分按 2 分算。议题得分限于 0 至 10 分。</p>
+          </div>
+          <div class="tryScore">
+            <h4>管理得分固定为 4 分</h4>
+            <div class="presets" role="group" aria-label="选择风险敞口得分"></div>
+            <output aria-live="polite" aria-atomic="true"></output>
+          </div>
+        </div>
+        <figure class="scoringChart">
+          <figcaption>
+            <b>同一条线上的议题得分相同</b
+            ><span title="Combining Exposure and Management – risk Key Issues">据 MSCI 图 15 重绘</span>
+          </figcaption>
+          <div class="diagram"></div>
+        </figure>
+      </div>
+      <div id="clean" class="method" hidden>
+        <div class="rules">
+          <h3>以清洁技术机遇为例</h3>
+          <dl>
+            <div>
+              <dt title="Exposure Score">机遇敞口</dt>
+              <dd>衡量企业现有业务从环保产品需求增长中受益的机会。</dd>
+            </div>
+            <div>
+              <dt title="Management Score">管理得分</dt>
+              <dd>
+                看企业如何研发和推广清洁技术。机遇敞口越高，管理得分的权重越大。<button
+                  class="note"
+                  data-ref="weight"
+                >
+                  原文
+                </button>
+              </dd>
+            </div>
+          </dl>
+          <div class="formula">
+            <strong
+              >议题得分 = <span>管理得分 × <em>管理权重</em> ＋ 5 × (1 − <em>管理权重</em>)</span></strong
+            >
+            <p>管理权重从 50% 起，敞口每增加 1 分，权重提高 5 个百分点，最高为 100%。</p>
+          </div>
+          <div class="tryScore">
+            <h4>管理得分固定为 7 分</h4>
+            <div class="presets" role="group" aria-label="选择机遇敞口得分"></div>
+            <output aria-live="polite" aria-atomic="true"></output>
+          </div>
+        </div>
+        <figure class="scoringChart">
+          <figcaption>
+            <b>敞口越高，议题得分范围越宽</b
+            ><span title="Combining Exposure and Management – opportunities Key Issues"
+              >据 MSCI 图 16 重绘</span
+            >
+          </figcaption>
+          <div class="diagram"></div>
+        </figure>
+      </div>
+      <div id="board" class="method" hidden>
+        <div class="rules">
+          <h3>从董事会指标到治理支柱</h3>
+          <dl>
+            <div>
+              <dt title="Key Metric">指标判断</dt>
+              <dd>
+                最近一次披露的董事选举中，任一董事的反对、弃权及保留支持票合计占比超过 10% 即触发标记，恰好
+                10% 不触发。<button class="note" data-ref="vote">原文</button>
+              </dd>
+            </div>
+            <div>
+              <dt title="Governance Pillar Points">汇总点数</dt>
+              <dd>
+                各指标的风险点数按议题、主题逐级汇总。治理支柱点数由公司治理和企业行为两项点数相加得出。<button
+                  class="note"
+                  data-ref="govsum"
+                >
+                  原文
+                </button>
+              </dd>
+            </div>
+          </dl>
+          <div class="formula">
+            <strong
+              >得分 = <span>10 − 10 × (<em>风险点数</em> ÷ 对应上限)</span></strong
+            >
+            <p>每个层级用各自的上限换算，最低为 0 分。点数越多，得分越低。</p>
+          </div>
+          <div class="tryScore">
+            <h4>MSCI 示例中的两个主题与治理支柱</h4>
+            <div class="presets" role="group" aria-label="选择治理计分层级"></div>
+            <output aria-live="polite" aria-atomic="true"></output>
+          </div>
+        </div>
+        <figure class="scoringChart">
+          <figcaption>
+            <b>治理点数如何换算成得分？</b
+            ><span title="Example calculation of the Governance Pillar Score">据 MSCI 图 22 重绘</span>
+          </figcaption>
+          <div class="diagram"></div>
+        </figure>
+      </div>
+    </section>
+    <section class="chapter" id="topics" aria-labelledby="topicTitle">
+      <div class="title">
+        <h2 id="topicTitle">各议题的评估内容</h2>
+        <div id="pillars" class="tabs" aria-label="按支柱查看">
+          <button data-pillar="环境" aria-pressed="true">环境 13</button
+          ><button data-pillar="社会" aria-pressed="false">社会 14</button
+          ><button data-pillar="治理" aria-pressed="false">治理 6</button>
+        </div>
+      </div>
+      <div id="topicReader">
+        <aside id="directory" aria-label="按主题选择议题">
+          <div id="topicIndex"></div>
+          <label class="compactPick" for="topicPick"
+            ><select id="topicPick" aria-label="切换议题"></select
+          ></label>
+        </aside>
+        <div id="topicView" aria-live="polite" aria-atomic="true"></div>
+      </div>
+    </section>
+    <section class="chapter references" id="sources">
+      <div class="title">
+        <h2>MSCI 官方资料来源</h2>
+        <small>英文原文 · 在新标签页打开 MSCI 官网</small>
+      </div>
+      <div class="reference" id="paper1">
+        <b>ESG 评级方法论</b>
+        <div class="jump">
+          <a target="_blank" rel="noopener noreferrer" data-doc="1" data-page="5">评级框架 · 第 5 页</a
+          ><a target="_blank" rel="noopener noreferrer" data-doc="1" data-page="7">七档评级 · 第 7 页</a
+          ><a target="_blank" rel="noopener noreferrer" data-doc="1" data-page="15">行业权重 · 第 15 页</a
+          ><a target="_blank" rel="noopener noreferrer" data-doc="1" data-page="37">同行比较 · 第 37 页</a
+          ><a target="_blank" rel="noopener noreferrer" data-doc="1" data-page="38">评级缓冲区 · 第 38 页</a>
+          <div class="jump">
+            <a target="_blank" rel="noopener noreferrer" data-doc="1" data-page="30">风险计分 · 图 15</a
+            ><a target="_blank" rel="noopener noreferrer" data-doc="1" data-page="31">机遇计分 · 图 16</a
+            ><a target="_blank" rel="noopener noreferrer" data-doc="1" data-page="34">治理计分 · 图 18、19</a
+            ><a target="_blank" rel="noopener noreferrer" data-doc="1" data-page="35">点数上限 · 图 20</a
+            ><a target="_blank" rel="noopener noreferrer" data-doc="1" data-page="37">治理算例 · 图 22</a>
+          </div>
+        </div>
+        <span>2026 年 11 月 · PDF</span>
+      </div>
+      <div class="reference">
+        <b>ESG 评级流程</b>
+        <div class="jump">
+          <a target="_blank" rel="noopener noreferrer" data-doc="3" data-page="9"
+            >复核周期与触发条件 · 第 9 页</a
+          >
+        </div>
+        <span>2026 年 11 月 · PDF</span>
+      </div>
+      <div class="reference">
+        <b>行业实质性地图</b>
+        <div class="jump">
+          <a target="_blank" rel="noopener noreferrer" data-doc="41">行业议题和平均权重</a>
+        </div>
+        <span>MSCI 官网 · 网页</span>
+      </div>
+      <div class="reference" id="issuePaper">
+        <label for="issueDoc">议题方法原文</label>
+        <div class="jump">
+          <select id="issueDoc" aria-label="选择议题方法原文">
+            <option value="">选择议题（共 33 个）</option>
+          </select>
+          <div class="jump" id="docLinks"></div>
+        </div>
+        <span>2026 年 11 月 · PDF</span>
+      </div>
+    </section>
+  </article>
+  <footer><span>Halo ESG 社区</span><span id="foot">由AI翻译，仅供参考。</span></footer>
+</main>
+<div class="tip" id="hint" hidden role="region" aria-label="英文原文片段与出处">
+  <div id="quote" lang="en"></div>
+  <small id="doc"></small>
+</div>

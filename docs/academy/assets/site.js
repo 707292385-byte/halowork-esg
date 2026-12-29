@@ -200,6 +200,19 @@ async function attachReaderNavigation(){
   root.querySelector('[data-reader-top]')?.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
 }
 
+// Keep the academy's original entry URLs, including old module and issue links.
+const msciRoute =
+  (originalPage === 'standard' && params.get('id') === 'msci') ||
+  (originalPage === 'topic' && params.get('standard') === 'msci') ||
+  (originalPage === 'module' && (!params.has('standard') || params.get('standard') === 'msci') &&
+    ['overview', 'process', 'materiality'].includes(params.get('id')));
+if (msciRoute) {
+  import('./msci-reader.js?v=20261229-msci')
+    .then(({ renderReader }) => renderReader({ page: originalPage, params, href }))
+    .catch(() => errorState('未能载入 MSCI 评级方法，请刷新页面重试。'));
+  return;
+}
+
 const handlers={home:renderHome,standard:renderStandard,topic:renderTopic,module:renderModule,news:renderNews,article:renderArticle,updates:renderUpdates};
 renderChrome();
 (handlers[originalPage]||(()=>Promise.reject(new Error('页面类型无效'))))().then(attachReaderNavigation).catch(error=>errorState(error.message));
