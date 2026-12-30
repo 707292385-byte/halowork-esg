@@ -17,14 +17,23 @@ window.HaloCases = function({embedded, pageHref, reportPageHref, escapeHtml: esc
   const params = new URLSearchParams(location.hash.slice(1));
   const groups = ['',...new Set(cases.map(x=>x.pillar).filter(Boolean))];
 
+  const topics=['',...new Set(cases.map(x=>x.kind).filter(Boolean))];
+  const searchText=cases.map((x,i)=>[x.company,x.title,x.industry,x.kind,x.topic,x.short,x.pillar,x.text,x.hint,x.publisher,x.report,x.year,'案例'+itemNo(x,i)].join(' ').toLowerCase());
+
+  function matchingCases({group,topic,q}){
+    const words=(q||'').trim().toLowerCase().split(/\s+/).filter(Boolean);
+    return cases.filter((x,i)=>(!group||x.pillar===group)&&(!topic||x.kind===topic)&&words.every(w=>searchText[i].includes(w)));
+  }
+
   function directory(){
     el('directory').hidden=false;
     const tabs=el('case-tabs'), list=el('case-list'), terms=el('terms');
+    const choices=el('case-topics');
     const saved=history.state || Object.fromEntries(params);
     let group=groups.includes(saved.group)?saved.group:'';
+    let topic=cases.some(x=>x.kind===saved.topic&&(!group||x.pillar===group))?saved.topic||'':'';
     terms.value=saved.q || '';
     const results=cases.map((x,i)=>{
-      const text=[x.company,x.title,x.industry,x.kind,x.topic,x.short,x.pillar,x.text,x.hint,x.publisher,x.report,x.year,'案例'+itemNo(x,i)].join(' ').toLowerCase();
       const card=document.createElement('a');
       card.className='case-entry';
       card.href=caseUrl(itemNo(x,i));
@@ -32,30 +41,53 @@ window.HaloCases = function({embedded, pageHref, reportPageHref, escapeHtml: esc
       card.innerHTML=window.HaloBookArt(i%4)+'<div><h2>'+esc(x.title)+'</h2><small>'+
         esc([x.company,x.kind].join(' · '))+'</small><p>'+esc(x.text.split('\n')[0])+'</p></div>';
       list.append(card);
-      return {text, card, pillar:x.pillar};
+      return {x,card};
     });
     function filter(){
-      const words=terms.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-      for(const {card,text,pillar} of results){
-        card.hidden=!!(group && pillar!==group)||!words.every(w=>text.includes(w));
+      const matches=matchingCases({group,q:terms.value});
+      for(const {card,x} of results){
+        card.hidden=!matches.includes(x)||!!(topic && x.kind!==topic);
       }
       for(const b of tabs.children)b.setAttribute('aria-pressed',String(b.dataset.pillar===group));
+      for(const b of choices.children){
+        const key=b.dataset.topic;
+        b.setAttribute('aria-pressed',String(key===topic));
+        if(!key)continue;
+        b.hidden=!!group&&!cases.some(x=>x.pillar===group&&x.kind===key);
+        b.querySelector('span').textContent=matches.filter(x=>x.kind===key).length;
+      }
       el('no-match').hidden=results.some(r=>!r.card.hidden);
+    }
+    function update(){
+      filter();
+      const hash=new URLSearchParams();
+      if(group)hash.set('group',group);
+      if(topic)hash.set('topic',topic);
+      if(terms.value)hash.set('q',terms.value);
+      history.replaceState(null,'',location.pathname+location.search+(hash.size?'#'+hash:''));
     }
     for(const g of groups){
       const b=document.createElement('button');
       b.textContent=(g||'全部')+' '+cases.filter(x=>!g||x.pillar===g).length;
       b.dataset.pillar=g;
-      b.onclick=()=>{group=g;filter()};
+      b.onclick=()=>{group=g;topic='';update()};
       tabs.append(b);
     }
-    terms.addEventListener('input',filter);
+    for(const key of topics){
+      const b=document.createElement('button');
+      b.dataset.topic=key;
+      b.textContent=key||'全部议题';
+      if(key)b.append(document.createElement('span'));
+      b.onclick=()=>{topic=key;update()};
+      choices.append(b);
+    }
+    terms.addEventListener('input',update);
     filter();
     // Keep search text in the fragment, including in storage-isolated workbench frames.
     list.addEventListener('click',event=>{
       const card=event.target.closest('a');
       if(!card||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
-      const state={q:terms.value,group,entry:card.id,y:Math.round(window.scrollY)};
+      const state={q:terms.value,group,topic,entry:card.id,y:Math.round(window.scrollY)};
       history.replaceState(state,'');
       card.hash=new URLSearchParams(state).toString();
     });
@@ -128,9 +160,12 @@ window.HaloCases = function({embedded, pageHref, reportPageHref, escapeHtml: esc
     }
     html+='<section class="takeaway">'+heading('披露参考')+'<p>'+esc(x.hint)+'</p></section>';
     html+='<div class="original">'+pdf('查看原文 · PDF 第 '+x.page+(x.lastPage?'–'+x.lastPage:'')+' 页',x.page)+'</div>';
-    const adjacent=[current-1,current+1].map((i,j)=>{
-      const other=cases[i];
-      if(!other)return '';
+    const matches=prior?matchingCases(Object.fromEntries(new URLSearchParams(prior))):cases;
+    const position=matches.indexOf(x);
+    const adjacent=[position-1,position+1].map((offset,j)=>{
+      const other=matches[offset];
+      if(position<0||!other)return '';
+      const i=cases.indexOf(other);
       return '<a rel="'+(j?'next':'prev')+'" href="'+esc(caseUrl(itemNo(other,i))+(prior?'#'+prior:''))+'"><small>'+(j?'下一篇':'上一篇')+'</small><b>'+esc(other.company+' · '+other.title)+'</b></a>';
     });
     const story=el('story');
