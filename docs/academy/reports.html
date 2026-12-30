@@ -8,11 +8,9 @@
 <meta name="description" content="按企业、证券代码、行业和年度查询 A 股与港股 ESG 报告，阅读原文或导出报告清单。">
 <title>ESG 报告查询 · Halo ESG 社区</title>
 <link rel="icon" href="assets/halo-ring.svg">
-<link rel="stylesheet" href="assets/report-download.css?v=20261027-carousel-v1">
-<link rel="stylesheet" href="assets/reports.css?v=20261230-1">
+<link rel="stylesheet" href="assets/reports.css?v=20261230-tools1">
 <script src="assets/reports-data.js?v=20260928-01" defer></script>
-<script src="assets/reports.js?v=20261230-2" defer></script>
-<script src="assets/report-download.js?v=20261027-01" defer></script>
+<script src="assets/reports.js?v=20261230-tools1" defer></script>
 </head>
 <body>
 <svg width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden">
@@ -53,7 +51,6 @@
     <button id="help-button" class="icon" aria-label="使用说明" title="使用说明"><svg class="ic" aria-hidden="true"><use href="#help"/></svg></button>
     <span id="as-of"></span>
     <a id="standalone-link" href="reports.html" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#source"/></svg>独立打开</a>
-    <button id="tools-button" class="primary"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>批量下载工具</button>
   </div>
   <div id="load-state" role="status"><h2 id="load-title">正在载入报告</h2><progress id="load-progress"></progress><p id="load-message"></p><button id="retry-load" hidden>重新载入</button></div>
   <div id="report-layout" hidden>
@@ -114,16 +111,12 @@
   </div>
 </main>
 <footer class="wrap">报告原文版权归披露企业所有</footer>
-<dialog id="download-dialog" aria-labelledby="download-title">
-  <header><h2 id="download-title">批量下载工具</h2><button class="icon" aria-label="关闭" id="cancel-download" data-close><svg class="ic" aria-hidden="true"><use href="#close"/></svg></button></header>
-  <div data-report-download></div>
-</dialog>
 <dialog id="help-dialog" aria-labelledby="help-title">
   <header><h2 id="help-title">使用说明</h2><button class="icon" aria-label="关闭" id="close-help" data-close><svg class="ic" aria-hidden="true"><use href="#close"/></svg></button></header>
   <h3>查询报告</h3><p>输入企业简称、全称、历史名称、证券代码或报告名称。选择报告年度，也可以按发布日期筛选。年度按报告标题识别。</p>
   <h3>查找同行</h3><p>在申万或恒生行业中勾选一个或多个行业。切换到「企业」，点击企业名称查看该企业的报告。</p>
   <h3>阅读与下载</h3><p>点击标题阅读报告，点击下载图标打开原文后另存。报告大小标有「约」时为公告估算值。</p>
-  <h3>导出清单</h3><p>「导出清单」包含筛选出的全部报告及链接。勾选后可跨页导出所选报告。批量下载文件请使用「批量下载工具」。</p>
+  <h3>导出清单</h3><p>「导出清单」包含筛选出的全部报告及链接。勾选后可跨页导出所选报告。</p>
 </dialog>
 <dialog id="date-dialog" aria-labelledby="date-title">
   <header><h2 id="date-title">发布日期</h2><button class="icon" aria-label="关闭" id="close-date" data-close><svg class="ic" aria-hidden="true"><use href="#close"/></svg></button></header>

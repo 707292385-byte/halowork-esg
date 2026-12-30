@@ -155,10 +155,6 @@ dialog header .icon{background:var(--wash)}
 dialog h2{font-size:18px}
 dialog h3{margin:16px 0 4px;font-weight:600}
 dialog p{font-size:14px;line-height:1.72;color:var(--muted)}
-dialog .rd-help{color:var(--muted);font-size:13px}
-dialog [data-report-download] .rd-primary{background:var(--ink);color:white;border-radius:8px;padding:9px}
-dialog [data-report-download] summary{color:var(--ink)}
-dialog [data-report-download] label,dialog [data-report-download] select{color:var(--ink);border-color:var(--border)}
 .dates{display:flex;gap:12px}
 .dates label{flex:1;min-width:0;font-size:13px;color:var(--muted)}
 .dates input{display:block;color:var(--ink);margin-top:5px;width:100%;min-width:0}
@@ -301,7 +297,6 @@ dialog [data-report-download] label,dialog [data-report-download] select{color:v
   .primary{height:34px;font-size:12px;gap:5px;padding-inline:10px}
   .primary .ic{width:15px}
   #help-button{width:23px}
-  .embedded #tools-button .ic{display:none}
   .embedded #standalone-link{font-size:12px;margin-right:3px;flex:none}
   .embedded #standalone-link .ic{display:none}
   .filters .lookup{gap:7px;padding:0 9px}

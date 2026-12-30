@@ -61,7 +61,6 @@ for (const dialog of document.querySelectorAll('dialog')) {
     if (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom) dialog.close();
   });
 }
-$('tools-button').onclick = () => $('download-dialog').showModal();
 $('help-button').onclick = () => $('help-dialog').showModal();
 
 function initialize(data) {

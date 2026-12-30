@@ -1,13 +1,14 @@
 'use strict';
 // Shared homepage for the standalone site and HaloWork's embedded community.
-window.HaloCommunityHome = function({embedded, standards, projectTools, pageHref, reportPageHref, escapeHtml: esc, cardPublisher, readNews}) {
+window.HaloCommunityHome = function({embedded, standards, pageHref, reportPageHref, escapeHtml: esc, cardPublisher, readNews}) {
   const el = id => document.getElementById(id);
   const icon = id => '<svg class="ic" aria-hidden="true"><use href="#'+id+'"/></svg>';
   const entryControl = (id, style, html, title) => {
     const index=Number(id.slice(2));
     const activity=id.startsWith('5-') && groups[5][index];
-    if (id.startsWith('4-') || activity?.page) {
-      const url=activity ? pageHref(activity.page) : pageHref('cases.html',{id:groups[4][index].number || index+1});
+    const toolUrl=id.startsWith('2-') && groups[2][index].url;
+    if (toolUrl || id.startsWith('4-') || activity?.page) {
+      const url=toolUrl || (activity ? pageHref(activity.page) : pageHref('cases.html',{id:groups[4][index].number || index+1}));
       return '<a href="'+esc(url)+'" class="'+style+'" data-item="'+esc(id)+'" title="'+esc(title)+'">'+html+'</a>';
     }
     return '<button class="'+style+'" data-item="'+esc(id)+'" title="'+esc(title)+'">'+html+'</button>';
@@ -30,7 +31,17 @@ window.HaloCommunityHome = function({embedded, standards, projectTools, pageHref
     prompt:'写提示词，如何说清目标、材料和要求？', 'feishu-setup':'连接飞书，让智能体帮你创建应用',
     codex:'用 Codex 处理项目文件与代码', ima:'用腾讯 ima 整理个人知识库', context:'上下文如何影响 AI 的回答？'
   };
-  const tools = {reports:['报告下载',0],materiality:['重要性评估',2],todo:['待办清单',3],research:['企业调研',4]};
+  const msci=pageHref('standard.html',{id:'msci'});
+  const tools = [
+    {key:'reports',prefix:'ESG ',label:'报告查询',url:reportPageHref(),
+      kind:'按企业、行业和年度查找报告原文',keywords:'证券代码 A 股 港股 可持续发展报告'},
+    {key:'industry',prefix:'MSCI ',label:'行业权重',url:msci+'#industry',
+      kind:'查看行业平均权重，对比两个行业',keywords:'行业查询 GICS'},
+    {key:'topics',prefix:'MSCI ',label:'议题查询',url:msci+'#topics',
+      kind:'按环境、社会、治理查看关键议题与评估内容',keywords:'议题评估 评级指标'},
+    {key:'materiality',prefix:'双重',label:'重要性评估',url:pageHref('materiality.html'),
+      kind:'识别议题、收集问卷并生成重要性矩阵',keywords:'影响重要性 财务重要性'}
+  ].map(x=>({...x,title:x.prefix+x.label,keywords:x.prefix.trim()+x.label+' '+x.keywords}));
   const topics = [['方法与知识','全部知识'],['资讯与动态','全部资讯'],['方法与工具','全部工具'],
     ['AI 入门与实践','全部文章'],['优秀案例','全部案例'],['交流活动','全部活动']];
   const showcase = window.HaloShowcase || {cases:[],events:[]};
@@ -41,7 +52,7 @@ window.HaloCommunityHome = function({embedded, standards, projectTools, pageHref
   const groups = [
     standards.map(x=>({...x,kind:x.type,text:x.summary||x.detail,keywords:names[x.id]?.join(' '),url:pageHref('standard.html',{id:x.id})})),
     [],
-    projectTools.map(x=>({...x,kind:x.status,keywords:tools[x.key]?.[0],text:x.description})),
+    tools,
     articles.filter(x=>x.id).sort((a,b)=>priority(a)-priority(b))
       .map(x=>({title:x.title,id:x.id,kind:x.kind,text:x.summary,keywords:aiTitles[x.id],url:pageHref('ai.html',{id:x.id})})),
     showcase.cases.map(x=>({...x,keywords:['优秀披露案例库',x.publisher,orgAliases[x.publisher],x.pillar,x.topic,x.short,x.number&&('案例'+x.number)].join(' ')})),
@@ -108,10 +119,9 @@ window.HaloCommunityHome = function({embedded, standards, projectTools, pageHref
   }
   function featured(){
     covers(0);
-    el('toolset').innerHTML=Object.entries(tools).map(([key,[name,picture]])=>{
-      const i=groups[2].findIndex(x=>x.key===key);
-      return i<0?'':entryControl('2-'+i,'',tool(picture)+'<span>'+esc(name)+'</span>',groups[2][i].title);
-    }).join('');
+    el('toolset').innerHTML=tools.map((x,i)=>entryControl('2-'+i,'tool',
+      tool(x.key)+'<span><span class="tool-prefix">'+esc(x.prefix)+'</span>'+esc(x.label)+'</span>',x.title)
+    ).join('');
     el('lessons').innerHTML=groups[3].slice(0,3).map((x,i)=>entryControl('3-'+i,'lesson',
       '<span>'+esc(aiTitles[x.id]||x.title)+'</span>'+icon('chev'),x.title)).join('');
     function entry(id,art,title,meta,status){
@@ -141,13 +151,6 @@ window.HaloCommunityHome = function({embedded, standards, projectTools, pageHref
     return entryControl(g+'-'+i,'result','<span><small>'+esc(metadata(g,x))+'</small><b>'+esc(x.title)+'</b></span>'+icon('chev'),x.title);
   }
   function actions(g,x){
-    if(g===2){
-      const url=x.key==='reports'?reportPageHref():x.tool&&pageHref(x.tool);
-      return link(url,x.key==='reports'?'查询与下载报告':'打开评估工具')+
-        (x.key==='reports'?'<button data-open-report-download>下载便携版</button>':'')+
-        link(x.help,'访问 HaloWork')+link(x.download,'下载安装')+link(x.skillDownload,'获取技能')+
-        link(x.repo,'查看项目')+link(x.guide,'部署指南')+link(x.skill,'查看调研技能');
-    }
     return link(x.url,['阅读方法详情','查看原文','','阅读全文','','查看主办方回顾'][g]);
   }
   function details(g,i){
@@ -155,7 +158,6 @@ window.HaloCommunityHome = function({embedded, standards, projectTools, pageHref
     let meta=metadata(g,x),extra='';
     if(g===5)meta=x.kind+' · '+dateLabel(x)+' · '+x.city;
     if(x.host||x.source)extra+='<div class="by">'+(x.host?'主办方　':'')+esc(x.host||x.source)+'</div>';
-    if(x.features)extra+='<ul>'+x.features.map(line=>'<li>'+esc(line)+'</li>').join('')+'</ul>';
     el('title').textContent=topics[g][0];
     const body='<p>'+esc(x.text)+'</p>';
     list.innerHTML='<article><small>'+esc(meta)+'</small><h3>'+esc(x.title)+'</h3>'+body+extra+'</article>';
@@ -276,7 +278,7 @@ window.HaloCommunityHome = function({embedded, standards, projectTools, pageHref
     }
   });
   document.body.classList.toggle('embedded-home', embedded);
-  el('co-reports').href=reportPageHref();
+  el('co-reports').href=tools.find(x=>x.key==='reports').url;
   document.querySelector('.author').href=pageHref('profile.html');
   document.querySelector('[data-profile]').href=pageHref('profile.html');
   featured();
@@ -298,15 +300,14 @@ window.HaloCommunityHome = function({embedded, standards, projectTools, pageHref
    }
    return '<svg class="print" aria-hidden="true" viewBox="0 0 174 124" preserveAspectRatio="xMaxYMax meet"><defs><linearGradient id="ink'+j+'" x1="0" y1="1" x2=".92" y2=".15"><stop stop-color="'+palette[1]+'" stop-opacity=".16"/><stop offset=".46" stop-color="'+palette[0]+'" stop-opacity=".90"/><stop offset="1" stop-color="'+palette[1]+'"/></linearGradient></defs><g stroke="url(#ink'+j+')" fill="none" stroke-width="'+(j===2?'1.08':'1.21')+'">'+lines+'</g></svg>'
   }
-  function tool(i){
-   const paint=[['#71b4ff','#326bdf'],[],['#45d3bd','#02947d'],['#a797fb','#7550d7'],['#ffbd69','#ee7820']][i];
-   const symbol=[
-    '<path fill="url(#tool0)" d="M14 5h17l11 11v25a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6V11a6 6 0 0 1 6-6"/><path d="M31 5v8a3 3 0 0 0 3 3h8" fill="#fff" opacity=".65"/><path d="M25 20v14m-6-6 6 6 6-6m-13 11h14" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>','',
-    '<rect x="5" y="6" width="40" height="40" rx="11" fill="url(#tool2)"/><path d="M18 14v24m-6-8h26" fill="none" stroke="white" stroke-width="2" opacity=".85"/><circle cx="29.5" cy="20.5" r="5.5" fill="white"/><circle cx="24.5" cy="35" r="2.8" fill="white" opacity=".66"/><circle cx="13.5" cy="24" r="2.4" fill="white" opacity=".72"/>',
-    '<rect x="8" y="4" width="34" height="43" rx="9" fill="url(#tool3)"/><rect x="17" y="3" width="16" height="7" rx="3.5" fill="#ded6ff"/><path d="m16 24 6 6 12-13m-17 19h16" stroke="white" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.2" fill="none"/>',
-    '<path d="M4 16a6 6 0 0 1 6-6h9l5 5h16q6 0 6 6v16q0 6-6 6H10q-6 0-6-6Z" fill="#f7a435"/><rect x="9" y="17" width="32" height="19" rx="3" fill="#fff2d7"/><rect x="3" y="20" width="44" height="24" rx="6" fill="url(#tool4)"/><circle cx="23" cy="30" r="5.4" fill="none" stroke="white" stroke-width="2.8"/><path d="m27 34 5 5" stroke="white" stroke-width="3" stroke-linecap="round"/>'
-   ][i]
-   return '<svg class="toolart" aria-hidden="true" viewBox="0 0 50 50"><defs><linearGradient id="tool'+i+'" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="'+paint[0]+'"/><stop offset="1" stop-color="'+paint[1]+'"/></linearGradient></defs>'+symbol+'</svg>'
+  function tool(key){
+    const [light,dark,shape]={
+      reports:['#71b4ff','#326bdf','<path fill="url(#tool-reports)" d="M14 5h17l11 11v25a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6V11a6 6 0 0 1 6-6"/><path d="M31 5v8a3 3 0 0 0 3 3h8" fill="#fff" opacity=".65"/><g stroke="#fff" stroke-width="3" fill="none"><circle cx="23" cy="27" r="7.5"/><path d="m29 33 6 6" stroke-linecap="round"/></g>'],
+      industry:['#a797fb','#7550d7','<path d="M23 6a20 20 0 1 0 21 21H23Z" fill="url(#tool-industry)"/><path d="M26 4a20 20 0 0 1 20 20H26Z" fill="#bcb0ff"/><path d="M23 27 9.8 40a20 20 0 0 0 34.2-13Z" fill="#5335c1" opacity=".42"/>'],
+      topics:['#ffbd69','#ee7820','<path d="M4 16a6 6 0 0 1 6-6h9l5 5h16q6 0 6 6v16q0 6-6 6H10q-6 0-6-6Z" fill="#f7a435"/><rect x="9" y="17" width="32" height="19" rx="3" fill="#fff2d7"/><rect x="3" y="20" width="44" height="24" rx="6" fill="url(#tool-topics)"/><path d="M15 28h20m-20 7h13" stroke="#fff" stroke-width="3" stroke-linecap="round"/>'],
+      materiality:['#45d3bd','#02947d','<rect x="5" y="6" width="40" height="40" rx="11" fill="url(#tool-materiality)"/><path d="M18 14v24m-6-8h26" fill="none" stroke="white" stroke-width="2" opacity=".85"/><circle cx="29.5" cy="20.5" r="5.5" fill="white"/><circle cx="24.5" cy="35" r="2.8" fill="white" opacity=".66"/><circle cx="13.5" cy="24" r="2.4" fill="white" opacity=".72"/>']
+    }[key];
+    return '<svg class="toolart" aria-hidden="true" viewBox="0 0 50 50"><defs><linearGradient id="tool-'+key+'" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="'+light+'"/><stop offset="1" stop-color="'+dark+'"/></linearGradient></defs>'+shape+'</svg>';
   }
   function skyline(shenzhen){
    const bg=shenzhen?'#e2f5f0':'#e5ecff',mid=shenzhen?'#7fc9b5':'#93b4ec',dark=shenzhen?'#288877':'#4a70bf';

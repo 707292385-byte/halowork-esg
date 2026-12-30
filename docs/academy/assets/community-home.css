@@ -69,8 +69,13 @@ h2{font-size:21px;color:#08090b;line-height:1.36;font-weight:600;letter-spacing:
 .headline,.lesson span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:450;line-height:1.5}
 .row time{margin-left:auto;font-variant-numeric:tabular-nums}
 .side{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--panel-gap)}
-#toolset{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:clamp(15px,2.4vh,25px);margin-inline:-8px}
-#toolset button{min-width:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;border-radius:10px;font-size:13px;font-weight:450}
+#toolset{container-type:inline-size;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:clamp(15px,2.4vh,25px);margin-inline:-8px}
+#toolset a{min-width:0;text-align:center;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;border-radius:10px;font-size:13px;font-weight:450}
+#toolset a span{white-space:nowrap}
+@container (max-width:389px){
+ #toolset a span{line-height:1.35}
+ #toolset .tool-prefix{display:block}
+}
 .toolart{width:clamp(39px,5.1vh,49px);height:auto;display:block}
 .articles{display:flex;flex-direction:column}
 #lessons{margin-top:10px;display:grid;grid-template-rows:repeat(5,minmax(38px,1fr));flex:1}
@@ -81,7 +86,7 @@ footer div{gap:24px}
 footer>span{font-weight:500}
 @media (hover:hover){
  .cover:hover .print{transform:translate(-3px,-3px) scale(1.095)}
- .row:hover .headline,.more:hover,.modes button:hover,.lesson:hover,.lesson:hover .ic,.result:hover b,nav a:hover,footer a:hover,#toolset button:hover,.menu a:hover{color:var(--accent)}
+ .row:hover .headline,.more:hover,.modes button:hover,.lesson:hover,.lesson:hover .ic,.result:hover b,nav a:hover,footer a:hover,#toolset a:hover,.menu a:hover{color:var(--accent)}
  .search:hover,.inner button:hover{background:#edf0f3}
  .result:hover{background:#f7f9fa}
 }
@@ -127,7 +132,7 @@ article p{font-size:15px;line-height:1.9;color:#414650;white-space:pre-line;over
  #home .section-head{gap:12px}
  .cover{padding-inline:14px}
  .cover span{max-width:75%;font-size:12.5px}
- .kind,.row time,.modes,.more,#toolset button{font-size:12px}
+ .kind,.row time,.modes,.more,#toolset a{font-size:12px}
  .section-head{gap:16px}
  h2{font-size:19px}
  .search{width:36px;padding:0;justify-content:center}
@@ -170,7 +175,7 @@ article p{font-size:15px;line-height:1.9;color:#414650;white-space:pre-line;over
  .row:nth-child(n+4){display:none}
  .row time{font-size:12px}
  #toolset{margin-top:8px;margin-inline:-7px}
- #toolset button{gap:4px}
+ #toolset a{gap:4px}
  .toolart{width:38px}
  #lessons{margin-top:3px;grid-template-rows:repeat(3,var(--row))}
  .lesson:nth-child(n+4){display:none}
@@ -256,7 +261,7 @@ article p+p{margin-top:10px}
  #events .entry:only-child .summary{gap:7px}
  #events .entry:only-child b{font-size:15px;font-weight:550}
  #toolset{margin-top:clamp(6px,1.15svh,14px)}
- #toolset button{gap:clamp(4px,.7svh,8px)}
+ #toolset a{gap:clamp(4px,.7svh,8px)}
  #lessons{margin-top:clamp(2px,.55svh,8px);grid-template-rows:repeat(3,minmax(31px,1fr))}
  footer{margin-top:clamp(17px,2.85svh,38px);padding-block:14px}
 }
@@ -335,7 +340,7 @@ main h2{font-size:18px;letter-spacing:0;font-weight:600}
 .kind,.row time,.more,.modes,.entry small,article small,.by,.result small{font-size:12px}
 .row,.lesson,.entry b,.result b,article p,article h4{font-size:14px}
 .entry b{font-weight:500}
-#toolset button{font-size:12.5px}
+#toolset a{font-size:12.5px}
 #panel .inner h2,#body>h3{font-size:16px}
 #panel article h3{font-size:18px;line-height:1.45}
 .result b{line-height:1.55}
@@ -343,14 +348,14 @@ main h2{font-size:18px;letter-spacing:0;font-weight:600}
 @media(min-width:761px) and (max-width:920px){
  .entry b{font-size:13.5px}
  .entry small{font-size:12px}
- #toolset button{font-size:12px}
+ #toolset a{font-size:12px}
 }
 @media(max-width:760px){
  .brand{font-size:19px}
  main h2{font-size:17px}
  .cover strong,.cover.c3 strong{font-size:16px}
  .cover span,.cover.c1 span{font-size:12px}
- .kind,.row time,.more,.modes,.entry small,#toolset button{font-size:12px}
+ .kind,.row time,.more,.modes,.entry small,#toolset a{font-size:12px}
 }
 @media(max-width:450px){
  #examples .entry b{font-size:13px}

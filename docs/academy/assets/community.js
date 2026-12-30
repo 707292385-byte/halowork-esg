@@ -51,7 +51,7 @@
     if (embedded) url.searchParams.set('embed', '1');
     return academyPath + url.pathname.split('/').pop() + url.search;
   }
-  const publicReportsUrl = 'https://707292385-byte.github.io/aiesg-workbench-downloads/academy/reports.html';
+  const publicReportsUrl = 'https://esg.haloworkai.com/academy/reports.html';
   function reportPageHref(values = {}) {
     const localPreview = location.protocol === 'file:';
     const url = new URL(localPreview ? publicReportsUrl : 'reports.html', location.href);
@@ -81,49 +81,6 @@
     { name: '抖音', image: 'assets/community/qr-douyin-source.jpg', crop: 'douyin' },
     { name: '微信号', image: 'assets/community/qr-wechat-source.jpg', crop: 'wechat' }
   ];
-  const projectTools = [
-    {key:'reports', title:'ESG 报告批量下载', status:'便携版', description:'按企业、行业和年度筛选上市公司报告，在线查看原文，或将选中的报告批量保存到电脑。', features:['按企业与行业筛选','批量下载与断点继续'], tool:'reports.html'},
-    {
-      key: 'workbench',
-      title: 'HaloWork 工作台',
-      label: 'PROJECT 01',
-      status: '可下载体验',
-      description: '面向 ESG 咨询与企业实践的本地工作平台，把项目、任务、客户、知识和 AI 工具放进同一套工作流程。',
-      features: ['项目与任务协同', '客户与项目资料', '知识学堂与报告查询', '可扩展的 AI Skill'],
-      help: 'https://707292385-byte.github.io/aiesg-workbench-downloads/',
-      download: 'https://github.com/707292385-byte/aiesg-workbench-downloads/releases'
-    },
-    {
-      key: 'materiality',
-      title: '双重重要性评估',
-      label: 'PROJECT 02',
-      status: '在线可用',
-      description: '从议题识别、问卷收集到双维评分和动态矩阵，形成可调整、可导出的双重重要性评估底稿。',
-      features: ['行业与标准议题库', '问卷包与答卷回导', '双阈值与动态矩阵'],
-      tool: 'materiality.html',
-      skillDownload: 'https://github.com/707292385-byte/double-materiality-assessment'
-    },
-    {
-      key: 'todo',
-      title: '待办清单',
-      label: 'TOOL 03',
-      status: '可自行部署',
-      description: '个人待办应用：中文一句话录入自动解析日期时间，桌面端是可增删组件的看板，手机端是随时记录的标签页。每人一套独立部署，数据不共享。',
-      features: ['一句话录入自动解析时间', '桌面组件看板', '手机标签页', '一人一实例数据隔离'],
-      repo: 'https://github.com/707292385-byte/personal-todo-app',
-      guide: 'https://github.com/707292385-byte/personal-todo-app#readme-ov-file'
-    },
-    {
-      key: 'research',
-      title: '公司 ESG 调研 Skill',
-      label: 'SKILL 04',
-      status: 'Skill 可安装',
-      description: '对智能体说「帮我整理某公司的 ESG 资料」，自动采集报告披露、各家机构评级与同业对比、治理制度、新闻奖项和负面舆情，生成逐条可溯源的调研报告。',
-      features: ['正文上标溯源，点击回到原文', '多机构评级与同业排名对照', '近三年 ESG 报告 PDF 一并下载'],
-      skill: 'https://github.com/707292385-byte/esg-company-research'
-    }
-  ];
-
   const escapeHtml = value => String(value == null ? '' : value).replace(/[&<>"']/g, char => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   })[char]);
@@ -700,7 +657,7 @@
     if (home) {
       mountActions();
       window.HaloCommunityHome({
-        embedded, standards, projectTools, pageHref, reportPageHref, escapeHtml, cardPublisher,
+        embedded, standards, pageHref, reportPageHref, escapeHtml, cardPublisher,
         async readNews() {
           const data = await loadPublicData(true);
           return {observations: publicObservations(data), insights: publicInsights(data)};

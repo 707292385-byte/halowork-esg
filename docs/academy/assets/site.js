@@ -207,7 +207,9 @@ const msciRoute =
   (originalPage === 'module' && (!params.has('standard') || params.get('standard') === 'msci') &&
     ['overview', 'process', 'materiality'].includes(params.get('id')));
 if (msciRoute) {
-  import('./msci-reader.js?v=20261229-msci')
+  // The embedded community has an opaque origin. Resolve the module before importing it.
+  const readerUrl = new URL('./msci-reader.js?v=20261229-msci', document.currentScript.src);
+  import(readerUrl.href)
     .then(({ renderReader }) => renderReader({ page: originalPage, params, href }))
     .catch(() => errorState('未能载入 MSCI 评级方法，请刷新页面重试。'));
   return;
