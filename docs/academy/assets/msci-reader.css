@@ -2,6 +2,7 @@
   box-sizing: border-box;
 }
 html {
+  scrollbar-gutter: stable;
   color-scheme: light;
   --line: #e7eaee;
   --ink: #101114;
@@ -120,6 +121,8 @@ nav {
 }
 button[aria-pressed='true'] {
   color: var(--ink);
+}
+button[aria-pressed='true']:not(.tabs button) {
   font-weight: 650;
 }
 .tabs button[aria-pressed='true']:after {

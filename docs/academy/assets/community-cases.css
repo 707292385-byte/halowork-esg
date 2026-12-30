@@ -1,5 +1,5 @@
 .symbols{position:absolute}
-#cases-page{--case-width:1050px;--muted:#686e78;--reading:#24272c}
+#cases-page{overflow-y:scroll;--case-width:1050px;--muted:#686e78;--reading:#24272c}
 #cases-page main{max-width:var(--case-width);padding-bottom:84px}
 #cases-page .trail{display:flex;align-items:center;gap:14px;font-size:13px;color:var(--muted);margin:24px 0 30px}
 .trail a,.pdf{display:inline-flex;align-items:center;gap:6px}
@@ -13,10 +13,10 @@
 #case-tabs{gap:25px;border-bottom:1px solid var(--hair)}
 #case-tabs button{height:40px;font-size:13px;font-variant-numeric:tabular-nums}
 #case-topics{display:flex;gap:4px 8px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--hair)}
-#case-topics button{display:inline-flex;align-items:baseline;gap:6px;padding:0 9px;line-height:30px;border-radius:7px;font-size:13px;color:#464c54}
+#case-topics button{font-weight:500;display:inline-flex;align-items:baseline;gap:6px;padding:0 9px;line-height:30px;border-radius:7px;font-size:13px;color:#464c54}
 #case-topics span{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
 #case-topics button:hover{background:#f5f6f7}
-#case-topics button[aria-pressed=true]{background:#e7f5f1;color:var(--accent);font-weight:600}
+#case-topics button[aria-pressed=true]{background:#e7f5f1;color:var(--accent)}
 #case-topics button[aria-pressed=true] span{color:inherit}
 #case-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px}
 .case-entry{display:flex;gap:16px;border-bottom:1px solid var(--hair);align-items:flex-start;padding:22px 0}

@@ -1,5 +1,5 @@
 *{box-sizing:border-box}
-:root{--ink:#101114;--mute:#6b7079;--hair:#e9ebee;--accent:#006e65;--edge:clamp(26px,4.2vw,72px);--topbar:clamp(60px,8vh,76px);--pad:clamp(24px,3.6vh,38px);--coverh:clamp(112px,15.7vh,152px);--gap:clamp(30px,4.55vh,54px);--row:clamp(46px,calc((100svh - var(--topbar) - var(--pad) - var(--coverh) - var(--gap) - 206px) / 7),72px)}
+:root{scrollbar-gutter:stable;--ink:#101114;--mute:#6b7079;--hair:#e9ebee;--accent:#006e65;--edge:clamp(26px,4.2vw,72px);--topbar:clamp(60px,8vh,76px);--pad:clamp(24px,3.6vh,38px);--coverh:clamp(112px,15.7vh,152px);--gap:clamp(30px,4.55vh,54px);--row:clamp(46px,calc((100svh - var(--topbar) - var(--pad) - var(--coverh) - var(--gap) - 206px) / 7),72px)}
 body{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;line-height:1.5;font-size:14px;color:var(--ink);margin:0;background:white;-webkit-font-smoothing:antialiased}
 button,input{font:inherit;color:inherit;padding:0;margin:0;background:none;border:0}
 button,a{color:inherit;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
@@ -44,8 +44,8 @@ kbd{margin-left:auto;display:grid;place-items:center;font:13px system-ui;border-
 .section-head{gap:24px;height:32px}
 h2{font-size:21px;color:#08090b;line-height:1.36;font-weight:600;letter-spacing:-.02em;white-space:nowrap}
 .modes{gap:18px;font-size:13px}
-.modes button{height:32px;position:relative;color:var(--mute);transition:color .15s;white-space:nowrap}
-.modes button[aria-pressed=true]{color:var(--ink);font-weight:600}
+.modes button{font-weight:500;height:32px;position:relative;color:var(--mute);transition:color .15s;white-space:nowrap}
+.modes button[aria-pressed=true]{color:var(--ink)}
 .modes button[aria-pressed=true]:after{content:"";position:absolute;bottom:0;height:2px;width:18px;background:#14a998;left:calc(50% - 9px);border-radius:4px}
 .more{margin-left:auto;font-size:13px;gap:4px;color:var(--mute);min-height:32px;white-space:nowrap}
 .more .ic,.lesson .ic,.result .ic{width:14px;height:14px;stroke-width:1.65}
