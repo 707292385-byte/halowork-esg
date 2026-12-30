@@ -10,7 +10,8 @@ if (location.protocol==='file:') {
 
 const $ = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);
-const embedded = params.get('embed') === '1';
+// The homepage link is clickable before its scripts attach the embed parameter.
+const embedded = params.get('embed') === '1' || window.parent !== window;
 const standalone = new URL(location.href);
 standalone.searchParams.delete('embed');
 $('standalone-link').href = standalone.href;
@@ -125,6 +126,7 @@ function initialize(data) {
   function syncUrl() {
     const url = new URL(location.href);
     const set = (key,value) => value ? url.searchParams.set(key,value) : url.searchParams.delete(key);
+    if (embedded) set('embed','1');
     for (const [id,key] of Object.entries(fields)) set(key,$(id).value);
     set('from',from);
     set('to',to);
