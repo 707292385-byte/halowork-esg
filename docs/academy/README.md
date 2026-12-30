@@ -8,6 +8,8 @@
 
 ## Halo ESG 社区首页
 
+首页卡片、标题及搜索结果直接打开正文或工具。方法与知识、资讯与动态、方法与工具、AI 入门与实践的完整列表分别位于 `index.html`、`observations.html`、`tools.html`、`ai.html`。四页共用 `assets/community-catalog.js` 和同名样式，首页与目录的工具和资讯链接由 `assets/community-links.js` 生成。研究洞察直接打开来源，旧的 `insights.html` 入口保留研究洞察筛选。AI 文章可从正文进入所属系列。仅一场站内活动时直达活动页，多场活动可从 `events.html` 浏览。
+
 「方法与工具」、全部工具与社区搜索共用四个入口。ESG 报告查询与顶部导航共用报告库，双重重要性评估进入评估页。MSCI 行业权重和议题查询分别定位到方法论的 `#industry`、`#topics`，保留章节导航。工作台内链接的 `embed=1` 位于章节锚点前。
 
 [社区首页](https://esg.haloworkai.com/)直接使用根域名。两种发布脚本从 `community.html` 生成站点首页和兼容旧地址的页面。旧链接保留参数和栏目锚点，知识学堂与各详情页继续使用 `/academy/` 路径。

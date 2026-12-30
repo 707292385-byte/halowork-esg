@@ -9,13 +9,14 @@
   <title>Halo ESG 社区 · Xiao〇</title>
   <link rel="icon" href="/academy/assets/halo-ring.svg">
   <link rel="stylesheet" href="/academy/assets/community-account.css?v=20261027-account-v1">
-  <link rel="stylesheet" href="/academy/assets/community-home.css?v=20261230-tools1">
+  <link rel="stylesheet" href="/academy/assets/community-home.css?v=20261230-direct1">
 <link rel="stylesheet" href="/academy/assets/community-actions.css?v=20261225-actions">
   <script src="/academy/assets/community-account.js?v=20261027-account-v1" defer></script>
   <script src="/academy/assets/ai-practice-data.js?v=20261029-prompt-anon" defer></script>
   <script src="/academy/assets/community-showcase.js?v=20261228-meet1" defer></script>
-  <script src="/academy/assets/community-home.js?v=20261230-tools1" defer></script>
-  <script src="/academy/assets/community.js?v=20261230-tools1" defer></script>
+  <script src="/academy/assets/community-links.js?v=20261230-direct1" defer></script>
+  <script src="/academy/assets/community-home.js?v=20261230-direct1" defer></script>
+  <script src="/academy/assets/community.js?v=20261230-direct1" defer></script>
 </head>
 <body id="community-page">
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0">
@@ -46,29 +47,29 @@
 <section id="co-knowledge" class="library" aria-labelledby="kt">
 <div class="section-head"><h2 id="kt">方法与知识</h2>
 <div class="modes" role="group" aria-label="知识分类"><button aria-pressed="true" data-mode="0">评级方法</button><button aria-pressed="false" data-mode="1">披露规则</button></div>
-<button class="more" data-panel="0">全部知识<svg class="ic"><use href="#chev"/></svg></button></div>
+<a class="more" id="all-index" href="/academy/index.html" aria-label="查看全部方法与知识">查看全部<svg class="ic"><use href="#chev"/></svg></a></div>
 <div class="covers" id="covers"></div>
 </section>
 <div class="columns">
 <section id="co-news" class="news" aria-labelledby="nt">
 <div class="section-head"><h2 id="nt">资讯与动态</h2>
 <div class="modes" role="group" aria-label="资讯分类"><button aria-pressed="true" data-news="0">最新</button><button aria-pressed="false" data-news="1">研究洞察</button></div>
-<button class="more" data-panel="1">全部资讯<svg class="ic"><use href="#chev"/></svg></button></div>
+<a class="more" id="all-observations" href="/academy/observations.html" aria-label="查看全部资讯与动态">查看全部<svg class="ic"><use href="#chev"/></svg></a></div>
 <div id="headlines" aria-live="polite"><p class="load">正在读取资讯…</p></div>
 </section>
 <div class="side">
-<section id="co-projects" class="tools" aria-labelledby="tt"><div class="section-head"><h2 id="tt">方法与工具</h2><button class="more" data-panel="2">全部工具<svg class="ic"><use href="#chev"/></svg></button></div>
+<section id="co-projects" class="tools" aria-labelledby="tt"><div class="section-head"><h2 id="tt">方法与工具</h2><a class="more" id="all-tools" href="/academy/tools.html" aria-label="查看全部方法与工具">查看全部<svg class="ic"><use href="#chev"/></svg></a></div>
 <div id="toolset"></div></section>
-<section id="co-ai" class="articles" aria-labelledby="at"><div class="section-head"><h2 id="at">AI 入门与实践</h2><button class="more" data-panel="3">全部文章<svg class="ic"><use href="#chev"/></svg></button></div>
+<section id="co-ai" class="articles" aria-labelledby="at"><div class="section-head"><h2 id="at">AI 入门与实践</h2><a class="more" id="all-ai" href="/academy/ai.html" aria-label="查看全部AI 入门与实践">查看全部<svg class="ic"><use href="#chev"/></svg></a></div>
 <div id="lessons"></div>
 </section></div>
 </div>
 <div class="columns additions">
 <section id="co-cases" class="cases" aria-labelledby="ct">
-<div class="section-head"><h2 id="ct">优秀案例</h2><a class="more" id="all-cases" href="/academy/cases.html">全部案例<svg class="ic"><use href="#chev"/></svg></a></div>
+<div class="section-head"><h2 id="ct">优秀案例</h2><a class="more" id="all-cases" href="/academy/cases.html" aria-label="查看全部优秀案例">查看全部<svg class="ic"><use href="#chev"/></svg></a></div>
 <div id="examples"></div></section>
 <section id="co-events" class="events" aria-labelledby="et">
-<div class="section-head"><h2 id="et">交流活动</h2><button class="more" data-panel="5">全部活动<svg class="ic"><use href="#chev"/></svg></button></div>
+<div class="section-head"><h2 id="et">交流活动</h2><a class="more" id="all-events" href="/academy/events.html" aria-label="查看全部交流活动">查看全部<svg class="ic"><use href="#chev"/></svg></a></div>
 <div id="events"></div></section>
 </div>
 </main>
@@ -84,9 +85,9 @@
   </div>
   <small data-footer-status role="status"></small>
 </footer>
-<dialog aria-labelledby="title" id="panel"><div class="window"><header class="inner"><button aria-label="返回" id="back"><svg class="ic"><use href="#backIcon"/></svg></button><h2 id="title"></h2><button aria-label="关闭" id="close"><svg class="ic"><use href="#x"/></svg></button></header>
+<dialog aria-labelledby="title" id="panel"><div class="window"><header class="inner"><h2 id="title"></h2><button aria-label="关闭" id="close"><svg class="ic"><use href="#x"/></svg></button></header>
 <div id="query"><svg class="ic"><use href="#search"/></svg><input id="terms" type="search" autocomplete="off" aria-label="搜索社区内容" placeholder="搜索文章、案例、活动等社区内容"></div>
-<div id="body"></div><div id="foot"></div></div></dialog>
+<div id="body"></div></div></dialog>
 
 <dialog id="contact" aria-labelledby="contact-title">
   <header class="inner"><h2 id="contact-title">联系 Xiao〇</h2><button aria-label="关闭" data-close-contact><svg class="ic"><use href="#x"/></svg></button></header>

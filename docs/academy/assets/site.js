@@ -49,9 +49,10 @@ function toc(items){return `<aside class="toc-slot"><nav class="toc-dock"><butto
 function bindToc(){const dock=root.querySelector('.toc-dock'),toggle=root.querySelector('.toc-toggle');if(dock&&toggle)toggle.addEventListener('click',()=>{const open=dock.classList.toggle('is-open');toggle.setAttribute('aria-expanded',String(open));});const links=[...root.querySelectorAll('.toc-link')],targets=links.map(link=>document.querySelector(link.getAttribute('href'))).filter(Boolean);links.forEach(link=>link.addEventListener('click',()=>dock&&dock.classList.remove('is-open')));if('IntersectionObserver'in window&&targets.length){const observer=new IntersectionObserver(entries=>{const active=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top)[0];if(active)links.forEach(link=>link.classList.toggle('active',link.getAttribute('href')===`#${active.target.id}`));},{rootMargin:'-12% 0px -76% 0px'});targets.forEach(target=>observer.observe(target));}}
 
 function knowledgeCategory(id){if(id==='greenfinance')return 'assessment';if(id==='carbonpricing')return 'disclosure';return id==='msci'?'rating':id==='csa'?'assessment':id==='sbti'?'target':id==='ghg'?'accounting':id==='assurance'?'assurance':['ecovadis','guozheng','sustainalytics'].includes(id)?'rating':['tcfd','tnfd'].includes(id)?'disclosure':['cdp'].includes(id)?'assessment':['oecd','iso26000'].includes(id)?'guidance':['csddd','eubr','eudr'].includes(id)?'supply':'disclosure';}
-function methodCard(standard){const ready=standard.id==='msci',category=knowledgeCategory(standard.id),label={rating:'评级方法',disclosure:'披露规则',assessment:'可持续评估',target:'目标设定方法',accounting:'核算方法',assurance:'鉴证审核',guidance:'行为准则',supply:'供应链法规'}[category],accent=ready?'#176b4b':standard.accent;return `<article class="topic-card knowledge-card" data-knowledge-category="${category}" style="--accent:${esc(accent)};--tint:color-mix(in srgb,${esc(accent)} 9%,white)"><div class="card-head"><span class="topic-icon">${icon(ready?'layers':category==='assessment'?'chart':'file')}</span><span class="knowledge-card-label">${esc(label)}</span></div><h3>${esc(standard.title)}</h3><p>${esc(standard.description)}</p><div class="card-meta"><span>${standard.topics} 个主题节点</span><span>${esc(standard.issuer||'')}</span></div><div class="card-bottom"><span class="muted small">${ready?'总览 · 流程 · 行业权重 · 议题':'框架关系 · 主题目录 · 来源'}</span><a href="${href('standard.html',{id:standard.id})}">${ready?'查看知识体系':'查看知识目录'} ${icon('arrow')}</a></div></article>`;}
-function bindKnowledgeFilters(){const buttons=[...root.querySelectorAll('[data-knowledge-filter]')],cards=[...root.querySelectorAll('[data-knowledge-category]')],count=root.querySelector('[data-knowledge-count]');buttons.forEach(button=>button.addEventListener('click',()=>{const filter=button.dataset.knowledgeFilter;buttons.forEach(item=>{const active=item===button;item.classList.toggle('active',active);item.setAttribute('aria-pressed',String(active));});let visible=0;cards.forEach(card=>{card.hidden=filter!=='all'&&card.dataset.knowledgeCategory!==filter;if(!card.hidden)visible++;});if(count)count.textContent=`当前显示 ${visible} 套知识体系`;}));}
-async function renderHome(){const manifest=await json('data/manifest.json');renderChrome('methods','知识体系');root.innerHTML=`<div class="page knowledge-home"><section class="hero"><div><p class="kicker">AI × ESG KNOWLEDGE</p><h1>把复杂方法论，<br>拆成看得懂的知识关系。</h1><p>按知识类型找到方法框架、评价关系和披露要求，再进入具体主题。</p></div><div class="hero-visual" aria-hidden="true"><i class="orbit"></i><i class="orbit o2"></i><i class="orbit o3"></i><span class="visual-core">${icon('layers')}</span><i class="orb-dot"></i></div></section><section class="knowledge-library" aria-label="按知识类型浏览"><div class="knowledge-library-head"><strong>知识体系</strong><span data-knowledge-count>当前显示 ${manifest.standards.length} 套知识体系</span></div><div class="knowledge-filter-row" role="group" aria-label="知识分类">${[['all','全部'],['rating','评级方法'],['disclosure','披露规则'],['assessment','可持续评估'],['target','目标设定'],['accounting','核算方法'],['assurance','鉴证审核'],['guidance','行为准则'],['supply','供应链法规']].map(([key,label],index)=>`<button type="button" class="knowledge-filter${index===0?' active':''}" data-knowledge-filter="${key}" aria-pressed="${index===0}">${label}</button>`).join('')}</div><div class="grid knowledge-grid">${manifest.standards.map(methodCard).join('')}</div></section></div>`;bindKnowledgeFilters();}
+async function renderHome(){
+  const manifest=await json('data/manifest.json');
+  window.HaloCatalog.knowledge(root,manifest.standards,knowledgeCategory,href);
+}
 
 function darkHero(title,description,meta,eyebrow){return `<section class="topic-dark-hero"><span class="eyeline">${esc(eyebrow)}</span><h1>${esc(title)}</h1><p>${esc(description)}</p><div class="hero-facts">${meta.filter(Boolean).map(value=>`<span>${esc(value)}</span>`).join('')}</div></section>`;}
 function moduleCards(standard){if(!standard.modules?.length)return'';return `<section class="block" id="modules"><div class="block-title"><h2>核心方法论拆解</h2></div><div class="method-module-grid">${standard.modules.map((module,index)=>`<a class="method-module-card" href="${href('module.html',{standard:standard.id,id:module.id})}"><span>${String(index+1).padStart(2,'0')}</span><h3>${esc(module.title)}</h3><p>${esc(module.description)}</p><small>${esc(module.count||'')}　查看内容 →</small></a>`).join('')}</div></section>`;}
@@ -186,8 +187,7 @@ async function attachReaderNavigation(){
       else if(standardId==='msci')next=['方法论总览',href('module.html',{standard:'msci',id:'overview'})];
       else next=['返回方法论目录',href('standard.html',{id:standardId})];
     }
-  }else if(page==='home'){next=['MSCI 方法论',href('standard.html',{id:'msci'})];}
-  else if(page==='news'){parent=['知识学堂',href('index.html')];next=['一项更新应该怎么看',href('article.html',{id:'how-to-read-updates'})];}
+  }else if(page==='news'){parent=['知识学堂',href('index.html')];next=['一项更新应该怎么看',href('article.html',{id:'how-to-read-updates'})];}
   else if(page==='article'){parent=['资讯动态',href('news.html')];next=['版本与参考资料',href('updates.html')];}
   else if(page==='updates'){parent=['知识学堂',href('index.html')];next=['MSCI 方法论',href('standard.html',{id:'msci'})];}
   const back=parent?`<a href="${parent[1]}">← 返回${esc(parent[0])}</a>`:'';
@@ -215,7 +215,11 @@ if (msciRoute) {
   return;
 }
 
-const handlers={home:renderHome,standard:renderStandard,topic:renderTopic,module:renderModule,news:renderNews,article:renderArticle,updates:renderUpdates};
+if(originalPage==='home'){
+  renderHome().catch(()=>window.HaloCatalog.failed(root));
+  return;
+}
+const handlers={standard:renderStandard,topic:renderTopic,module:renderModule,news:renderNews,article:renderArticle,updates:renderUpdates};
 renderChrome();
 (handlers[originalPage]||(()=>Promise.reject(new Error('页面类型无效'))))().then(attachReaderNavigation).catch(error=>errorState(error.message));
 })();
