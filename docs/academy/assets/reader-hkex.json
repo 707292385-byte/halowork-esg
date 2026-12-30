@@ -1,0 +1,733 @@
+{
+  "topics": [
+    {
+      "id": "hkex-1-1",
+      "name": "守则的披露责任",
+      "section": "守则基础",
+      "lead": "ESG 报告与年报同时刊发。先区分 B、C 部分的责任，再按板块及财政年度判断 D 部分。",
+      "ref": "第 2、4、16 至 17 段",
+      "points": [
+        "B 部分：强制披露",
+        "C 部分：不遵守就解释",
+        "D 部分：分阶段适用"
+      ],
+      "kpis": [],
+      "quote": "Part B of this Code sets out the mandatory disclosure requirements that must be included in all issuers’ ESG reports.",
+      "details": [
+        "董事会声明、汇报原则的应用和汇报范围均需交代。",
+        "一般披露和关键绩效指标均受此约束，未披露时应说明理由。",
+        "范围 1 和 2 排放单列为强制。其余要求按年度、板块及指数身份判断。"
+      ]
+    },
+    {
+      "id": "hkex-1-2",
+      "name": "四项汇报原则",
+      "section": "守则基础",
+      "lead": "第 11 段规定四项汇报原则。第 14 段要求在报告中说明重要性、量化和一致性三项原则的应用，平衡仍适用于整份报告。",
+      "ref": "第 11、14 段",
+      "points": [
+        "重要性",
+        "量化",
+        "平衡",
+        "一致性"
+      ],
+      "kpis": [],
+      "quote": "The following Reporting Principles underpin the preparation of an ESG report, informing the content of the report and how information is presented.",
+      "details": [
+        "解释如何筛选重要议题。若已开展持份者参与，说明对象、过程及结果。",
+        "说明统计标准、方法、假设、计算工具及转换因素来源。",
+        "如实呈现正面和负面表现，避免只选取有利的数据和图表。",
+        "说明会影响跨期比较的方法、指标或范围变化。"
+      ]
+    },
+    {
+      "id": "hkex-1-3",
+      "name": "管治架构与汇报范围",
+      "section": "守则基础",
+      "lead": "董事会声明应说明监督方式、管理策略和检讨目标进度的过程。报告还要交代纳入哪些实体和业务。",
+      "ref": "第 13 至 15 段",
+      "points": [
+        "董事会如何监督",
+        "汇报原则如何应用",
+        "范围变化及其原因"
+      ],
+      "kpis": [],
+      "quote": "A narrative explaining the reporting boundaries of the ESG report and describing the process used to identify which entities or operations are included in the ESG report.",
+      "details": [
+        "声明需涵盖监督、评估和管理重要议题的方针，以及目标进度检视。",
+        "说明哪些议题进入报告、数据如何计算、前后期间如何比较。",
+        "交代哪些实体和业务纳入报告、如何选定，以及变更的范围和原因。"
+      ]
+    },
+    {
+      "id": "hkex-2-1",
+      "name": "编备报告的六个步骤",
+      "section": "报告编备",
+      "lead": "港交所编备指南把准备工作到报告成稿分为六步，发行人可以结合自身情况调整。",
+      "ref": "汇报指南",
+      "points": [
+        "成立工作组、了解要求",
+        "界定范围、评估重要性",
+        "设定目标、撰写报告"
+      ],
+      "kpis": [],
+      "quote": "Step 1 Board and ESG working group\nStep 2 Understanding the requirements of the Guide\nStep 3 Reporting boundary\nStep 4 Materiality assessment\nStep 5 Target setting\nStep 6 Writing the ESG report",
+      "details": [
+        "区分董事会的监督责任与工作组的编制分工。",
+        "列出所覆盖的实体、业务和主要持份者，据此识别重要议题。",
+        "为目标确定衡量方法，用报告期表现说明进度。"
+      ]
+    },
+    {
+      "id": "hkex-2-2",
+      "name": "重要性评估",
+      "section": "报告编备",
+      "lead": "先说明识别过程和筛选标准。若开展了持份者参与，交代主要持份者、参与过程和结果。",
+      "ref": "第 11、14 段",
+      "points": [
+        "议题如何进入候选范围",
+        "按什么标准确定优先次序",
+        "哪些意见影响了结果"
+      ],
+      "kpis": [],
+      "quote": "A description of, or an explanation on, the application of the following Reporting Principles in the preparation of the ESG report: Materiality: The ESG report should disclose: (i) the process to identify and the criteria for the selection of material ESG factors; (ii) if a stakeholder engagement is conducted, a description of significant stakeholders identified, and the process and results of the issuer’s stakeholder engagement.",
+      "details": [
+        "从业务活动、运营地区和持份者关切识别潜在议题。",
+        "说明选取重要议题的过程及所用准则。",
+        "已开展持份者参与的，交代所选对象、过程和结果。"
+      ]
+    },
+    {
+      "id": "hkex-2-3",
+      "name": "目标与进度",
+      "section": "报告编备",
+      "lead": "董事会如何检讨目标进度、目标和企业业务有什么关系，都应在声明中交代。",
+      "ref": "第 13 段及 C 部分",
+      "points": [
+        "排放和废弃物减量",
+        "能源与用水效益",
+        "为达到目标采取的步骤"
+      ],
+      "kpis": [],
+      "quote": "A statement from the board containing the following elements: (i) a disclosure of the board’s oversight of ESG issues; (ii) the board’s ESG management approach and strategy, including the process used to evaluate, prioritise and manage material ESG-related issues (including risks to the issuer’s businesses); and (iii) how the board reviews progress made against ESG-related goals and targets with an explanation of how they relate to the issuer’s businesses.",
+      "details": [
+        "分别说明排放目标和废弃物减量目标，交代达标行动。",
+        "区分能源使用效益目标和用水效益目标。",
+        "说明采取的步骤，并在董事会声明中交代如何检视相关进度。"
+      ]
+    },
+    {
+      "id": "hkex-5-1",
+      "name": "排放物与废弃物",
+      "section": "环境指标",
+      "lead": "区分废气、向水和土地排污及废弃物。温室气体排放按 D 部分处理，原 A1.2 已废止。",
+      "ref": "A1",
+      "points": [],
+      "kpis": [
+        [
+          "A1.1",
+          "排放种类及数据",
+          "The types of emissions and respective emissions data."
+        ],
+        [
+          "A1.3",
+          "有害废弃物总量（吨）及适用密度",
+          "Total hazardous waste produced (in tonnes) and, where appropriate, intensity (e.g. per unit of production volume, per facility)."
+        ],
+        [
+          "A1.4",
+          "无害废弃物总量（吨）及适用密度",
+          "Total non-hazardous waste produced (in tonnes) and, where appropriate, intensity (e.g. per unit of production volume, per facility)."
+        ],
+        [
+          "A1.5",
+          "排放目标与达成步骤",
+          "Description of emission target(s) set and steps taken to achieve them."
+        ],
+        [
+          "A1.6",
+          "废弃物处理、减量目标与步骤",
+          "Description of how hazardous and non-hazardous wastes are handled, and a description of reduction target(s) set and steps taken to achieve them."
+        ]
+      ],
+      "quote": "",
+      "aspects": {
+        "A1": {
+          "name": "排放物",
+          "policy": "说明废气排放、向水及土地排污、有害与无害废弃物的政策，以及对公司有重大影响的相关法律法规的遵守情况。",
+          "en": "Information on: (a) the policies; and (b) compliance with relevant laws and regulations that have a significant impact on the issuer relating to air emissions, discharges into water and land, and generation of hazardous and non-hazardous waste."
+        }
+      }
+    },
+    {
+      "id": "hkex-5-2",
+      "name": "资源使用",
+      "section": "环境指标",
+      "lead": "按能源类别和水资源分别报告用量、密度与效率措施，制成品还涉及包装材料。",
+      "ref": "A2",
+      "points": [],
+      "kpis": [
+        [
+          "A2.1",
+          "按类型列示直接及间接能源总耗量（千个千瓦时）及密度",
+          "Direct and/or indirect energy consumption by type (e.g. electricity, gas or oil) in total (kWh in ’000s) and intensity (e.g. per unit of production volume, per facility)."
+        ],
+        [
+          "A2.2",
+          "耗水量及密度",
+          "Water consumption in total and intensity (e.g. per unit of production volume, per facility)."
+        ],
+        [
+          "A2.3",
+          "能源效益目标与步骤",
+          "Description of energy use efficiency target(s) set and steps taken to achieve them."
+        ],
+        [
+          "A2.4",
+          "适用水源、用水效益目标与步骤",
+          "Description of whether there is any issue in sourcing water that is fit for purpose, water efficiency target(s) set and steps taken to achieve them."
+        ],
+        [
+          "A2.5",
+          "制成品包装材料总量（吨）及适用时每单位生产量",
+          "Total packaging material used for finished products (in tonnes) and, if applicable, with reference to per unit produced."
+        ]
+      ],
+      "quote": "",
+      "aspects": {
+        "A2": {
+          "name": "资源使用",
+          "policy": "说明如何有效使用能源、水及其他原材料。",
+          "en": "Policies on the efficient use of resources, including energy, water and other raw materials."
+        }
+      }
+    },
+    {
+      "id": "hkex-5-3",
+      "name": "环境及天然资源",
+      "section": "环境指标",
+      "lead": "说明业务活动对环境和天然资源的重大影响，以及企业管理这些影响的政策与行动。",
+      "ref": "A3",
+      "points": [],
+      "kpis": [
+        [
+          "A3.1",
+          "对环境和天然资源的重大影响及行动",
+          "Description of the significant impacts of activities on the environment and natural resources and the actions taken to manage them."
+        ]
+      ],
+      "quote": "",
+      "aspects": {
+        "A3": {
+          "name": "环境及天然资源",
+          "policy": "说明减少业务对环境及天然资源重大影响的政策。",
+          "en": "Policies on minimising the issuer’s significant impacts on the environment and natural resources."
+        }
+      }
+    },
+    {
+      "id": "hkex-6-1",
+      "name": "雇佣与劳工准则",
+      "section": "社会指标",
+      "lead": "雇员构成和流失率描述人员变化。防止童工和强制劳工还需交代检查与纠正措施。",
+      "ref": "B1、B4",
+      "points": [],
+      "kpis": [
+        [
+          "B1.1",
+          "按性别、雇佣类型、年龄和地区划分的雇员数",
+          "Total workforce by gender, employment type (for example, full- or part-time), age group and geographical region."
+        ],
+        [
+          "B1.2",
+          "按性别、年龄和地区划分的流失率",
+          "Employee turnover rate by gender, age group and geographical region."
+        ],
+        [
+          "B4.1",
+          "检讨雇佣惯例以避免童工和强制劳工",
+          "Description of measures to review employment practices to avoid child and forced labour."
+        ],
+        [
+          "B4.2",
+          "发现违规后的消除步骤",
+          "Description of steps taken to eliminate such practices when discovered."
+        ]
+      ],
+      "quote": "",
+      "aspects": {
+        "B1": {
+          "name": "雇佣",
+          "policy": "说明薪酬、招聘与晋升、解雇、工时、假期、平等机会、多元化、反歧视及福利政策，并说明重大相关法规的遵守情况。",
+          "en": "Information on: (a) the policies; and (b) compliance with relevant laws and regulations that have a significant impact on the issuer relating to compensation and dismissal, recruitment and promotion, working hours, rest periods, equal opportunity, diversity, anti-discrimination, and other benefits and welfare."
+        },
+        "B4": {
+          "name": "劳工准则",
+          "policy": "说明防止童工和强制劳工的政策及重大相关法规的遵守情况。",
+          "en": "Information on: (a) the policies; and (b) compliance with relevant laws and regulations that have a significant impact on the issuer relating to preventing child and forced labour."
+        }
+      }
+    },
+    {
+      "id": "hkex-6-2",
+      "name": "健康与安全",
+      "section": "社会指标",
+      "lead": "因工死亡数据按年列示，工伤损失日数和安全措施分别反映后果与预防工作。",
+      "ref": "B2",
+      "points": [],
+      "kpis": [
+        [
+          "B2.1",
+          "包括报告年度在内过去三年逐年的因工死亡人数及比率",
+          "Number and rate of work-related fatalities occurred in each of the past three years including the reporting year."
+        ],
+        [
+          "B2.2",
+          "因工伤损失的工作日数",
+          "Lost days due to work injury."
+        ],
+        [
+          "B2.3",
+          "安全措施、执行与监察",
+          "Description of occupational health and safety measures adopted, and how they are implemented and monitored."
+        ]
+      ],
+      "quote": "",
+      "aspects": {
+        "B2": {
+          "name": "健康与安全",
+          "policy": "说明提供安全工作环境和保障雇员免受职业危害的政策，以及重大相关法规的遵守情况。",
+          "en": "Information on: (a) the policies; and (b) compliance with relevant laws and regulations that have a significant impact on the issuer relating to providing a safe working environment and protecting employees from occupational hazards."
+        }
+      }
+    },
+    {
+      "id": "hkex-6-3",
+      "name": "发展及培训",
+      "section": "社会指标",
+      "lead": "受训比例说明覆盖面，平均时数说明培训投入。两者都要按性别及雇员类别拆分。",
+      "ref": "B3",
+      "points": [],
+      "kpis": [
+        [
+          "B3.1",
+          "按性别和雇员类别划分的受训比例",
+          "The percentage of employees trained by gender and employee category (e.g. senior management, middle management)."
+        ],
+        [
+          "B3.2",
+          "按性别和雇员类别划分的人均培训时数",
+          "The average training hours completed per employee by gender and employee category."
+        ]
+      ],
+      "quote": "",
+      "aspects": {
+        "B3": {
+          "name": "发展及培训",
+          "policy": "说明提升雇员履职知识和技能的政策，并描述培训活动。",
+          "en": "Policies on improving employees’ knowledge and skills for discharging duties at work. Description of training activities."
+        }
+      }
+    },
+    {
+      "id": "hkex-6-4",
+      "name": "供应链与产品责任",
+      "section": "社会指标",
+      "lead": "从供应商的选择与监督，到产品安全、客户投诉和数据保护，分别说明执行情况。",
+      "ref": "B5、B6",
+      "points": [],
+      "kpis": [
+        [
+          "B5.1",
+          "按地区划分的供应商数",
+          "Number of suppliers by geographical region."
+        ],
+        [
+          "B5.2",
+          "聘用惯例、覆盖数量及执行监察",
+          "Description of practices relating to engaging suppliers, number of suppliers where the practices are being implemented, and how they are implemented and monitored."
+        ],
+        [
+          "B5.3",
+          "识别和监察供应链环境及社会风险",
+          "Description of practices used to identify environmental and social risks along the supply chain, and how they are implemented and monitored."
+        ],
+        [
+          "B5.4",
+          "采购中推广环保产品与服务的措施",
+          "Description of practices used to promote environmentally preferable products and services when selecting suppliers, and how they are implemented and monitored."
+        ],
+        [
+          "B6.1",
+          "因安全与健康理由回收的产品比例",
+          "Percentage of total products sold or shipped subject to recalls for safety and health reasons."
+        ],
+        [
+          "B6.2",
+          "投诉数量与处理方法",
+          "Number of products and service related complaints received and how they are dealt with."
+        ],
+        [
+          "B6.3",
+          "知识产权保护",
+          "Description of practices relating to observing and protecting intellectual property rights."
+        ],
+        [
+          "B6.4",
+          "质量检定及回收程序",
+          "Description of quality assurance process and recall procedures."
+        ],
+        [
+          "B6.5",
+          "消费者资料与隐私保护",
+          "Description of consumer data protection and privacy policies, and how they are implemented and monitored."
+        ]
+      ],
+      "quote": "",
+      "aspects": {
+        "B5": {
+          "name": "供应链管理",
+          "policy": "说明管理供应链环境及社会风险的政策。",
+          "en": "Policies on managing environmental and social risks of the supply chain."
+        },
+        "B6": {
+          "name": "产品责任",
+          "policy": "说明产品及服务的健康安全、广告、标签、隐私和补救政策，以及重大相关法规的遵守情况。",
+          "en": "Information on: (a) the policies; and (b) compliance with relevant laws and regulations that have a significant impact on the issuer relating to health and safety, advertising, labelling and privacy matters relating to products and services provided and methods of redress."
+        }
+      }
+    },
+    {
+      "id": "hkex-6-5",
+      "name": "反贪污与社区投资",
+      "section": "社会指标",
+      "lead": "反贪污关注案件与预防机制，社区投资关注投入方向及资源。两类信息分开披露。",
+      "ref": "B7、B8",
+      "points": [],
+      "kpis": [
+        [
+          "B7.1",
+          "贪污诉讼的已审结案件数与结果",
+          "Number of concluded legal cases regarding corrupt practices brought against the issuer or its employees during the reporting period and the outcomes of the cases."
+        ],
+        [
+          "B7.2",
+          "预防措施、举报程序与监察",
+          "Description of preventive measures and whistle-blowing procedures, and how they are implemented and monitored."
+        ],
+        [
+          "B7.3",
+          "董事和员工反贪污培训",
+          "Description of anti-corruption training provided to directors and staff."
+        ],
+        [
+          "B8.1",
+          "社区投入重点领域",
+          "Focus areas of contribution (e.g. education, environmental concerns, labour needs, health, culture, sport)."
+        ],
+        [
+          "B8.2",
+          "投入的金钱或时间等资源",
+          "Resources contributed (e.g. money or time) to the focus area."
+        ]
+      ],
+      "quote": "",
+      "aspects": {
+        "B7": {
+          "name": "反贪污",
+          "policy": "说明防止贿赂、勒索、欺诈及洗钱的政策，以及重大相关法规的遵守情况。",
+          "en": "Information on: (a) the policies; and (b) compliance with relevant laws and regulations that have a significant impact on the issuer relating to bribery, extortion, fraud and money laundering."
+        },
+        "B8": {
+          "name": "社区投资",
+          "policy": "说明如何通过社区参与了解营运所在地的需要，使业务活动考虑社区利益。",
+          "en": "Policies on community engagement to understand the needs of the communities where the issuer operates and to ensure its activities take into consideration the communities’ interests."
+        }
+      }
+    },
+    {
+      "id": "hkex-cd-1",
+      "name": "气候相关信息的范围",
+      "section": "气候披露",
+      "lead": "识别可能影响现金流、融资渠道或资本成本的气候风险与机遇，并说明影响何时发生。",
+      "ref": "第 18、20 段",
+      "points": [
+        "物理风险与转型风险",
+        "可能产生的机遇",
+        "短期、中期与长期"
+      ],
+      "kpis": [],
+      "quote": "An issuer shall disclose information to enable an understanding of climate-related risks and opportunities that could reasonably be expected to affect the issuer’s cash flows, its access to finance or cost of capital over the short, medium or long term.",
+      "details": [
+        "实体资产可能受灾害或长期气候变化影响，政策、市场和技术变化则可能带来转型风险。",
+        "识别可能改变业务前景的产品、服务或运营机会。",
+        "说明各时间跨度的定义及其与企业规划周期的关系。"
+      ]
+    },
+    {
+      "id": "hkex-cd-2",
+      "name": "实施宽免",
+      "section": "气候披露",
+      "lead": "以财务影响为例，无法单独识别影响，或计量不确定性高到无法提供有用信息时，可免于披露相应量化数据。",
+      "ref": "第 25 段附注 3 至 5",
+      "points": [
+        "说明未能量化的原因",
+        "提供定性信息及涉及的财务报表项目",
+        "合并财务影响的量化信息有用时仍须提供"
+      ],
+      "kpis": [],
+      "quote": "An issuer need not provide quantitative information about the current or anticipated financial effects of a climate-related risk or opportunity if the issuer determines that: (a) those effects are not separately identifiable; or (b) the level of measurement uncertainty involved in estimating those effects is so high that the resulting quantitative information would not be useful.",
+      "details": [
+        "区分影响无法单独识别、计量不确定性过高，以及预计影响量化所需技能或资源不足等条件。",
+        "即使适用量化宽免，仍要说明影响性质以及可能涉及的财务报表项目。",
+        "判断综合列报能否提供有用信息，避免将单项量化宽免扩大到全部财务影响。"
+      ]
+    },
+    {
+      "id": "hkex-cd-3",
+      "name": "气候管治",
+      "section": "气候披露",
+      "lead": "说明气候议题由谁监督、谁负责执行，以及如何纳入日常治理。",
+      "ref": "第 19 段",
+      "points": [
+        "监督机构的权限和能力",
+        "获取信息及审议频率",
+        "管理层的职责与内部控制"
+      ],
+      "kpis": [],
+      "quote": "An issuer shall disclose information about: (a) the governance body(s) (which can include a board, committee or equivalent body charged with governance) or individual(s) responsible for oversight of climate-related risks and opportunities.",
+      "details": [
+        "列明负责监督的机构或个人，说明职责授权和所需技能。",
+        "说明多久获取一次信息，以及重大决策中如何权衡气候事项。",
+        "交代受委派的管理岗位、监督方法及内部控制如何衔接。"
+      ]
+    },
+    {
+      "id": "hkex-cd-4",
+      "name": "风险与机遇识别",
+      "section": "气候披露",
+      "lead": "识别气候风险与机遇，并把时间范围与企业的规划周期联系起来。",
+      "ref": "第 20 段",
+      "points": [
+        "事件及驱动因素",
+        "风险类型与机遇",
+        "预期发生的时间范围"
+      ],
+      "kpis": [],
+      "quote": "An issuer shall disclose information to enable an understanding of climate-related risks and opportunities that could reasonably be expected to affect the issuer’s cash flows, its access to finance or cost of capital over the short, medium or long term.",
+      "details": [
+        "识别可能影响企业前景的气候事件及政策、技术或市场变化。",
+        "分别列出物理风险、转型风险及有利的业务机会。",
+        "按短、中、长期说明何时可能出现影响，交代时间定义。"
+      ]
+    },
+    {
+      "id": "hkex-cd-5",
+      "name": "业务模式和价值链",
+      "section": "气候披露",
+      "lead": "指出风险与机遇集中在哪些地点、设施或资产，以及当前和未来对价值链的影响。",
+      "ref": "第 21 段",
+      "points": [
+        "上游供应来源",
+        "自有设施和经营活动",
+        "下游市场与客户"
+      ],
+      "kpis": [],
+      "quote": "An issuer shall disclose information that enables an understanding of the current and anticipated effects of climate-related risks and opportunities on the issuer’s business model and value chain.",
+      "details": [
+        "定位供应集中地区、关键原料和供应环节的风险。",
+        "识别风险和机遇集中的地理区域、设施及资产类型。",
+        "说明业务模式和价值链目前及未来可能出现的变化。"
+      ]
+    },
+    {
+      "id": "hkex-cd-6",
+      "name": "气候韧性与情景分析",
+      "section": "气候披露",
+      "lead": "通过气候情景分析检验战略和业务模式适应不同未来的能力。",
+      "ref": "第 26 段",
+      "points": [
+        "情景、假设和分析时间",
+        "战略面临的不确定性",
+        "调整资产和资源的能力"
+      ],
+      "kpis": [],
+      "quote": "An issuer shall disclose information that enables an understanding of the resilience of the issuer’s strategy and business model to climate-related changes, developments and uncertainties, taking into consideration the issuer’s identified climate-related risks and opportunities.",
+      "details": [
+        "交代采用的情景、主要假设、评估范围和开展分析的时间。",
+        "说明不同情景对业务模式和战略的影响，以及主要不确定因素。",
+        "考虑可调配的财力、资产转用或退出和适应性投资。"
+      ]
+    },
+    {
+      "id": "hkex-cd-7",
+      "name": "财务影响",
+      "section": "气候披露",
+      "lead": "分开说明本期已经发生的影响与未来预期影响。量化信息受限时按相应条款说明。",
+      "ref": "第 24 至 25 段",
+      "points": [
+        "资产与负债变化",
+        "收入、成本与盈利",
+        "现金流与融资安排"
+      ],
+      "kpis": [],
+      "quote": "An issuer shall disclose qualitative and quantitative information about: (a) how climate-related risks and opportunities have affected its financial position, financial performance and cash flows for the reporting period; and (b) the climate-related risks and opportunities identified in paragraph 24(a) for which there is a significant risk of a material adjustment within the next annual reporting period to the carrying amounts of assets and liabilities reported in the related financial statements.",
+      "details": [
+        "将报告期财务影响与未来可能出现的资产减值、负债变化区分。",
+        "解释风险和机遇如何影响当期及预计经营表现。",
+        "结合投资、处置和资金安排，说明未来现金流如何变化。"
+      ]
+    },
+    {
+      "id": "hkex-cd-8",
+      "name": "策略与决策",
+      "section": "气候披露",
+      "lead": "从已采取和计划采取的行动，说明气候因素怎样改变企业决策。",
+      "ref": "第 22 至 23 段",
+      "points": [
+        "业务调整与资源配置",
+        "缓解、适应和转型计划",
+        "上期计划的落实进度"
+      ],
+      "kpis": [],
+      "quote": "An issuer shall disclose information that enables an understanding of the effects of climate-related risks and opportunities on its strategy and decision-making.",
+      "details": [
+        "列明已作出或计划中的业务调整，以及为此投入的资源。",
+        "说明直接和间接行动。已有气候转型计划时，交代主要假设和依赖因素。",
+        "对照前次披露的计划，提供定性及量化的进展信息。"
+      ]
+    },
+    {
+      "id": "hkex-cd-9",
+      "name": "风险管理流程",
+      "section": "气候披露",
+      "lead": "说明气候风险和机遇的识别、评估、排序及监测如何纳入整体风险管理。",
+      "ref": "第 27 段",
+      "points": [
+        "输入数据与评估范围",
+        "评估可能性和影响",
+        "跟踪与整合机制"
+      ],
+      "kpis": [],
+      "quote": "An issuer shall disclose information about: (a) the processes and related policies it uses to identify, assess, prioritise and monitor climate-related risks",
+      "details": [
+        "说明数据来源、业务范围和气候情景分析的使用情况。",
+        "说明如何评估风险性质、发生可能性、影响程度及相对于其他风险的优先次序。",
+        "说明监控方式和流程变化，以及如何纳入整体风险管理。"
+      ]
+    },
+    {
+      "id": "hkex-cd-10",
+      "name": "温室气体排放",
+      "section": "气候披露",
+      "lead": "按排放来源区分范围 1、2、3，采用二氧化碳当量呈列绝对排放总量。适用责任取决于板块和报告年度。",
+      "ref": "第 28 至 29 段",
+      "points": [
+        "范围 1 · 直接排放",
+        "范围 2 · 外购能源的间接排放",
+        "范围 3 · 其他价值链排放"
+      ],
+      "kpis": [],
+      "quote": "An issuer shall disclose its absolute gross greenhouse gas emissions generated during the reporting period, expressed as metric tons of CO2 equivalent, classified as: (a) Scope 1 greenhouse gas emissions; (b) Scope 2 greenhouse gas emissions; and (c) Scope 3 greenhouse gas emissions.",
+      "details": [
+        "披露绝对排放量和计量依据。除监管机构或另一上市交易所另有要求外，采用《温室气体核算体系》企业标准。",
+        "报告以地域为基准的排放，并提供理解该排放所需的合同文书信息。",
+        "说明计入的价值链排放类别，并披露计量方法、输入、假设及其变动。"
+      ]
+    },
+    {
+      "id": "hkex-cd-11",
+      "name": "跨行业指标",
+      "section": "气候披露",
+      "lead": "分别交代暴露于风险或与机遇相关的资产和业务、资本部署，以及定价和薪酬机制。",
+      "ref": "第 30 至 35 段",
+      "points": [
+        "转型风险、物理风险与机遇",
+        "资本开支、融资或投资",
+        "内部碳价及薪酬挂钩"
+      ],
+      "kpis": [],
+      "quote": "An issuer shall disclose: (a) an explanation of whether and how the issuer is applying a carbon price in decision-making (for example, investment decisions, transfer pricing, and scenario analysis); and (b) the price of each metric tonne of greenhouse gas emissions the issuer uses to assess the costs of its greenhouse gas emissions; or an appropriate negative statement that the issuer does not apply a carbon price in decision-making.",
+      "details": [
+        "三类分别列明涉及的资产或业务活动的金额及百分比。",
+        "报告用于应对气候风险和机遇的资本开支、融资或投资金额。",
+        "说明是否使用内部碳价及如何使用、气候因素是否及如何影响薪酬。未使用时也应交代。"
+      ]
+    },
+    {
+      "id": "hkex-cd-12",
+      "name": "气候目标与行业指标",
+      "section": "气候披露",
+      "lead": "行业指标属于鼓励披露。对气候目标，说明目标内容、设定和检讨方式及进度。",
+      "ref": "第 36 至 41 段",
+      "points": [
+        "范围、基准期和时间表",
+        "监控指标与目标修订",
+        "温室气体目标与碳信用使用"
+      ],
+      "kpis": [],
+      "quote": "An issuer is encouraged to disclose industry-based metrics that are associated with one or more particular business models, activities or other common features that characterise participation in an industry.",
+      "details": [
+        "说明指标、适用范围、基准期、目标期限和阶段性里程碑。",
+        "交代目标是否经第三方验证、如何检讨、进度怎样以及修订原因。",
+        "净排放目标还须列示总量目标。计划使用碳信用时，交代依赖程度、类型及认证等信息。"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "附录 C2",
+      [
+        [
+          "主板守则",
+          "https://cn-rules.hkex.com.hk/sites/default/files/net_file_store/HKEXCN_SC_10553_VER38253.pdf"
+        ],
+        [
+          "GEM 守则",
+          "https://cn-rules.hkex.com.hk/sites/default/files/net_file_store/HKEXCN_SC_8299_VER38252.pdf"
+        ],
+        [
+          "主板英文原文",
+          "https://en-rules.hkex.com.hk/sites/default/files/net_file_store/HKEX4476_3841_VER36624.pdf"
+        ],
+        [
+          "GEM 英文原文",
+          "https://en-rules.hkex.com.hk/sites/default/files/net_file_store/HKEX4476_1892_VER36623.pdf"
+        ]
+      ],
+      "上市规则"
+    ],
+    [
+      "气候披露",
+      [
+        [
+          "实施指引",
+          "https://www.hkex.com.hk/-/media/HKEX-Market/Listing/Rules-and-Guidance/Environmental-Social-and-Governance/Exchanges-guidance-materials-on-ESG/guidance_enhanced_climate_dis_c.pdf"
+        ],
+        [
+          "常问问题 17.2",
+          "https://cn-rules.hkex.com.hk/sites/default/files/pdf_documents/faq-17.2_c_202604.pdf"
+        ]
+      ],
+      "港交所"
+    ],
+    [
+      "编备指南",
+      [
+        [
+          "报告编备六步",
+          "https://www.hkex.com.hk/-/media/HKEX-Market/Listing/Rules-and-Guidance/Environmental-Social-and-Governance/Exchanges-guidance-materials-on-ESG/step_by_step_c.pdf"
+        ],
+        [
+          "环境指标",
+          "https://www.hkex.com.hk/-/media/HKEX-Market/Listing/Rules-and-Guidance/Environmental-Social-and-Governance/Exchanges-guidance-materials-on-ESG/app2_envirokpis_c.pdf"
+        ],
+        [
+          "社会指标",
+          "https://www.hkex.com.hk/-/media/HKEX-Market/Listing/Rules-and-Guidance/Environmental-Social-and-Governance/Exchanges-guidance-materials-on-ESG/app3_socialkpis_c.pdf"
+        ]
+      ],
+      "港交所"
+    ]
+  ]
+}

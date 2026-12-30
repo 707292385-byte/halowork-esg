@@ -1,0 +1,4717 @@
+{
+  "topics": [
+    {
+      "id": "CSA-GOV-01",
+      "name": "公司治理",
+      "section": "治理与经济",
+      "lead": "董事会能否独立监督管理层，并让长期业绩影响高管薪酬？",
+      "points": [
+        "董事会的独立性与多样性",
+        "股权结构与管理层持股",
+        "长期激励及董事会的 ESG 监督"
+      ],
+      "en": "Corporate Governance",
+      "page": 42,
+      "questions": [
+        [
+          "董事会独立性",
+          42,
+          "",
+          "灵活"
+        ],
+        [
+          "董事会类型",
+          44,
+          "",
+          "灵活"
+        ],
+        [
+          "非执行主席/首席董事",
+          46,
+          "",
+          "灵活"
+        ],
+        [
+          "董事会多样性政策",
+          48,
+          "",
+          "灵活"
+        ],
+        [
+          "董事会性别多样性",
+          50,
+          "",
+          "灵活"
+        ],
+        [
+          "董事会责任",
+          52,
+          "",
+          "灵活"
+        ],
+        [
+          "董事会平均任期",
+          54,
+          "",
+          "灵活"
+        ],
+        [
+          "董事会行业经验",
+          56,
+          "",
+          "灵活"
+        ],
+        [
+          "首席执行官薪酬——成功指标",
+          58,
+          "",
+          "灵活"
+        ],
+        [
+          "首席执行官薪酬 —— 长期绩效挂钩",
+          60,
+          "",
+          "灵活"
+        ],
+        [
+          "首席执行官与员工薪酬比率",
+          62,
+          "",
+          "部分公开"
+        ],
+        [
+          "所有权管理",
+          64,
+          "",
+          "部分公开"
+        ],
+        [
+          "管理层持股要求",
+          66,
+          "",
+          "灵活"
+        ],
+        [
+          "政府所有权",
+          68,
+          "",
+          "灵活"
+        ],
+        [
+          "家族所有权",
+          70,
+          "",
+          "灵活"
+        ],
+        [
+          "ESG 治理监督",
+          72,
+          "",
+          "灵活"
+        ]
+      ],
+      "details": [
+        "独立董事占比反映外部监督力量。还要区分董事会类型、主席身份与成员构成。",
+        "识别主要股东和管理层持股，了解所有权与决策权的关系。",
+        "看高管长期激励覆盖的时间，以及董事会由谁监督可持续发展议题。"
+      ]
+    },
+    {
+      "id": "CSA-GOV-02",
+      "name": "商业道德",
+      "section": "治理与经济",
+      "lead": "公司如何防止违规，让员工有渠道举报并追踪处理结果？",
+      "points": [
+        "行为准则适用范围",
+        "反贿赂与反腐败政策",
+        "举报机制与违规处理"
+      ],
+      "en": "Business Ethics",
+      "page": 97,
+      "questions": [
+        [
+          "联合国全球契约（UNGC）成员",
+          97,
+          "AIR ALU ARO ATX AUT BLD BNK BTC BVG CHM CMT CNO COL COM CON COS CSV CTR DHP DRG ELC ELQ FBN FDR FOA FRP GAS HEA HOM HOU ICS IDD IEQ IMS INS ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP PRO PUB REI REM REX RTS SOF STL TCD TEX THQ TLS TRA TRT TSV",
+          "公开"
+        ],
+        [
+          "行为准则",
+          98,
+          "",
+          "公开"
+        ],
+        [
+          "犯罪预防：商业政策/程序",
+          100,
+          "BNK CNO FBN",
+          "公开"
+        ],
+        [
+          "反贿赂与反腐败政策",
+          101,
+          "",
+          "公开"
+        ],
+        [
+          "举报机制",
+          103,
+          "",
+          "公开"
+        ],
+        [
+          "数据泄露报告",
+          105,
+          "",
+          "公开"
+        ],
+        [
+          "争议武器",
+          107,
+          "ARO",
+          "公开"
+        ]
+      ],
+      "details": [
+        "核对准则约束的人员、业务和所列禁止行为。",
+        "区分禁止贿赂的承诺与礼品、利益冲突等具体管控。",
+        "观察员工如何报告问题、举报人如何受保护，以及违规事件如何处理。"
+      ]
+    },
+    {
+      "id": "CSA-GOV-03",
+      "name": "供应链管理",
+      "section": "治理与经济",
+      "lead": "采购团队如何识别高风险供应商，并验证整改结果？",
+      "points": [
+        "供应商准入与行为准则",
+        "筛选和评估覆盖率",
+        "改进计划与供应商能力建设"
+      ],
+      "en": "Supply Chain Management",
+      "page": 116,
+      "questions": [
+        [
+          "供应商行为准则",
+          116,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM CON COS CTR DHP DRG ELC ELQ FDR FOA FRP GAS HEA HOM HOU ICS IDD IEQ ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP PUB REI REM REX RTS SEM STL TCD TEX THQ TLS TRA TRT TOB",
+          "公开"
+        ],
+        [
+          "供应商ESG 计划",
+          119,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM CON COS CTR DHP DRG ELC ELQ FDR FOA FRP GAS HEA HOM HOU ICS IDD IEQ ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP PUB REI REM REX RTS SEM STL TCD TEX THQ TLS TRA TRT TOB",
+          "公开"
+        ],
+        [
+          "供应商筛选",
+          121,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM CON COS CTR DHP DRG ELC ELQ FDR FOA FRP GAS HEA HOM HOU ICS IDD IEQ ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP PUB REI REM REX RTS SEM STL TCD TEX THQ TLS TRA TRT TOB",
+          "公开"
+        ],
+        [
+          "供应商评估与发展",
+          123,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM CON COS CTR DHP DRG ELC ELQ FDR FOA FRP GAS HEA HOM HOU ICS IDD IEQ ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP PUB REI REM REX RTS SEM STL TCD TEX THQ TLS TRA TRT TOB",
+          "公开"
+        ],
+        [
+          "供应商评估与发展关键绩效指标（KPIs）",
+          126,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM CON COS CTR DHP DRG ELC ELQ FDR FOA FRP GAS HEA HOM HOU ICS IDD IEQ ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP PUB REI REM REX RTS SEM STL TCD TEX THQ TLS TRA TRT TOB",
+          "部分公开"
+        ],
+        [
+          "冲突矿产尽职调查流程",
+          129,
+          "ARO ATX AUT CMT CTR ELQ IDD IEQ ITC LIF MTC SEM THQ",
+          "公开"
+        ],
+        [
+          "冲突矿产指标",
+          131,
+          "ARO ATX AUT CMT CTR ELQ IDD IEQ ITC LIF MTC SEM THQ",
+          "部分公开"
+        ]
+      ],
+      "details": [
+        "看行为准则对供应商的环境、用工与商业道德要求。",
+        "筛查用于找出重要供应商，评估用于核实其表现，两者覆盖数量分别计算。",
+        "对发现的问题跟踪整改进度，并说明如何帮助供应商提高管理能力。"
+      ]
+    },
+    {
+      "id": "CSA-GOV-04",
+      "name": "风险与危机管理",
+      "section": "治理与经济",
+      "lead": "哪些风险需要向董事会报告，哪些变化会触发重新评估？",
+      "points": [
+        "风险监督与职责分工",
+        "风险识别及管理流程",
+        "新兴风险与应对计划"
+      ],
+      "en": "Risk & Crisis Management",
+      "page": 88,
+      "questions": [
+        [
+          "风险治理",
+          88,
+          "",
+          "灵活"
+        ],
+        [
+          "风险管理流程",
+          90,
+          "",
+          "灵活"
+        ],
+        [
+          "新兴风险",
+          93,
+          "",
+          "灵活"
+        ],
+        [
+          "全球系统重要性银行",
+          95,
+          "BNK FBN",
+          "公开"
+        ]
+      ],
+      "details": [
+        "区分董事会监督、管理层执行和独立检查的职责。",
+        "从识别、评估到复核，查看风险如何影响业务决策。",
+        "说明可能出现的长期风险、业务影响及相应的缓解措施。"
+      ]
+    },
+    {
+      "id": "CSA-GOV-05",
+      "name": "信息安全",
+      "section": "治理与经济",
+      "lead": "谁对信息安全负责，如何把政策落实到业务系统？",
+      "points": [
+        "监督与决策权限",
+        "安全政策和覆盖范围",
+        "安全管理项目与检验机制"
+      ],
+      "en": "Information Security",
+      "page": 141,
+      "questions": [
+        [
+          "信息安全治理",
+          141,
+          "",
+          "公开"
+        ],
+        [
+          "信息安全政策",
+          143,
+          "",
+          "公开"
+        ],
+        [
+          "信息安全管理计划",
+          145,
+          "",
+          "公开"
+        ]
+      ],
+      "details": [
+        "关注董事会和管理层中谁负责信息安全以及向谁汇报。",
+        "核对政策适用的业务、员工及第三方。",
+        "通过安全测试、培训和事件应对机制判断制度能否落实。"
+      ]
+    },
+    {
+      "id": "CSA-GOV-06",
+      "name": "政策影响",
+      "section": "治理与经济",
+      "lead": "企业通过捐款、行业协会或政策参与影响了哪些议题？",
+      "points": [
+        "支出的类别与金额",
+        "主要受益对象与议题",
+        "政策立场与气候承诺的一致性"
+      ],
+      "en": "Policy Influence",
+      "page": 109,
+      "questions": [
+        [
+          "捐款及其他支出",
+          109,
+          "",
+          "部分公开"
+        ],
+        [
+          "最大贡献与支出",
+          112,
+          "",
+          "部分公开"
+        ],
+        [
+          "公共政策参与与行业协会——气候一致性",
+          114,
+          "",
+          "公开"
+        ]
+      ],
+      "details": [
+        "区分政治捐款、游说和行业协会等支出。",
+        "列明主要接收方以及所支持的政策议题。",
+        "对照协会立场与企业气候承诺，检查分歧如何处理。"
+      ]
+    },
+    {
+      "id": "CSA-GOV-07",
+      "name": "重要性",
+      "section": "治理与经济",
+      "lead": "哪些议题影响企业价值，哪些又会对外部群体产生重大影响？",
+      "points": [
+        "分析流程及复核机制",
+        "企业价值与绩效指标",
+        "对利益相关方的影响与衡量"
+      ],
+      "en": "Materiality",
+      "page": 74,
+      "questions": [
+        [
+          "重要性分析",
+          74,
+          "",
+          "公开"
+        ],
+        [
+          "企业价值创造的重要议题",
+          76,
+          "",
+          "公开"
+        ],
+        [
+          "企业价值创造的重要性指标",
+          79,
+          "",
+          "公开"
+        ],
+        [
+          "外部利益相关方的重要议题",
+          81,
+          "",
+          "部分公开"
+        ],
+        [
+          "外部利益相关方的重要性指标",
+          84,
+          "",
+          "部分公开"
+        ]
+      ],
+      "details": [
+        "关注多久复核一次议题、哪些利益相关方参与，以及由谁确认结果。",
+        "把影响企业价值的议题与业务影响、目标和绩效指标相连。",
+        "识别企业对外部产生的影响，区分活动投入和实际产生的结果。"
+      ]
+    },
+    {
+      "id": "CSA-GOV-08",
+      "name": "税务策略",
+      "section": "治理与经济",
+      "lead": "企业在哪里经营、在哪里纳税，税率差异如何解释？",
+      "points": [
+        "税收战略及监督",
+        "分地区收入、利润与税款",
+        "有效税率及差异原因"
+      ],
+      "en": "Tax Strategy",
+      "page": 133,
+      "questions": [
+        [
+          "税收战略与治理",
+          133,
+          "ALU ATX AUT BNK BTC BVG CHM CMT CNO COL COM CON COS CSV CTR DHP DRG FBN FDR FOA FRP HOU IMS INS ITC LEG LIF MNX MTC OGR OGX OIE PUB REM REX RTS SEM SOF STL TEX THQ TLS TOB TRT TSV",
+          "公开"
+        ],
+        [
+          "税务报告",
+          135,
+          "ALU ATX AUT BNK BTC BVG CHM CMT CNO COL COM COS CSV CTR DHP DRG FBN FDR FOA FRP HOU IMS INS ITC LEG LIF MNX MTC OGR OGX OIE PUB REM REX RTS SEM SOF STL TEX THQ TLS TOB TRT TSV",
+          "公开"
+        ],
+        [
+          "有效税率",
+          137,
+          "ALU ATX AUT BNK BTC BVG CHM CMT CNO COL COM COS CSV CTR DHP DRG FBN FDR FOA FRP HOU IMS INS ITC LEG LIF MNX MTC OGR OGX OIE PUB REM REX RTS SEM SOF STL TEX THQ TLS TOB TRT TSV",
+          "灵活"
+        ]
+      ],
+      "details": [
+        "关注税务政策的审批层级、责任人和风险管理。",
+        "按经营地对照收入、税前利润和税款的分布。",
+        "将实际税负与适用税率比较，解释差异的来源。"
+      ]
+    },
+    {
+      "id": "CSA-GOV-09",
+      "name": "透明度与报告",
+      "section": "治理与经济",
+      "lead": "披露数据涵盖哪些业务，外部鉴证实际检查了什么？",
+      "points": [
+        "可持续报告的边界",
+        "指标与业务覆盖程度",
+        "鉴证范围和结论"
+      ],
+      "en": "Transparency & Reporting",
+      "page": 38,
+      "questions": [
+        [
+          "可持续报告边界",
+          38,
+          "",
+          "公开"
+        ],
+        [
+          "可持续发展报告鉴证",
+          40,
+          "",
+          "公开"
+        ]
+      ],
+      "details": [
+        "对照财务合并范围，核对哪些经营实体被纳入或排除。",
+        "确认环境和社会指标是否覆盖相同的业务范围。",
+        "区分整份报告与选定指标的外部鉴证，查看鉴证水平和结论。"
+      ]
+    },
+    {
+      "id": "CSA-GOV-10",
+      "name": "负责任的人工智能",
+      "section": "治理与经济",
+      "lead": "公司怎样在人工智能投入使用前后管理风险？",
+      "points": [
+        "负责任的人工智能政策",
+        "开发和使用过程中的风险控制",
+        "监督、培训与实施项目"
+      ],
+      "en": "Responsible Artificial Intelligence",
+      "page": 147,
+      "questions": [
+        [
+          "负责任的人工智能政策",
+          147,
+          "",
+          "公开"
+        ],
+        [
+          "负责任的人工智能项目",
+          150,
+          "",
+          "公开"
+        ]
+      ],
+      "details": [
+        "查看政策覆盖开发、采购或使用人工智能的哪些活动。",
+        "识别数据隐私、偏见与安全风险，说明人工监督如何介入。",
+        "从员工培训、职责分配与检查记录判断政策落实情况。"
+      ]
+    },
+    {
+      "id": "CSA-GOV-11",
+      "name": "产品质量与召回管理",
+      "section": "治理与经济",
+      "lead": "产品出现安全隐患时，企业如何发现、追踪并召回？",
+      "points": [
+        "质量管理计划",
+        "保修与产品召回记录",
+        "行业监管标准的遵循情况"
+      ],
+      "en": "Product Quality & Recall Management",
+      "page": 180,
+      "questions": [
+        [
+          "产品质量计划",
+          180,
+          "ARO ATX AUT BLD BTC COS DHP DRG ELQ FDR FOA HOU IEQ LEG LIF MTC RTS SEM",
+          "公开"
+        ],
+        [
+          "保修条款",
+          183,
+          "ATX AUT",
+          "公开"
+        ],
+        [
+          "产品召回",
+          184,
+          "ARO BLD COS DHP ELQ FDR FOA HOU IEQ LEG LIF RTS SEM",
+          "部分公开"
+        ],
+        [
+          "产品召回（医疗保健）",
+          186,
+          "BTC DRG MTC",
+          "公开"
+        ],
+        [
+          "产品召回（汽车及汽车零部件）",
+          188,
+          "ATX AUT",
+          "公开"
+        ],
+        [
+          "遵守监管标准",
+          190,
+          "BTC DRG MTC",
+          "部分公开"
+        ]
+      ],
+      "details": [
+        "看产品如何经过检验，缺陷如何被记录和纠正。",
+        "分别追踪保修责任和已上市产品的召回情况。",
+        "对照行业适用要求，了解质量问题引起的监管行动。"
+      ]
+    },
+    {
+      "id": "CSA-GOV-12",
+      "name": "可持续金融",
+      "section": "治理与经济",
+      "lead": "金融机构怎样把可持续因素纳入投资、融资或承保？",
+      "points": [
+        "确定适用的金融业务",
+        "投资、融资与承保政策",
+        "相关产品与服务的规模"
+      ],
+      "en": "Sustainable Finance",
+      "page": 152,
+      "questions": [
+        [
+          "行业活动",
+          152,
+          "BNK FBN",
+          ""
+        ],
+        [
+          "可持续投资政策",
+          154,
+          "BNK FBN INS",
+          "公开"
+        ],
+        [
+          "可持续受托管理",
+          156,
+          "BNK FBN INS",
+          "公开"
+        ],
+        [
+          "可持续融资政策",
+          159,
+          "BNK FBN",
+          "公开"
+        ],
+        [
+          "可持续项目融资政策",
+          161,
+          "BNK FBN",
+          "公开"
+        ],
+        [
+          "可持续咨询政策",
+          163,
+          "BNK FBN",
+          "公开"
+        ],
+        [
+          "可持续保险承保政策",
+          165,
+          "FBN INS",
+          "公开"
+        ],
+        [
+          "可持续交易所项目",
+          166,
+          "FBN",
+          "公开"
+        ],
+        [
+          "可持续投资产品与服务",
+          168,
+          "BNK FBN INS",
+          "公开"
+        ],
+        [
+          "可持续金融产品与服务",
+          170,
+          "BNK FBN",
+          "公开"
+        ],
+        [
+          "可持续咨询产品与服务",
+          172,
+          "BNK FBN",
+          "部分公开"
+        ],
+        [
+          "可持续保险承保产品与服务",
+          174,
+          "FBN INS",
+          "公开"
+        ],
+        [
+          "可持续数据与分析产品与服务",
+          176,
+          "FBN",
+          "部分公开"
+        ],
+        [
+          "可持续指数",
+          178,
+          "FBN",
+          "公开"
+        ]
+      ],
+      "details": [
+        "先确定企业从事资产管理、信贷还是保险业务。",
+        "查看环境和社会因素如何影响选股、授信或承保决策。",
+        "按业务口径识别相关产品的金额或占比，注意分母所含资产。"
+      ]
+    },
+    {
+      "id": "CSA-ENV-01",
+      "name": "气候战略",
+      "section": "环境",
+      "lead": "排放数据怎样影响公司制定气候目标和调整业务的决定？",
+      "points": [
+        "范围一、二、三排放",
+        "气候治理与风险分析",
+        "减排目标和实际进展"
+      ],
+      "en": "Climate Strategy",
+      "page": 283,
+      "questions": [
+        [
+          "直接温室气体排放（范围1）",
+          283,
+          "",
+          "部分公开"
+        ],
+        [
+          "间接温室气体排放（范围2）",
+          286,
+          "",
+          "部分公开"
+        ],
+        [
+          "间接温室气体排放（范围3）",
+          288,
+          "",
+          "部分公开"
+        ],
+        [
+          "甲烷排放",
+          291,
+          "OGR OGX PIP",
+          "部分公开"
+        ],
+        [
+          "全氟化碳排放",
+          293,
+          "ALU LEG SEM THQ",
+          "部分公开"
+        ],
+        [
+          "六氟化硫（SF6）排放",
+          295,
+          "ELC MUW",
+          "部分公开"
+        ],
+        [
+          "气候治理",
+          297,
+          "",
+          "公开"
+        ],
+        [
+          "TCFD （气候相关财务披露工作组）披露",
+          299,
+          "",
+          "公开"
+        ],
+        [
+          "气候相关管理激励措施",
+          301,
+          "",
+          "部分公开"
+        ],
+        [
+          "气候风险管理",
+          303,
+          "",
+          "公开"
+        ],
+        [
+          "气候变化的金融风险",
+          306,
+          "AIR ALU ARO ATX AUT BLD BNK BTC BVG CHM CMT COL COM CON CTR DRG ELC ELQ FBN FOA FRP GAS HEA HOM ICS IDD IEQ IMS ITC LEG LIF MNX MTC MUW OGR OGX PIP REI REM SEM SOF STL THQ TLS TRA TRT TSV",
+          "部分公开"
+        ],
+        [
+          "气候相关情景分析",
+          308,
+          "",
+          "公开"
+        ],
+        [
+          "物理气候风险适应",
+          310,
+          "",
+          "部分公开"
+        ],
+        [
+          "减排目标",
+          312,
+          "",
+          "公开"
+        ],
+        [
+          "内部碳定价",
+          315,
+          "",
+          "部分公开"
+        ],
+        [
+          "零排放承诺",
+          317,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM CON COS CSV CTR DHP DRG ELC ELQ FDR FOA FRP GAS HEA HOM HOU ICS IDD IEQ IMS ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP PRO PUB REI REM REX RTS SEM SOF STL TEX THQ TLS TOB TRA TRT TSV",
+          "公开"
+        ],
+        [
+          "净零排放转型计划",
+          319,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM CON COS CSV CTR DHP DRG ELC ELQ FDR FOA FRP GAS HEA HOM HOU ICS IDD IEQ IMS ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP PRO PUB REI REM REX RTS SEM SOF STL TEX THQ TLS TOB TRA TRT TSV",
+          "公开"
+        ]
+      ],
+      "details": [
+        "区分自有排放源、外购能源和其他价值链排放，核对各自的覆盖范围。",
+        "关注谁监督气候议题、情景分析如何识别风险和机遇。",
+        "将目标年与基准年排放量、目标覆盖范围及最新实绩放在一起比较。"
+      ]
+    },
+    {
+      "id": "CSA-ENV-02",
+      "name": "产品管理",
+      "section": "环境",
+      "lead": "产品从设计到报废会产生哪些环境影响？",
+      "points": [
+        "设计与生命周期评估",
+        "有害物质管控",
+        "回收与再利用"
+      ],
+      "en": "Product Stewardship",
+      "page": 334,
+      "questions": [
+        [
+          "产品设计标准议题",
+          334,
+          "ARO BLD BTC CHM CMT COS CTR DHP DRG ELQ FRP HOU IDD IEQ ITC LEG LIF MTC SEM THQ",
+          "部分公开"
+        ],
+        [
+          "生命周期评估",
+          336,
+          "ARO ATX AUT BLD BTC CHM CMT COS CTR DHP DRG ELQ FRP HOU IDD IEQ ITC LEG LIF MTC SEM TEX THQ",
+          "部分公开"
+        ],
+        [
+          "接触有害物质",
+          338,
+          "ATX AUT BLD BTC CHM CMT COS DRG ELQ FRP HOU IDD IEQ ITC LEG LIF MTC SEM TEX THQ",
+          "部分公开"
+        ],
+        [
+          "有害物质承诺",
+          341,
+          "ATX AUT BLD CHM CMT COS ELQ FRP HOU IDD IEQ ITC LEG SEM TEX THQ",
+          "公开"
+        ],
+        [
+          "产品再利用和回收指标",
+          343,
+          "ARO ATX AUT ELQ IDD IEQ LIF MTC",
+          "部分公开"
+        ],
+        [
+          "电子垃圾的生命周期末期",
+          345,
+          "CMT DHP ITC LEG SEM THQ TLS",
+          "公开"
+        ],
+        [
+          "电子废弃物生命周期末期指标",
+          347,
+          "CMT DHP ITC LEG SEM THQ TLS",
+          "部分公开"
+        ],
+        [
+          "漏损率",
+          349,
+          "MUW",
+          "部分公开"
+        ],
+        [
+          "房地产投资组合的能效项目",
+          350,
+          "REI REM",
+          "部分公开"
+        ],
+        [
+          "建筑材料的属性",
+          352,
+          "COM HOM REI REM",
+          "公开"
+        ],
+        [
+          "循环时尚承诺",
+          354,
+          "RTS TEX",
+          "公开"
+        ],
+        [
+          "循环时尚项目",
+          356,
+          "RTS TEX",
+          "公开"
+        ],
+        [
+          "循环时尚指标",
+          358,
+          "RTS TEX",
+          "部分公开"
+        ],
+        [
+          "面向终端用户的可持续公用事业服务",
+          360,
+          "ELC GAS MUW",
+          "公开"
+        ],
+        [
+          "输配电损耗",
+          362,
+          "ELC GAS MUW",
+          "部分公开"
+        ],
+        [
+          "输配电可靠性",
+          363,
+          "ELC GAS MUW",
+          "部分公开"
+        ],
+        [
+          "气体泄漏率",
+          365,
+          "ELC GAS MUW",
+          "部分公开"
+        ],
+        [
+          "发电结构",
+          366,
+          "ELC MUW",
+          "公开"
+        ],
+        [
+          "电力结构",
+          368,
+          "ELC MUW",
+          "公开"
+        ],
+        [
+          "发电效率",
+          370,
+          "ELC MUW",
+          "部分公开"
+        ],
+        [
+          "电厂可用系数",
+          371,
+          "ELC MUW",
+          "部分公开"
+        ],
+        [
+          "石油与天然气生产",
+          372,
+          "OGX",
+          "公开"
+        ],
+        [
+          "石油和天然气储量",
+          374,
+          "OGX",
+          "公开"
+        ],
+        [
+          "可再生能源生产",
+          376,
+          "OGX",
+          "部分公开"
+        ],
+        [
+          "保本价格",
+          378,
+          "OGX",
+          "公开"
+        ],
+        [
+          "客运燃油消耗率",
+          379,
+          "AIR",
+          "部分公开"
+        ],
+        [
+          "货物运输的单位燃料消耗量",
+          381,
+          "AIR",
+          "部分公开"
+        ],
+        [
+          "提高燃油效率的措施",
+          383,
+          "AIR TRA",
+          "公开"
+        ],
+        [
+          "航空业参与",
+          384,
+          "AIR TRA",
+          "公开"
+        ],
+        [
+          "车队/机队暴露",
+          385,
+          "AIR TRA",
+          ""
+        ],
+        [
+          "车队温室气体排放强度",
+          387,
+          "AIR TRA",
+          "部分公开"
+        ],
+        [
+          "海上舰队脱碳",
+          389,
+          "TRA",
+          "公开"
+        ],
+        [
+          "铁路车队脱碳",
+          391,
+          "TRA",
+          "公开"
+        ],
+        [
+          "道路车队脱碳",
+          392,
+          "TRA",
+          "公开"
+        ],
+        [
+          "航空机队脱碳",
+          394,
+          "AIR TRA",
+          "公开"
+        ],
+        [
+          "车队年限",
+          396,
+          "AIR TRA",
+          "公开"
+        ],
+        [
+          "车辆效能与排放的治理检查",
+          397,
+          "AUT",
+          "部分公开"
+        ],
+        [
+          "电动汽车（EV）电池退化",
+          399,
+          "AUT",
+          "部分公开"
+        ],
+        [
+          "电动汽车效率",
+          401,
+          "AUT",
+          "部分公开"
+        ],
+        [
+          "车辆燃油与碳效率",
+          404,
+          "AUT",
+          "部分公开"
+        ],
+        [
+          "替代传动系统",
+          407,
+          "AUT",
+          "部分公开"
+        ],
+        [
+          "可再生原材料",
+          409,
+          "CHM",
+          "部分公开"
+        ],
+        [
+          "协同处置率",
+          410,
+          "COM",
+          "部分公开"
+        ],
+        [
+          "可持续收入",
+          411,
+          "AIR ALU CHM CNO COL COS CSV CTR ELC GAS ICS IMS MNX MUW OGR OGX OIE PIP PRO PUB REX RTS SEM SOF STL TCD TEX TLS TRA TRT TSV",
+          "部分公开"
+        ],
+        [
+          "生态标签产品的收入",
+          414,
+          "ARO ATX AUT CMT DHP ELQ HOU IDD IEQ ITC LEG THQ",
+          "部分公开"
+        ],
+        [
+          "节能建筑收入",
+          417,
+          "CON HOM REI REM",
+          "部分公开"
+        ],
+        [
+          "经认证的可持续建筑",
+          421,
+          "CON HOM REI REM",
+          "部分公开"
+        ],
+        [
+          "可持续建筑材料收入",
+          423,
+          "BLD COM",
+          "部分公开"
+        ],
+        [
+          "可持续木材和纸张收入",
+          427,
+          "FRP",
+          "部分公开"
+        ],
+        [
+          "可持续产品计划",
+          430,
+          "AIR ALU ARO ATX AUT BLD CHM CMT CNO COL COM CON COS CSV CTR DHP ELC ELQ FDR FRP GAS HOM HOU ICS IDD IEQ IMS ITC LEG MNX MUW OGR OGX OIE PIP PRO PUB REI REM REX RTS SEM SOF STL TCD TEX THQ TLS TRA TRT TSV",
+          "公开"
+        ],
+        [
+          "有机产品占比",
+          432,
+          "FDR",
+          "部分公开"
+        ]
+      ],
+      "details": [
+        "识别从原料、制造、使用到报废的主要环境影响。",
+        "说明如何识别、限制或替代产品中的有害物质。",
+        "了解产品使用结束后能否收回，以及材料能否再次使用。"
+      ]
+    },
+    {
+      "id": "CSA-ENV-03",
+      "name": "废弃物与污染物",
+      "section": "环境",
+      "lead": "哪些环节产生废弃物与污染物，企业如何减少排放？",
+      "points": [
+        "减量计划与覆盖范围",
+        "处置方式与危险废弃物",
+        "行业特定污染物及排放"
+      ],
+      "en": "Waste & Pollutants",
+      "page": 219,
+      "questions": [
+        [
+          "废弃物管理计划",
+          219,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM COS CSV CTR DHP DRG ELC ELQ FDR FOA FRP GAS HEA HOU ICS IDD IEQ IMS ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP PUB REX RTS SEM SOF STL TCD TEX THQ TLS TOB TRA TRT TSV",
+          "公开"
+        ],
+        [
+          "建筑垃圾管理",
+          221,
+          "CON HOM REI REM",
+          "部分公开"
+        ],
+        [
+          "废弃物处理",
+          222,
+          "",
+          "部分公开"
+        ],
+        [
+          "危险废弃物",
+          225,
+          "ARO BLD BTC CHM COL CON DRG ELC ELQ IDD IEQ ITC LIF MNX MTC MUW OGR OGX SEM",
+          "部分公开"
+        ],
+        [
+          "灰烬和石膏废料",
+          228,
+          "ELC MUW",
+          "部分公开"
+        ],
+        [
+          "矿物废料",
+          230,
+          "ALU COL MNX STL",
+          "部分公开"
+        ],
+        [
+          "尾矿处理承诺",
+          232,
+          "ALU COL MNX STL",
+          "公开"
+        ],
+        [
+          "尾矿管理",
+          234,
+          "ALU COL MNX STL",
+          "公开"
+        ],
+        [
+          "尾矿风险潜力",
+          236,
+          "ALU COL MNX STL",
+          "公开"
+        ],
+        [
+          "酸性岩石排水管理",
+          238,
+          "COL MNX STL",
+          "部分公开"
+        ],
+        [
+          "减少食物损失和浪费承诺",
+          240,
+          "AIR BVG CNO COS FDR FOA REX RTS TRT",
+          "公开"
+        ],
+        [
+          "食物损失与浪费的影响",
+          242,
+          "AIR BVG CNO COS FDR FOA REX RTS TRT",
+          "部分公开"
+        ],
+        [
+          "化学需氧量",
+          244,
+          "CHM FRP",
+          "部分公开"
+        ],
+        [
+          "碳氢化合物泄漏",
+          246,
+          "OGR OGX OIE PIP",
+          "部分公开"
+        ],
+        [
+          "NOX 排放",
+          248,
+          "BLD CHM COM COS ELC FRP GAS HOU MUW OGR OGX STL",
+          "部分公开"
+        ],
+        [
+          "客运行业的特定氮氧化物排放",
+          250,
+          "AIR",
+          "部分公开"
+        ],
+        [
+          "货物运输的特定氮氧化物排放",
+          252,
+          "AIR",
+          "部分公开"
+        ],
+        [
+          "硫氧化物排放",
+          254,
+          "BLD CHM COL COM ELC MNX MUW OGR OGX STL",
+          "部分公开"
+        ],
+        [
+          "直接汞排放",
+          256,
+          "COM ELC MUW",
+          "部分公开"
+        ],
+        [
+          "粉尘排放",
+          258,
+          "BLD COM ELC MUW STL",
+          "部分公开"
+        ],
+        [
+          "挥发性有机化合物排放",
+          260,
+          "ARO CHM CMT ELQ IDD IEQ ITC LEG OGR OGX SEM THQ",
+          "部分公开"
+        ],
+        [
+          "可吸收有机卤素",
+          262,
+          "FRP",
+          "部分公开"
+        ]
+      ],
+      "details": [
+        "查看哪些经营场所纳入减废计划，如何衡量进展。",
+        "区分回收利用与最终处置，并单独识别危险废弃物。",
+        "按行业查看相关排放物，区分排放总量与单位产出排放量。"
+      ]
+    },
+    {
+      "id": "CSA-ENV-04",
+      "name": "环境政策与管理",
+      "section": "环境",
+      "lead": "环境承诺如何落实到经营场所和日常管理？",
+      "points": [
+        "环境政策及适用范围",
+        "管理体系认证覆盖",
+        "环境投入和违规记录"
+      ],
+      "en": "Environmental Policy & Management",
+      "page": 192,
+      "questions": [
+        [
+          "环境政策",
+          192,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM CON COS CSV CTR DHP DRG ELC ELQ FDR FOA FRP GAS HEA HOM HOU ICS IDD IEQ IMS ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP PRO PUB REI REM REX RTS SEM SOF STL TEX THQ TLS TOB TRA TRT TSV TCD",
+          "公开"
+        ],
+        [
+          "环境管理体系认证",
+          194,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM CON COS CSV CTR DHP DRG ELC ELQ FDR FOA FRP GAS HEA HOM HOU ICS IDD IEQ IMS ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP PRO PUB REI REM REX RTS SEM SOF STL TEX THQ TLS TOB TRA TRT TSV TCD",
+          "公开"
+        ],
+        [
+          "房地产投资组合的环境项目",
+          195,
+          "REI REM",
+          "公开"
+        ],
+        [
+          "环境投资回报",
+          197,
+          "AIR ALU CHM COL COM CTR DHP ELQ FRP IDD IEQ MNX OGR OGX SEM STL TRA TRT",
+          "部分公开"
+        ],
+        [
+          "环境违法行为",
+          199,
+          "AIR ALU ARO ATX AUT BLD BVG CHM CMT COL COM CON COS CTR DHP DRG ELC ELQ FOA FRP GAS HOM HOU IDD IEQ ITC LEG MNX MUW OGR OGX PIP SEM STL TEX THQ TOB TRA TRT",
+          "公开"
+        ]
+      ],
+      "details": [
+        "核对政策对自有运营及供应链的具体约束。",
+        "比较认证所覆盖的场所或业务量与全部业务。",
+        "将环境管理投入同违规次数、处罚等结果分开看。"
+      ]
+    },
+    {
+      "id": "CSA-ENV-05",
+      "name": "水资源",
+      "section": "环境",
+      "lead": "企业的水资源压力集中在哪些地点和供应环节？",
+      "points": [
+        "用水量与效率",
+        "缺水地区的运营敞口",
+        "供应商水风险管理"
+      ],
+      "en": "Water",
+      "page": 264,
+      "questions": [
+        [
+          "水资源效率管理计划",
+          264,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM COS CSV CTR DHP DRG ELC ELQ FDR FOA FRP GAS HEA HOU ICS IDD IEQ IMS ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP PUB REX RTS SEM SOF STL TCD TEX THQ TLS TOB TRA TRT TSV",
+          "公开"
+        ],
+        [
+          "用水量",
+          266,
+          "",
+          "部分公开"
+        ],
+        [
+          "水资源紧缺地区的用水量",
+          268,
+          "ALU BVG CHM COL COM CTR ELC FOA FRP MNX MUW OGR OGX STL",
+          "部分公开"
+        ],
+        [
+          "超纯水使用",
+          270,
+          "SEM",
+          "部分公开"
+        ],
+        [
+          "建筑中的节水方案",
+          272,
+          "CON HOM",
+          "部分公开"
+        ],
+        [
+          "房地产投资组合的节水计划",
+          274,
+          "REI REM",
+          "部分公开"
+        ],
+        [
+          "暴露于水资源紧缺地区",
+          276,
+          "ALU BVG CHM COL COM CTR ELC FOA FRP MNX MUW OGR OGX STL",
+          ""
+        ],
+        [
+          "水风险管理计划",
+          278,
+          "ALU BVG CHM COL COM CTR ELC FOA FRP MNX MUW OGR OGX STL",
+          "部分公开"
+        ],
+        [
+          "供应商面临的水风险",
+          280,
+          "BVG FDR FOA TEX TOB",
+          "部分公开"
+        ],
+        [
+          "供应商的水风险管理",
+          282,
+          "BVG FDR FOA TEX TOB",
+          "部分公开"
+        ]
+      ],
+      "details": [
+        "区分取水、排水和耗水，结合业务量判断效率变化。",
+        "把经营地点对应到流域水压力，单看全公司用水总量无法定位风险。",
+        "识别高风险供应商，查看如何要求改善用水管理。"
+      ]
+    },
+    {
+      "id": "CSA-ENV-06",
+      "name": "生物多样性",
+      "section": "环境",
+      "lead": "哪些业务地点对生态敏感区域有影响，企业如何应对？",
+      "points": [
+        "风险评估与地点识别",
+        "保护及无毁林承诺",
+        "避免、减缓与修复措施"
+      ],
+      "en": "Biodiversity",
+      "page": 321,
+      "questions": [
+        [
+          "生物多样性风险评估",
+          321,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM CON COS CTR DHP DRG ELC ELQ FDR FOA FRP GAS HOM HOU ICS IDD IEQ ITC MNX MTC MUW OGR OGX OIE PIP REI REM REX RTS SEM STL TEX THQ TLS TOB TRA TRT",
+          "部分公开"
+        ],
+        [
+          "生物多样性承诺",
+          324,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM CON COS CTR DHP DRG ELC ELQ FDR FOA FRP GAS HOM HOU ICS IDD IEQ ITC MNX MTC MUW OGR OGX OIE PIP REI REM REX RTS SEM STL TEX THQ TLS TOB TRA TRT",
+          "公开"
+        ],
+        [
+          "无砍伐森林承诺",
+          327,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM CON COS CTR DHP DRG ELC ELQ FDR FOA FRP GAS HOM HOU ICS IDD IEQ ITC MNX MTC MUW OGR OGX OIE PIP REI REM REX RTS SEM STL TEX THQ TLS TOB TRA TRT",
+          "公开"
+        ],
+        [
+          "生物多样性暴露与评估",
+          329,
+          "ALU BVG CNO COL COM ELC FDR FOA FRP GAS HOM MNX MUW OGR OGX PIP REI REM STL TOB TRA TRT",
+          "部分公开"
+        ],
+        [
+          "生物多样性缓解措施",
+          332,
+          "ALU BVG CNO COL COM ELC FDR FOA FRP GAS HOM MNX MUW OGR OGX PIP REI REM STL TOB TRA TRT",
+          "公开"
+        ]
+      ],
+      "details": [
+        "结合经营地点和价值链，识别对敏感区域的依赖与影响。",
+        "检查承诺涉及哪些业务、原料和供应商，以及完成期限。",
+        "优先避免影响，再降低剩余影响并修复受损生态。"
+      ]
+    },
+    {
+      "id": "CSA-ENV-07",
+      "name": "能源",
+      "section": "环境",
+      "lead": "能源管理项目是否带来了可以衡量的效率改善？",
+      "points": [
+        "能源管理计划",
+        "能源消耗与强度",
+        "可再生能源与自发电"
+      ],
+      "en": "Energy",
+      "page": 201,
+      "questions": [
+        [
+          "能源管理计划",
+          201,
+          "AIR ALU ARO ATX AUT BLD BTC BVG CHM CMT CNO COL COM CON COS CSV CTR DHP DRG ELC ELQ FDR FOA FRP GAS HEA HOM HOU ICS IDD IEQ IMS ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP PUB REI REM REX RTS SEM SOF STL TCD THQ TLS TOB TRA TRT TSV",
+          "公开"
+        ],
+        [
+          "能源消耗",
+          203,
+          "",
+          "部分公开"
+        ],
+        [
+          "能源密度",
+          206,
+          "MUW",
+          "部分公开"
+        ],
+        [
+          "数据中心效率",
+          208,
+          "IMS SOF TLS TSV",
+          "部分公开"
+        ],
+        [
+          "数据中心可再生能源占比",
+          210,
+          "IMS SOF TLS TSV",
+          "部分公开"
+        ],
+        [
+          "现场能源生成",
+          211,
+          "REI REM",
+          "部分公开"
+        ]
+      ],
+      "details": [
+        "查看用能审计发现的改进机会怎样转化为项目。",
+        "总量反映能源需求，强度还取决于产量等业务分母的变化。",
+        "区分外购与自行生产的能源，检查可再生能源占比口径。"
+      ]
+    },
+    {
+      "id": "CSA-ENV-08",
+      "name": "可持续原材料",
+      "section": "环境",
+      "lead": "企业如何追踪重点原料的来源和采购条件？",
+      "points": [
+        "主要原料与采购政策",
+        "可追溯程度及认证",
+        "行业原料和动物福利要求"
+      ],
+      "en": "Sustainable Raw Materials",
+      "page": 457,
+      "questions": [
+        [
+          "可持续农业承诺",
+          457,
+          "BVG FDR FOA TOB",
+          "公开"
+        ],
+        [
+          "农作物认证",
+          460,
+          "BVG FDR FOA TOB",
+          "部分公开"
+        ],
+        [
+          "动物福利政策",
+          462,
+          "FDR FOA REX",
+          "公开"
+        ],
+        [
+          "动物福利信息披露",
+          463,
+          "FDR FOA REX",
+          "公开"
+        ],
+        [
+          "动物产品认证",
+          464,
+          "FDR FOA REX",
+          "部分公开"
+        ],
+        [
+          "原材料政策",
+          467,
+          "ARO ATX AUT CMT CTR ELQ FRP IEQ ITC RTS SEM TEX THQ",
+          "公开"
+        ],
+        [
+          "原材料计划",
+          469,
+          "ARO ATX AUT CMT CTR ELQ IEQ ITC RTS SEM TEX THQ",
+          "公开"
+        ],
+        [
+          "植物与动物源纺织材料",
+          471,
+          "RTS TEX",
+          "部分公开"
+        ],
+        [
+          "塑料原材料",
+          474,
+          "ARO ATX AUT CMT ELQ IEQ ITC RTS TEX THQ",
+          "部分公开"
+        ],
+        [
+          "金属原材料",
+          476,
+          "ARO ATX AUT CMT ELQ IEQ ITC SEM THQ",
+          "部分公开"
+        ],
+        [
+          "再生建筑材料",
+          478,
+          "CON",
+          "部分公开"
+        ],
+        [
+          "包装产品原材料",
+          480,
+          "CTR",
+          "部分公开"
+        ],
+        [
+          "小森林所有者",
+          481,
+          "FRP",
+          "部分公开"
+        ],
+        [
+          "森林经营认证",
+          482,
+          "FRP",
+          "部分公开"
+        ],
+        [
+          "监管链认证",
+          484,
+          "FRP",
+          "部分公开"
+        ]
+      ],
+      "details": [
+        "找出产品依赖的主要原料，核对采购承诺覆盖哪些品类。",
+        "追溯原料来源，比较获得认证的采购量与相关采购总量。",
+        "按行业检查农作物、动物来源原料等特定要求。"
+      ]
+    },
+    {
+      "id": "CSA-ENV-09",
+      "name": "包装",
+      "section": "环境",
+      "lead": "包装设计与选材如何影响原料用量和回收？",
+      "points": [
+        "包装承诺与目标",
+        "材料类型及用量",
+        "塑料使用与改进"
+      ],
+      "en": "Packaging",
+      "page": 213,
+      "questions": [
+        [
+          "包装承诺",
+          213,
+          "AIR BVG CNO COS FDR FOA HOU REX RTS TEX TOB TRT",
+          "公开"
+        ],
+        [
+          "包装材料",
+          215,
+          "AIR BVG CNO COS FDR FOA HOU REX RTS TEX TOB TRT",
+          "部分公开"
+        ],
+        [
+          "塑料包装",
+          217,
+          "AIR BVG CNO COS FDR FOA HOU REX RTS TEX TOB TRT",
+          "部分公开"
+        ]
+      ],
+      "details": [
+        "看企业对减量、再利用及可回收性设定了哪些期限。",
+        "按材料拆分包装重量，明确统计覆盖的产品。",
+        "对照原生塑料用量和再生材料使用情况，判断替代进展。"
+      ]
+    },
+    {
+      "id": "CSA-ENV-10",
+      "name": "脱碳战略",
+      "section": "环境",
+      "lead": "融资与投资组合怎样减少对高碳业务的依赖？",
+      "points": [
+        "投融资排放与核算范围",
+        "净零目标与进度",
+        "煤炭和非常规油气政策"
+      ],
+      "en": "Decarbonization Strategy",
+      "page": 434,
+      "questions": [
+        [
+          "资助排放的净零目标",
+          434,
+          "BNK FBN INS",
+          "公开"
+        ],
+        [
+          "范围3融资绝对排放量",
+          437,
+          "BNK FBN INS",
+          "部分公开"
+        ],
+        [
+          "煤炭融资政策",
+          439,
+          "BNK FBN",
+          "公开"
+        ],
+        [
+          "煤炭投资政策",
+          442,
+          "BNK FBN INS",
+          "公开"
+        ],
+        [
+          "煤炭再保险/保险承保政策",
+          445,
+          "FBN INS",
+          "公开"
+        ],
+        [
+          "非常规油气融资政策",
+          448,
+          "BNK FBN",
+          "公开"
+        ],
+        [
+          "非常规油气投资政策",
+          451,
+          "BNK FBN INS",
+          "公开"
+        ],
+        [
+          "非常规油气再保险/保险承保政策",
+          454,
+          "FBN INS",
+          "公开"
+        ]
+      ],
+      "details": [
+        "区分金融机构自身运营排放与投融资组合带来的排放。",
+        "查看净零目标覆盖哪些资产类别和行业，以及中期进度。",
+        "核对融资限制涉及的活动、门槛、例外及退出时间表。"
+      ]
+    },
+    {
+      "id": "CSA-SOC-01",
+      "name": "人力资本管理",
+      "section": "社会",
+      "lead": "人才投入、员工发展与留任表现有什么关系？",
+      "points": [
+        "培训投入与职业发展",
+        "招聘及离职趋势",
+        "绩效激励与员工福祉"
+      ],
+      "en": "Human Capital Management",
+      "page": 511,
+      "questions": [
+        [
+          "培训与发展投入",
+          511,
+          "",
+          "部分公开"
+        ],
+        [
+          "员工发展计划",
+          513,
+          "",
+          "公开"
+        ],
+        [
+          "人力资本投资回报率",
+          515,
+          "",
+          "公开"
+        ],
+        [
+          "招聘",
+          517,
+          "",
+          "部分公开"
+        ],
+        [
+          "员工流失率",
+          519,
+          "",
+          "部分公开"
+        ],
+        [
+          "绩效评估类型",
+          521,
+          "",
+          "公开"
+        ],
+        [
+          "员工长期激励措施",
+          523,
+          "",
+          "部分公开"
+        ],
+        [
+          "员工支持计划",
+          525,
+          "",
+          "公开"
+        ],
+        [
+          "员工幸福感趋势",
+          527,
+          "",
+          "部分公开"
+        ]
+      ],
+      "details": [
+        "区分培训时数与支出，并观察发展项目如何支持岗位能力。",
+        "对照新增招聘、内部填补和主动离职，判断人员流动。",
+        "关注绩效评估、激励安排和员工体验如何被跟踪。"
+      ]
+    },
+    {
+      "id": "CSA-SOC-02",
+      "name": "职业健康与安全",
+      "section": "社会",
+      "lead": "安全制度是否覆盖承包商，伤害记录能否按同一口径比较？",
+      "points": [
+        "职业健康安全计划",
+        "员工与承包商伤害率",
+        "死亡事故与缺勤"
+      ],
+      "en": "Occupational Health & Safety",
+      "page": 529,
+      "questions": [
+        [
+          "职业健康安全政策",
+          529,
+          "",
+          "公开"
+        ],
+        [
+          "职业健康安全（OHS）计划",
+          531,
+          "",
+          "公开"
+        ],
+        [
+          "缺勤率",
+          532,
+          "AIR BNK CNO CSV FBN IMS INS PRO PUB REI REM SEM SOF THQ TSV",
+          "部分公开"
+        ],
+        [
+          "死亡人数",
+          534,
+          "ALU ARO ATX AUT BLD BTC BVG CHM CMT COL COM CON COS CTR DHP DRG ELC ELQ FDR FOA FRP GAS HOM HOU ICS IDD IEQ ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP REI REM REX RTS STL TCD TEX TOB TRA TRT",
+          "部分公开"
+        ],
+        [
+          "损失工时工伤率（LTIFR）- 员工",
+          535,
+          "ALU ARO ATX AUT BLD BTC BVG CHM CMT COL COM CON COS CTR DHP DRG ELC ELQ FDR FOA FRP GAS HOM HOU ICS IDD IEQ ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP REI REM REX RTS STL TCD TEX TOB TRA TRT",
+          "公开"
+        ],
+        [
+          "损失工时工伤率（LTIFR）- 承包商",
+          538,
+          "ALU ARO ATX AUT BLD BTC BVG CHM CMT COL COM CON COS CTR DHP DRG ELC ELQ FDR FOA FRP GAS HOM HOU ICS IDD IEQ ITC LEG LIF MNX MTC MUW OGR OGX OIE PIP REI REM REX RTS STL TCD TEX TOB TRA TRT",
+          "部分公开"
+        ],
+        [
+          "可记录总伤害频率（TRIFR）——员工",
+          541,
+          "ALU COL FRP MNX OGR OGX STL",
+          "公开"
+        ],
+        [
+          "承包商可记录总伤害频率（TRIFR）",
+          543,
+          "ALU COL FRP MNX OGR OGX STL",
+          "部分公开"
+        ],
+        [
+          "过程安全事件 – 一级",
+          545,
+          "CHM COL MNX OGR OGX",
+          "部分公开"
+        ]
+      ],
+      "details": [
+        "看危险源识别、风险控制和事故调查如何组织。",
+        "分别核对员工与承包商的伤害记录、工时和比率口径。",
+        "死亡事故按人数记录，缺勤则需明确损失时间和应工作时间。"
+      ]
+    },
+    {
+      "id": "CSA-SOC-03",
+      "name": "劳工实践",
+      "section": "社会",
+      "lead": "劳动政策怎样保障员工获得公平待遇？",
+      "points": [
+        "劳动承诺与实施项目",
+        "反歧视和反骚扰",
+        "薪酬差异与集体谈判"
+      ],
+      "en": "Labor Practices",
+      "page": 486,
+      "questions": [
+        [
+          "劳动实践承诺",
+          486,
+          "",
+          "公开"
+        ],
+        [
+          "劳动实践项目",
+          488,
+          "",
+          "公开"
+        ],
+        [
+          "歧视与骚扰",
+          490,
+          "",
+          "公开"
+        ],
+        [
+          "员工构成：性别",
+          492,
+          "",
+          "部分公开"
+        ],
+        [
+          "员工构成：种族/民族与国籍",
+          495,
+          "",
+          "部分公开"
+        ],
+        [
+          "性别薪酬指标",
+          498,
+          "",
+          "部分公开"
+        ],
+        [
+          "劳动力工会与集体谈判覆盖范围",
+          501,
+          "",
+          "公开"
+        ]
+      ],
+      "details": [
+        "从工时、工资和结社等承诺追踪到执行程序。",
+        "核对防范、申诉、调查及纠正机制。",
+        "分别看不同群体薪酬差距与集体谈判协议覆盖比例。"
+      ]
+    },
+    {
+      "id": "CSA-SOC-04",
+      "name": "人权",
+      "section": "社会",
+      "lead": "企业在哪里可能影响人权，发现问题后如何补救？",
+      "points": [
+        "政策承诺及覆盖范围",
+        "尽职调查与风险评估",
+        "缓解措施和补救"
+      ],
+      "en": "Human Rights",
+      "page": 502,
+      "questions": [
+        [
+          "人权承诺",
+          502,
+          "",
+          "公开"
+        ],
+        [
+          "人权尽职调查流程",
+          505,
+          "",
+          "公开"
+        ],
+        [
+          "人权评估",
+          507,
+          "",
+          "部分公开"
+        ],
+        [
+          "人权缓解与补救",
+          509,
+          "",
+          "公开"
+        ]
+      ],
+      "details": [
+        "识别承诺覆盖哪些员工、供应商和其他业务关系。",
+        "了解如何发现高风险地区、活动及受影响群体。",
+        "查看如何预防潜在损害、纠正实际损害并跟踪结果。"
+      ]
+    },
+    {
+      "id": "CSA-SOC-05",
+      "name": "客户关系",
+      "section": "社会",
+      "lead": "公司如何识别客户的需求并检验服务质量？",
+      "points": [
+        "客户关系管理",
+        "满意度与反馈处理",
+        "负责任的营销"
+      ],
+      "en": "Customer Relations",
+      "page": 580,
+      "questions": [
+        [
+          "租户健康与福利计划",
+          580,
+          "REI REM",
+          "公开"
+        ],
+        [
+          "租户健康与福利措施",
+          582,
+          "REI REM",
+          "公开"
+        ],
+        [
+          "线上策略与线上客户",
+          584,
+          "AIR BVG CMT CNO COS CSV DHP ELQ FDR FOA HOU IDD IEQ IMS ITC LEG PUB REX RTS SOF TCD TEX THQ TLS TOB TRA TRT TSV",
+          "部分公开"
+        ],
+        [
+          "客户关系管理",
+          586,
+          "AIR ALU AUT BLD BNK BVG CHM CMT CNO COM CON COS CSV CTR DHP ELC ELQ FBN FDR FOA FRP GAS HOU ICS IDD IEQ IMS INS ITC LEG MUW OIE PIP PRO PUB REX RTS SEM SOF STL TCD TEX THQ TLS TOB TRA TRT TSV",
+          "公开"
+        ],
+        [
+          "客户满意度",
+          588,
+          "AIR ALU AUT BLD BNK BVG CHM CMT CNO COM CON COS CSV CTR DHP ELC ELQ FBN FDR FOA FRP GAS HEA HOU ICS IDD IEQ IMS INS ITC LEG LIF MTC MUW OIE PIP PRO PUB REI REM REX RTS SEM SOF STL TCD TEX THQ TLS TOB TRA TRT TSV",
+          "部分公开"
+        ],
+        [
+          "道德营销承诺",
+          590,
+          "BTC DRG HEA LIF MTC",
+          "公开"
+        ],
+        [
+          "道德营销表现",
+          592,
+          "BTC DRG LIF MTC",
+          "部分公开"
+        ],
+        [
+          "广告伦理准则",
+          593,
+          "IMS PUB",
+          "公开"
+        ],
+        [
+          "道德营销与广告",
+          595,
+          "AIR AUT BVG CNO COS CSV DHP HOU LEG PUB REX RTS TEX TOB",
+          "公开"
+        ],
+        [
+          "内容审核政策",
+          596,
+          "IMS",
+          "公开"
+        ],
+        [
+          "编辑政策",
+          598,
+          "PUB",
+          "公开"
+        ],
+        [
+          "儿童保护",
+          600,
+          "IMS PUB",
+          "公开"
+        ]
+      ],
+      "details": [
+        "不同业务的客户接触点不同，例如线上服务或租户服务。",
+        "看满意度如何测量、覆盖哪些客户、意见如何跟进。",
+        "关注广告与产品信息的审查，特定行业还涉及儿童保护。"
+      ]
+    },
+    {
+      "id": "CSA-SOC-06",
+      "name": "社区关系",
+      "section": "社会",
+      "lead": "项目会如何影响当地居民，如何让社区参与决策？",
+      "points": [
+        "社区沟通与协商",
+        "项目对当地生活的影响",
+        "参与计划和当地就业"
+      ],
+      "en": "Community Relations",
+      "page": 606,
+      "questions": [
+        [
+          "可负担性与可获取性",
+          606,
+          "ELC GAS MUW",
+          "公开"
+        ],
+        [
+          "社会矿山关闭计划",
+          608,
+          "ALU COL MNX STL",
+          "部分公开"
+        ],
+        [
+          "矿山关闭规划",
+          610,
+          "ALU COL MNX STL",
+          "部分公开"
+        ],
+        [
+          "社区积极参与",
+          612,
+          "ALU COL FRP MNX OGX PIP STL",
+          "部分公开"
+        ],
+        [
+          "社区咨询框架与实施",
+          613,
+          "ALU COL FRP MNX OGX PIP STL",
+          "部分公开"
+        ],
+        [
+          "搬迁计划",
+          615,
+          "ALU COL FRP MNX OGX PIP STL",
+          "部分公开"
+        ],
+        [
+          "原住民与文化保护",
+          617,
+          "ALU COL FRP MNX OGX PIP STL",
+          "部分公开"
+        ],
+        [
+          "安保力量",
+          619,
+          "ALU COL MNX OGX STL",
+          "部分公开"
+        ],
+        [
+          "本地就业",
+          621,
+          "ALU COL FRP MNX OGX PIP STL",
+          "部分公开"
+        ],
+        [
+          "手工小规模采矿",
+          622,
+          "MNX",
+          "部分公开"
+        ],
+        [
+          "社会融合项目",
+          624,
+          "HOM REI REM",
+          "部分公开"
+        ],
+        [
+          "利益相关方参与政策",
+          626,
+          "CHM CNO COM CTR ELC GAS MUW OGR OIE REI REM REX TLS TRA TRT",
+          "公开"
+        ],
+        [
+          "利益相关方参与计划",
+          628,
+          "CHM CNO COM CTR ELC GAS MUW OGR OIE REI REM REX TLS TRA TRT",
+          "公开"
+        ]
+      ],
+      "details": [
+        "关注受影响社区何时参与决策，诉求如何处理。",
+        "结合行业识别搬迁、矿山关闭或文化保护等具体影响。",
+        "看企业如何通过项目、就业和协商回应本地需求。"
+      ]
+    },
+    {
+      "id": "CSA-SOC-07",
+      "name": "隐私保护",
+      "section": "社会",
+      "lead": "客户知道企业收集了哪些数据、又如何使用吗？",
+      "points": [
+        "客户隐私保护",
+        "数据使用目的",
+        "信息告知与客户选择"
+      ],
+      "en": "Privacy Protection",
+      "page": 601,
+      "questions": [
+        [
+          "隐私政策：系统/程序",
+          601,
+          "AIR AUT BNK BTC CMT CNO COS CSV DHP DRG ELC FBN FDR GAS HEA HOU IMS INS ITC LEG LIF MTC MUW PRO PUB REX RTS SEM SOF TCD TEX THQ TLS TRA TRT TSV",
+          "公开"
+        ],
+        [
+          "客户隐私信息",
+          603,
+          "AIR AUT BNK BTC CMT CNO COS CSV DHP DRG ELC FBN FDR GAS HEA HOU IMS INS ITC LEG LIF MTC MUW PRO PUB REX RTS SEM SOF TCD TEX THQ TLS TRA TRT TSV",
+          "公开"
+        ],
+        [
+          "客户数据的使用",
+          605,
+          "IMS PUB SOF TLS TSV",
+          "公开"
+        ]
+      ],
+      "details": [
+        "检查隐私政策如何落实到数据访问、保存和保护程序。",
+        "区分提供服务所需的用途与其他用途。",
+        "关注客户能否知情、作出选择并管理授权。"
+      ]
+    },
+    {
+      "id": "CSA-SOC-08",
+      "name": "社会医疗保健贡献",
+      "section": "社会",
+      "lead": "产品和服务能否让医疗资源有限的群体受益？",
+      "points": [
+        "医疗产品可及性与定价",
+        "当地能力与合作伙伴",
+        "项目覆盖和影响"
+      ],
+      "en": "Contribution to Societal Healthcare",
+      "page": 558,
+      "questions": [
+        [
+          "医疗保健项目（产品与药物）可及性",
+          558,
+          "BTC DRG",
+          "公开"
+        ],
+        [
+          "地方能力建设",
+          560,
+          "BTC DRG",
+          "部分公开"
+        ],
+        [
+          "医疗保健可及性伙伴关系",
+          562,
+          "HEA MTC",
+          "公开"
+        ],
+        [
+          "医疗保健可及性项目",
+          564,
+          "HEA",
+          "公开"
+        ],
+        [
+          "医疗保健可及性的影响",
+          566,
+          "BTC DRG",
+          "部分公开"
+        ],
+        [
+          "医疗保健项目可及性（产品）",
+          567,
+          "MTC",
+          "公开"
+        ],
+        [
+          "公平定价",
+          569,
+          "BTC DRG",
+          "部分公开"
+        ],
+        [
+          "科研可及性与透明度",
+          571,
+          "BTC DRG MTC",
+          "公开"
+        ]
+      ],
+      "details": [
+        "考察目标群体能否获得并负担相关产品和服务。",
+        "了解当地医疗能力建设及合作伙伴的分工。",
+        "区分项目覆盖人数和获得医疗服务后的实际改善。"
+      ]
+    },
+    {
+      "id": "CSA-SOC-09",
+      "name": "普惠金融",
+      "section": "社会",
+      "lead": "金融服务怎样覆盖以往难以获得服务的群体？",
+      "points": [
+        "普惠金融承诺",
+        "产品与服务覆盖",
+        "金融教育等非金融支持"
+      ],
+      "en": "Financial Inclusion",
+      "page": 573,
+      "questions": [
+        [
+          "普惠金融承诺",
+          573,
+          "BNK FBN INS",
+          "公开"
+        ],
+        [
+          "普惠金融产品与服务",
+          575,
+          "BNK FBN INS",
+          "公开"
+        ],
+        [
+          "普惠金融——非金融支持",
+          577,
+          "BNK FBN INS",
+          "公开"
+        ]
+      ],
+      "details": [
+        "识别传统服务未能充分覆盖的群体及服务目标。",
+        "查看可负担的账户、信贷或其他产品覆盖哪些人。",
+        "关注金融教育与咨询能否帮助使用者理解和使用服务。"
+      ]
+    },
+    {
+      "id": "CSA-SOC-10",
+      "name": "健康与营养",
+      "section": "社会",
+      "lead": "企业如何把营养承诺落实到产品组合？",
+      "points": [
+        "健康与营养政策",
+        "研发和改良计划",
+        "相关产品的收入"
+      ],
+      "en": "Health & Nutrition",
+      "page": 547,
+      "questions": [
+        [
+          "健康与营养政策",
+          547,
+          "BVG FDR FOA",
+          "公开"
+        ],
+        [
+          "健康与营养计划",
+          549,
+          "BVG FDR FOA",
+          "公开"
+        ],
+        [
+          "健康与营养收入",
+          551,
+          "BVG FDR FOA",
+          "部分公开"
+        ]
+      ],
+      "details": [
+        "核对企业承诺改善哪些营养成分和产品类别。",
+        "从配方调整和新品研发查看承诺的落实。",
+        "先明确健康产品的认定标准，再看其收入占比。"
+      ]
+    },
+    {
+      "id": "CSA-SOC-11",
+      "name": "交通安全",
+      "section": "社会",
+      "lead": "出行安全如何管理，事故结果如何跟踪？",
+      "points": [
+        "安全管理体系",
+        "事故发生率",
+        "乘客死亡人数"
+      ],
+      "en": "Transportation Safety",
+      "page": 554,
+      "questions": [
+        [
+          "安全管理系统",
+          554,
+          "AIR TRA",
+          "公开"
+        ],
+        [
+          "事故率",
+          556,
+          "AIR",
+          "部分公开"
+        ],
+        [
+          "乘客死亡人数",
+          557,
+          "AIR TRA",
+          "公开"
+        ]
+      ],
+      "details": [
+        "查看安全责任、操作规范及事件调查如何落实。",
+        "明确事故定义及按运输里程等折算的统计口径。",
+        "单独核对乘客死亡人数与统计覆盖范围。"
+      ]
+    },
+    {
+      "id": "CSA-SOC-12",
+      "name": "低风险烟草产品",
+      "section": "社会",
+      "lead": "企业如何区分不同烟草产品并说明替代产品的情况？",
+      "points": [
+        "产品类别",
+        "分年销售收入",
+        "销售收入占比"
+      ],
+      "en": "Reduced Risk Tobacco Products",
+      "page": 630,
+      "questions": [
+        [
+          "烟草替代品与低风险产品",
+          630,
+          "TOB",
+          "公开"
+        ]
+      ],
+      "details": [
+        "按问卷定义区分经批准的尼古丁产品、电子烟、加热不燃烧产品及其他符合定义的类别。",
+        "按类别列示 2022 至 2025 财年的销售收入，注明币种和公开出处。",
+        "以替代品和减害产品年收入为分子，烟草和尼古丁相关产品年总收入为分母。"
+      ]
+    }
+  ],
+  "industries": [
+    {
+      "code": "AIR",
+      "name": "航空公司",
+      "en": "Airlines",
+      "page": 3,
+      "totals": [
+        30,
+        33,
+        37
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 3,
+        "1": 5,
+        "5": 2,
+        "2": 4,
+        "4": 4,
+        "9": 1,
+        "15": 3,
+        "18": 1,
+        "20": 3,
+        "14": 4,
+        "16": 2,
+        "12": 11,
+        "17": 2,
+        "13": 7,
+        "24": 6,
+        "25": 4,
+        "22": 10,
+        "23": 3,
+        "32": 7,
+        "26": 5,
+        "28": 2
+      }
+    },
+    {
+      "code": "ALU",
+      "name": "铝",
+      "en": "Aluminum",
+      "page": 4,
+      "totals": [
+        31,
+        37,
+        32
+      ],
+      "points": {
+        "8": 1,
+        "0": 7,
+        "6": 2,
+        "3": 3,
+        "1": 7,
+        "5": 2,
+        "2": 4,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 3,
+        "18": 3,
+        "14": 6,
+        "16": 6,
+        "12": 14,
+        "17": 4,
+        "13": 1,
+        "24": 4,
+        "25": 5,
+        "22": 6,
+        "23": 8,
+        "26": 2,
+        "27": 7
+      }
+    },
+    {
+      "code": "ARO",
+      "name": "航空航天与国防",
+      "en": "Aerospace & Defense",
+      "page": 5,
+      "totals": [
+        40,
+        30,
+        30
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 6,
+        "1": 8,
+        "5": 2,
+        "2": 6,
+        "4": 3,
+        "9": 1,
+        "10": 2,
+        "15": 3,
+        "18": 1,
+        "14": 3,
+        "16": 1,
+        "12": 10,
+        "17": 3,
+        "13": 7,
+        "19": 2,
+        "24": 6,
+        "25": 6,
+        "22": 10,
+        "23": 8
+      }
+    },
+    {
+      "code": "ATX",
+      "name": "汽车零部件",
+      "en": "Auto Components",
+      "page": 6,
+      "totals": [
+        33,
+        39,
+        28
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 3,
+        "1": 6,
+        "5": 2,
+        "2": 3,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "10": 3,
+        "15": 4,
+        "18": 2,
+        "14": 2,
+        "16": 2,
+        "12": 15,
+        "17": 2,
+        "13": 8,
+        "19": 4,
+        "24": 5,
+        "25": 4,
+        "22": 11,
+        "23": 8
+      }
+    },
+    {
+      "code": "AUT",
+      "name": "汽车",
+      "en": "Automobiles",
+      "page": 7,
+      "totals": [
+        34,
+        34,
+        32
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 3,
+        "1": 6,
+        "5": 2,
+        "2": 4,
+        "7": 1,
+        "4": 2,
+        "9": 1,
+        "10": 3,
+        "15": 2,
+        "18": 2,
+        "14": 2,
+        "16": 1,
+        "12": 12,
+        "17": 2,
+        "13": 11,
+        "19": 2,
+        "24": 5,
+        "25": 4,
+        "22": 9,
+        "23": 7,
+        "26": 5,
+        "28": 2
+      }
+    },
+    {
+      "code": "BLD",
+      "name": "建筑产品",
+      "en": "Building Products",
+      "page": 8,
+      "totals": [
+        33,
+        38,
+        29
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 3,
+        "1": 7,
+        "5": 2,
+        "2": 5,
+        "4": 2,
+        "9": 1,
+        "10": 2,
+        "15": 5,
+        "18": 2,
+        "14": 6,
+        "16": 2,
+        "12": 12,
+        "17": 3,
+        "13": 8,
+        "24": 6,
+        "25": 5,
+        "22": 10,
+        "23": 6,
+        "26": 2
+      }
+    },
+    {
+      "code": "BNK",
+      "name": "银行",
+      "en": "Banks",
+      "page": 9,
+      "totals": [
+        51,
+        16,
+        33
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 9,
+        "1": 9,
+        "5": 3,
+        "7": 3,
+        "4": 5,
+        "11": 9,
+        "9": 1,
+        "12": 9,
+        "21": 7,
+        "18": 0,
+        "14": 0,
+        "16": 0,
+        "24": 6,
+        "25": 4,
+        "22": 8,
+        "23": 2,
+        "30": 6,
+        "26": 3,
+        "28": 4
+      }
+    },
+    {
+      "code": "BTC",
+      "name": "生物科技",
+      "en": "Biotechnology",
+      "page": 10,
+      "totals": [
+        39,
+        18,
+        43
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 4,
+        "1": 6,
+        "5": 2,
+        "2": 4,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "10": 6,
+        "15": 2,
+        "18": 1,
+        "14": 3,
+        "16": 1,
+        "12": 5,
+        "17": 3,
+        "13": 3,
+        "24": 4,
+        "25": 3,
+        "22": 13,
+        "23": 4,
+        "29": 13,
+        "26": 4,
+        "28": 2
+      }
+    },
+    {
+      "code": "BVG",
+      "name": "饮料",
+      "en": "Beverages",
+      "page": 11,
+      "totals": [
+        30,
+        36,
+        34
+      ],
+      "points": {
+        "8": 1,
+        "0": 6,
+        "6": 2,
+        "3": 3,
+        "1": 4,
+        "5": 2,
+        "2": 7,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 3,
+        "18": 2,
+        "20": 5,
+        "14": 4,
+        "16": 7,
+        "12": 7,
+        "17": 4,
+        "19": 4,
+        "24": 5,
+        "25": 6,
+        "22": 7,
+        "23": 5,
+        "31": 5,
+        "26": 6
+      }
+    },
+    {
+      "code": "CHM",
+      "name": "化工",
+      "en": "Chemicals",
+      "page": 12,
+      "totals": [
+        29,
+        38,
+        33
+      ],
+      "points": {
+        "8": 1,
+        "0": 7,
+        "6": 2,
+        "3": 3,
+        "1": 7,
+        "5": 2,
+        "2": 2,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 3,
+        "18": 3,
+        "14": 9,
+        "16": 5,
+        "12": 9,
+        "17": 3,
+        "13": 6,
+        "24": 5,
+        "25": 5,
+        "22": 10,
+        "23": 8,
+        "26": 2,
+        "27": 3
+      }
+    },
+    {
+      "code": "CMT",
+      "name": "通信设备",
+      "en": "Communications Equipment",
+      "page": 13,
+      "totals": [
+        34,
+        36,
+        30
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 4,
+        "1": 5,
+        "5": 2,
+        "2": 6,
+        "7": 2,
+        "4": 3,
+        "9": 1,
+        "15": 4,
+        "18": 2,
+        "14": 3,
+        "16": 2,
+        "12": 9,
+        "17": 3,
+        "13": 10,
+        "19": 3,
+        "24": 5,
+        "25": 3,
+        "22": 11,
+        "23": 4,
+        "26": 4,
+        "28": 3
+      }
+    },
+    {
+      "code": "CNO",
+      "name": "博彩",
+      "en": "Casinos & Gaming",
+      "page": 14,
+      "totals": [
+        39,
+        22,
+        39
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 3,
+        "3": 4,
+        "1": 9,
+        "5": 4,
+        "2": 3,
+        "7": 3,
+        "4": 3,
+        "9": 1,
+        "15": 2,
+        "18": 2,
+        "20": 2,
+        "14": 4,
+        "16": 1,
+        "12": 8,
+        "17": 2,
+        "13": 1,
+        "24": 5,
+        "25": 4,
+        "22": 10,
+        "23": 4,
+        "26": 8,
+        "28": 4,
+        "27": 4
+      }
+    },
+    {
+      "code": "COL",
+      "name": "煤炭与消耗性燃料",
+      "en": "Coal & Consumable Fuels",
+      "page": 15,
+      "totals": [
+        33,
+        37,
+        30
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 4,
+        "1": 8,
+        "5": 3,
+        "2": 3,
+        "7": 2,
+        "4": 1,
+        "9": 1,
+        "15": 4,
+        "18": 1,
+        "14": 9,
+        "16": 4,
+        "12": 15,
+        "17": 3,
+        "13": 1,
+        "24": 4,
+        "25": 3,
+        "22": 5,
+        "23": 7,
+        "27": 11
+      }
+    },
+    {
+      "code": "COM",
+      "name": "建筑材料",
+      "en": "Construction Materials",
+      "page": 16,
+      "totals": [
+        29,
+        39,
+        32
+      ],
+      "points": {
+        "8": 1,
+        "0": 7,
+        "6": 2,
+        "3": 3,
+        "1": 7,
+        "5": 2,
+        "2": 2,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 3,
+        "18": 3,
+        "14": 9,
+        "16": 6,
+        "12": 10,
+        "17": 5,
+        "13": 3,
+        "24": 5,
+        "25": 5,
+        "22": 9,
+        "23": 9,
+        "26": 2,
+        "27": 2
+      }
+    },
+    {
+      "code": "CON",
+      "name": "建筑与工程",
+      "en": "Construction & Engineering",
+      "page": 17,
+      "totals": [
+        34,
+        33,
+        33
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 5,
+        "1": 8,
+        "5": 2,
+        "2": 5,
+        "4": 2,
+        "9": 1,
+        "15": 5,
+        "18": 2,
+        "14": 3,
+        "16": 2,
+        "12": 12,
+        "17": 3,
+        "13": 4,
+        "19": 2,
+        "24": 7,
+        "25": 5,
+        "22": 11,
+        "23": 8,
+        "26": 2
+      }
+    },
+    {
+      "code": "COS",
+      "name": "个人用品",
+      "en": "Personal Products",
+      "page": 18,
+      "totals": [
+        32,
+        33,
+        35
+      ],
+      "points": {
+        "8": 1,
+        "0": 6,
+        "6": 2,
+        "3": 3,
+        "1": 5,
+        "5": 2,
+        "2": 6,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "10": 2,
+        "15": 3,
+        "18": 2,
+        "20": 4,
+        "14": 6,
+        "16": 2,
+        "12": 7,
+        "17": 3,
+        "13": 6,
+        "24": 6,
+        "25": 4,
+        "22": 8,
+        "23": 6,
+        "26": 8,
+        "28": 3
+      }
+    },
+    {
+      "code": "CSV",
+      "name": "多元化消费服务",
+      "en": "Diversified Consumer Services",
+      "page": 19,
+      "totals": [
+        38,
+        19,
+        43
+      ],
+      "points": {
+        "8": 1,
+        "0": 10,
+        "6": 3,
+        "3": 7,
+        "1": 9,
+        "5": 2,
+        "7": 2,
+        "4": 3,
+        "9": 1,
+        "15": 4,
+        "18": 2,
+        "14": 1,
+        "16": 1,
+        "12": 10,
+        "13": 1,
+        "24": 6,
+        "25": 5,
+        "22": 13,
+        "23": 5,
+        "26": 9,
+        "28": 5
+      }
+    },
+    {
+      "code": "CTR",
+      "name": "容器与包装",
+      "en": "Containers & Packaging",
+      "page": 20,
+      "totals": [
+        32,
+        37,
+        31
+      ],
+      "points": {
+        "8": 1,
+        "0": 7,
+        "6": 2,
+        "3": 3,
+        "1": 7,
+        "5": 2,
+        "2": 5,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 3,
+        "18": 2,
+        "14": 3,
+        "16": 5,
+        "12": 11,
+        "17": 3,
+        "13": 7,
+        "19": 3,
+        "24": 5,
+        "25": 5,
+        "22": 10,
+        "23": 7,
+        "26": 2,
+        "27": 2
+      }
+    },
+    {
+      "code": "DHP",
+      "name": "耐用消费品",
+      "en": "Household Durables",
+      "page": 21,
+      "totals": [
+        36,
+        30,
+        34
+      ],
+      "points": {
+        "8": 1,
+        "0": 7,
+        "6": 2,
+        "3": 4,
+        "1": 5,
+        "5": 2,
+        "2": 6,
+        "7": 2,
+        "4": 3,
+        "9": 1,
+        "10": 3,
+        "15": 4,
+        "18": 3,
+        "14": 3,
+        "16": 2,
+        "12": 8,
+        "17": 2,
+        "13": 8,
+        "24": 5,
+        "25": 4,
+        "22": 10,
+        "23": 4,
+        "26": 8,
+        "28": 3
+      }
+    },
+    {
+      "code": "DRG",
+      "name": "制药",
+      "en": "Pharmaceuticals",
+      "page": 22,
+      "totals": [
+        39,
+        18,
+        43
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 3,
+        "1": 6,
+        "5": 2,
+        "2": 4,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "10": 7,
+        "15": 2,
+        "18": 2,
+        "14": 3,
+        "16": 2,
+        "12": 4,
+        "17": 2,
+        "13": 3,
+        "24": 4,
+        "25": 3,
+        "22": 12,
+        "23": 4,
+        "29": 13,
+        "26": 5,
+        "28": 2
+      }
+    },
+    {
+      "code": "ELC",
+      "name": "电力公用事业",
+      "en": "Electric Utilities",
+      "page": 23,
+      "totals": [
+        23,
+        45,
+        32
+      ],
+      "points": {
+        "8": 1,
+        "0": 6,
+        "6": 2,
+        "3": 3,
+        "1": 3,
+        "5": 2,
+        "2": 2,
+        "4": 3,
+        "9": 1,
+        "15": 4,
+        "18": 1,
+        "14": 7,
+        "16": 6,
+        "12": 11,
+        "17": 4,
+        "13": 12,
+        "24": 4,
+        "25": 3,
+        "22": 8,
+        "23": 6,
+        "26": 2,
+        "28": 2,
+        "27": 7
+      }
+    },
+    {
+      "code": "ELQ",
+      "name": "电气部件与设备",
+      "en": "Electrical Components & Equipment",
+      "page": 24,
+      "totals": [
+        35,
+        35,
+        30
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 3,
+        "1": 7,
+        "5": 2,
+        "2": 7,
+        "4": 2,
+        "9": 1,
+        "10": 2,
+        "15": 4,
+        "18": 3,
+        "14": 3,
+        "16": 1,
+        "12": 10,
+        "17": 3,
+        "13": 8,
+        "19": 3,
+        "24": 5,
+        "25": 4,
+        "22": 11,
+        "23": 7,
+        "26": 3
+      }
+    },
+    {
+      "code": "FBN",
+      "name": "多元金融服务与资本市场",
+      "en": "Diversified Financial Services and Capital Markets",
+      "page": 25,
+      "totals": [
+        51,
+        16,
+        33
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 9,
+        "1": 9,
+        "5": 3,
+        "7": 3,
+        "4": 5,
+        "11": 9,
+        "9": 1,
+        "12": 8,
+        "21": 8,
+        "18": 0,
+        "14": 0,
+        "16": 0,
+        "24": 6,
+        "25": 4,
+        "22": 9,
+        "23": 2,
+        "30": 5,
+        "26": 3,
+        "28": 4
+      }
+    },
+    {
+      "code": "FDR",
+      "name": "食品与主要用品零售",
+      "en": "Food & Staples Retailing",
+      "page": 26,
+      "totals": [
+        33,
+        34,
+        33
+      ],
+      "points": {
+        "8": 1,
+        "0": 7,
+        "6": 2,
+        "3": 3,
+        "1": 4,
+        "5": 2,
+        "2": 6,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "10": 3,
+        "15": 2,
+        "18": 2,
+        "20": 4,
+        "14": 5,
+        "16": 3,
+        "12": 9,
+        "17": 3,
+        "13": 1,
+        "19": 5,
+        "24": 6,
+        "25": 4,
+        "22": 7,
+        "23": 5,
+        "31": 6,
+        "26": 3,
+        "28": 2
+      }
+    },
+    {
+      "code": "FOA",
+      "name": "食品",
+      "en": "Food Products",
+      "page": 27,
+      "totals": [
+        32,
+        37,
+        31
+      ],
+      "points": {
+        "8": 1,
+        "0": 6,
+        "6": 2,
+        "3": 3,
+        "1": 4,
+        "5": 2,
+        "2": 6,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "10": 3,
+        "15": 2,
+        "18": 2,
+        "20": 4,
+        "14": 5,
+        "16": 6,
+        "12": 8,
+        "17": 5,
+        "19": 5,
+        "24": 6,
+        "25": 5,
+        "22": 7,
+        "23": 6,
+        "31": 5,
+        "26": 2
+      }
+    },
+    {
+      "code": "FRP",
+      "name": "纸业与林产品",
+      "en": "Paper & Forest Products",
+      "page": 28,
+      "totals": [
+        31,
+        37,
+        32
+      ],
+      "points": {
+        "8": 1,
+        "0": 7,
+        "6": 2,
+        "3": 3,
+        "1": 7,
+        "5": 2,
+        "2": 4,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 2,
+        "18": 2,
+        "14": 4,
+        "16": 5,
+        "12": 8,
+        "17": 6,
+        "13": 5,
+        "19": 5,
+        "24": 5,
+        "25": 6,
+        "22": 7,
+        "23": 7,
+        "26": 2,
+        "27": 5
+      }
+    },
+    {
+      "code": "GAS",
+      "name": "燃气公用事业",
+      "en": "Gas Utilities",
+      "page": 29,
+      "totals": [
+        26,
+        38,
+        36
+      ],
+      "points": {
+        "8": 1,
+        "0": 7,
+        "6": 2,
+        "3": 3,
+        "1": 3,
+        "5": 3,
+        "2": 3,
+        "4": 3,
+        "9": 1,
+        "15": 5,
+        "18": 1,
+        "14": 3,
+        "16": 1,
+        "12": 15,
+        "17": 4,
+        "13": 9,
+        "24": 5,
+        "25": 4,
+        "22": 9,
+        "23": 7,
+        "26": 2,
+        "28": 2,
+        "27": 7
+      }
+    },
+    {
+      "code": "HEA",
+      "name": "医疗保健提供商与服务",
+      "en": "Health Care Providers & Services",
+      "page": 30,
+      "totals": [
+        42,
+        15,
+        43
+      ],
+      "points": {
+        "8": 1,
+        "0": 10,
+        "6": 3,
+        "3": 6,
+        "1": 7,
+        "5": 3,
+        "2": 7,
+        "4": 4,
+        "9": 1,
+        "15": 4,
+        "18": 1,
+        "14": 2,
+        "16": 2,
+        "12": 6,
+        "24": 6,
+        "25": 5,
+        "22": 15,
+        "23": 4,
+        "29": 4,
+        "26": 5,
+        "28": 4
+      }
+    },
+    {
+      "code": "HOM",
+      "name": "住宅建筑",
+      "en": "Homebuilding",
+      "page": 31,
+      "totals": [
+        32,
+        37,
+        31
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 5,
+        "1": 8,
+        "5": 2,
+        "2": 3,
+        "4": 2,
+        "9": 1,
+        "15": 5,
+        "18": 2,
+        "14": 5,
+        "16": 3,
+        "12": 13,
+        "17": 5,
+        "13": 4,
+        "24": 5,
+        "25": 3,
+        "22": 12,
+        "23": 8,
+        "27": 3
+      }
+    },
+    {
+      "code": "HOU",
+      "name": "家庭用品",
+      "en": "Household Products",
+      "page": 32,
+      "totals": [
+        35,
+        30,
+        35
+      ],
+      "points": {
+        "8": 1,
+        "0": 6,
+        "6": 2,
+        "3": 3,
+        "1": 5,
+        "5": 2,
+        "2": 8,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "10": 3,
+        "15": 2,
+        "18": 1,
+        "20": 4,
+        "14": 4,
+        "16": 2,
+        "12": 7,
+        "17": 3,
+        "13": 7,
+        "24": 5,
+        "25": 4,
+        "22": 9,
+        "23": 6,
+        "26": 8,
+        "28": 3
+      }
+    },
+    {
+      "code": "ICS",
+      "name": "商业服务与用品",
+      "en": "Commercial Services & Supplies",
+      "page": 33,
+      "totals": [
+        37,
+        28,
+        35
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 5,
+        "1": 8,
+        "5": 4,
+        "2": 6,
+        "4": 2,
+        "9": 1,
+        "15": 3,
+        "18": 2,
+        "14": 3,
+        "16": 2,
+        "12": 13,
+        "17": 4,
+        "13": 1,
+        "24": 8,
+        "25": 5,
+        "22": 13,
+        "23": 7,
+        "26": 2
+      }
+    },
+    {
+      "code": "IDD",
+      "name": "综合工业",
+      "en": "Industrial Conglomerates",
+      "page": 34,
+      "totals": [
+        34,
+        35,
+        31
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 4,
+        "1": 7,
+        "5": 2,
+        "2": 7,
+        "4": 2,
+        "9": 1,
+        "15": 4,
+        "18": 2,
+        "14": 3,
+        "16": 2,
+        "12": 12,
+        "17": 3,
+        "13": 9,
+        "24": 5,
+        "25": 5,
+        "22": 11,
+        "23": 7,
+        "26": 3
+      }
+    },
+    {
+      "code": "IEQ",
+      "name": "机械与电气设备",
+      "en": "Machinery and Electrical Equipment",
+      "page": 35,
+      "totals": [
+        36,
+        35,
+        29
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 4,
+        "1": 7,
+        "5": 2,
+        "2": 7,
+        "4": 2,
+        "9": 1,
+        "10": 2,
+        "15": 4,
+        "18": 2,
+        "14": 3,
+        "16": 1,
+        "12": 10,
+        "17": 4,
+        "13": 8,
+        "19": 3,
+        "24": 5,
+        "25": 4,
+        "22": 10,
+        "23": 7,
+        "26": 3
+      }
+    },
+    {
+      "code": "IMS",
+      "name": "互动媒体、服务与家庭娱乐",
+      "en": "Interactive Media, Services & Home Entertainment",
+      "page": 36,
+      "totals": [
+        36,
+        25,
+        39
+      ],
+      "points": {
+        "8": 1,
+        "0": 10,
+        "6": 2,
+        "3": 4,
+        "1": 8,
+        "5": 2,
+        "7": 2,
+        "4": 6,
+        "9": 1,
+        "15": 4,
+        "18": 4,
+        "14": 2,
+        "16": 2,
+        "12": 11,
+        "13": 2,
+        "24": 5,
+        "25": 5,
+        "22": 12,
+        "23": 4,
+        "26": 8,
+        "28": 5
+      }
+    },
+    {
+      "code": "INS",
+      "name": "保险",
+      "en": "Insurance",
+      "page": 37,
+      "totals": [
+        49,
+        18,
+        33
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 8,
+        "1": 8,
+        "5": 3,
+        "7": 3,
+        "4": 5,
+        "11": 9,
+        "9": 1,
+        "12": 10,
+        "21": 8,
+        "18": 0,
+        "14": 0,
+        "16": 0,
+        "24": 6,
+        "25": 4,
+        "22": 9,
+        "23": 2,
+        "30": 5,
+        "26": 3,
+        "28": 4
+      }
+    },
+    {
+      "code": "ITC",
+      "name": "电子设备、仪器与元件",
+      "en": "Electronic Equipment, Instruments & Components",
+      "page": 38,
+      "totals": [
+        32,
+        36,
+        32
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 3,
+        "1": 5,
+        "5": 2,
+        "2": 6,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 4,
+        "18": 3,
+        "14": 5,
+        "16": 2,
+        "12": 8,
+        "17": 2,
+        "13": 9,
+        "19": 3,
+        "24": 5,
+        "25": 3,
+        "22": 11,
+        "23": 6,
+        "26": 4,
+        "28": 3
+      }
+    },
+    {
+      "code": "LEG",
+      "name": "休闲设备、用品与消费电子",
+      "en": "Leisure Equipment & Products and Consumer Electronics",
+      "page": 39,
+      "totals": [
+        35,
+        31,
+        34
+      ],
+      "points": {
+        "8": 1,
+        "0": 7,
+        "6": 2,
+        "3": 4,
+        "1": 4,
+        "5": 2,
+        "2": 7,
+        "7": 2,
+        "4": 3,
+        "9": 1,
+        "10": 2,
+        "15": 5,
+        "18": 3,
+        "14": 4,
+        "16": 2,
+        "12": 9,
+        "13": 8,
+        "24": 5,
+        "25": 4,
+        "22": 10,
+        "23": 4,
+        "26": 8,
+        "28": 3
+      }
+    },
+    {
+      "code": "LIF",
+      "name": "生命科学工具与服务",
+      "en": "Life Sciences Tools & Services",
+      "page": 40,
+      "totals": [
+        42,
+        18,
+        40
+      ],
+      "points": {
+        "8": 1,
+        "0": 10,
+        "6": 3,
+        "3": 4,
+        "1": 7,
+        "5": 2,
+        "2": 7,
+        "7": 2,
+        "4": 3,
+        "9": 1,
+        "10": 2,
+        "15": 3,
+        "18": 2,
+        "14": 2,
+        "16": 2,
+        "12": 5,
+        "13": 4,
+        "24": 5,
+        "25": 6,
+        "22": 14,
+        "23": 6,
+        "26": 7,
+        "28": 2
+      }
+    },
+    {
+      "code": "MNX",
+      "name": "金属与采矿",
+      "en": "Metals & Mining",
+      "page": 41,
+      "totals": [
+        31,
+        37,
+        32
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 3,
+        "1": 7,
+        "5": 2,
+        "2": 3,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 3,
+        "18": 2,
+        "14": 9,
+        "16": 6,
+        "12": 11,
+        "17": 5,
+        "13": 1,
+        "24": 5,
+        "25": 5,
+        "22": 4,
+        "23": 7,
+        "27": 11
+      }
+    },
+    {
+      "code": "MTC",
+      "name": "医疗设备与用品",
+      "en": "Health Care Equipment & Supplies",
+      "page": 42,
+      "totals": [
+        38,
+        17,
+        45
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 3,
+        "1": 6,
+        "5": 2,
+        "2": 5,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "10": 5,
+        "15": 2,
+        "18": 2,
+        "14": 2,
+        "16": 1,
+        "12": 5,
+        "17": 2,
+        "13": 3,
+        "24": 5,
+        "25": 3,
+        "22": 12,
+        "23": 6,
+        "29": 8,
+        "26": 8,
+        "28": 3
+      }
+    },
+    {
+      "code": "MUW",
+      "name": "综合公用事业与水务",
+      "en": "Multi and Water Utilities",
+      "page": 43,
+      "totals": [
+        23,
+        47,
+        30
+      ],
+      "points": {
+        "8": 1,
+        "0": 6,
+        "6": 2,
+        "3": 3,
+        "1": 3,
+        "5": 2,
+        "2": 2,
+        "4": 3,
+        "9": 1,
+        "15": 3,
+        "18": 1,
+        "14": 7,
+        "16": 7,
+        "12": 12,
+        "17": 3,
+        "13": 14,
+        "24": 4,
+        "25": 3,
+        "22": 7,
+        "23": 6,
+        "26": 2,
+        "28": 2,
+        "27": 6
+      }
+    },
+    {
+      "code": "OGR",
+      "name": "石油天然气炼制与销售",
+      "en": "Oil & Gas Refining & Marketing",
+      "page": 44,
+      "totals": [
+        36,
+        40,
+        24
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 4,
+        "1": 8,
+        "5": 2,
+        "2": 4,
+        "7": 2,
+        "4": 3,
+        "9": 1,
+        "15": 3,
+        "18": 2,
+        "14": 10,
+        "16": 6,
+        "12": 13,
+        "17": 5,
+        "13": 1,
+        "24": 3,
+        "25": 3,
+        "22": 9,
+        "23": 7,
+        "27": 2
+      }
+    },
+    {
+      "code": "OGX",
+      "name": "上游与综合油气",
+      "en": "Oil & Gas Upstream & Integrated",
+      "page": 45,
+      "totals": [
+        34,
+        41,
+        25
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 3,
+        "1": 8,
+        "5": 3,
+        "2": 3,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 2,
+        "18": 1,
+        "14": 9,
+        "16": 4,
+        "12": 12,
+        "17": 5,
+        "13": 8,
+        "24": 3,
+        "25": 4,
+        "22": 5,
+        "23": 7,
+        "27": 6
+      }
+    },
+    {
+      "code": "OIE",
+      "name": "能源设备与服务",
+      "en": "Energy Equipment & Services",
+      "page": 46,
+      "totals": [
+        34,
+        35,
+        31
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 3,
+        "1": 8,
+        "5": 2,
+        "2": 4,
+        "7": 2,
+        "4": 3,
+        "9": 1,
+        "15": 4,
+        "18": 2,
+        "14": 7,
+        "16": 2,
+        "12": 16,
+        "17": 3,
+        "13": 1,
+        "24": 5,
+        "25": 4,
+        "22": 11,
+        "23": 7,
+        "26": 2,
+        "27": 2
+      }
+    },
+    {
+      "code": "PIP",
+      "name": "油气储运",
+      "en": "Oil & Gas Storage & Transportation",
+      "page": 47,
+      "totals": [
+        32,
+        35,
+        33
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 3,
+        "1": 8,
+        "5": 2,
+        "2": 4,
+        "4": 3,
+        "9": 1,
+        "15": 4,
+        "18": 2,
+        "14": 7,
+        "16": 1,
+        "12": 16,
+        "17": 4,
+        "13": 1,
+        "24": 4,
+        "25": 4,
+        "22": 9,
+        "23": 7,
+        "26": 1,
+        "27": 8
+      }
+    },
+    {
+      "code": "PRO",
+      "name": "专业服务",
+      "en": "Professional Services",
+      "page": 48,
+      "totals": [
+        41,
+        13,
+        46
+      ],
+      "points": {
+        "8": 1,
+        "0": 10,
+        "6": 3,
+        "3": 7,
+        "1": 9,
+        "5": 4,
+        "4": 6,
+        "9": 1,
+        "15": 2,
+        "12": 10,
+        "13": 1,
+        "18": 0,
+        "14": 0,
+        "16": 0,
+        "24": 10,
+        "25": 8,
+        "22": 15,
+        "23": 6,
+        "26": 2,
+        "28": 5
+      }
+    },
+    {
+      "code": "PUB",
+      "name": "媒体、电影与娱乐",
+      "en": "Media, Movies & Entertainment",
+      "page": 49,
+      "totals": [
+        34,
+        18,
+        48
+      ],
+      "points": {
+        "8": 1,
+        "0": 7,
+        "6": 2,
+        "3": 4,
+        "1": 7,
+        "5": 2,
+        "2": 3,
+        "7": 2,
+        "4": 5,
+        "9": 1,
+        "15": 3,
+        "18": 2,
+        "14": 2,
+        "16": 2,
+        "12": 7,
+        "13": 2,
+        "24": 7,
+        "25": 5,
+        "22": 12,
+        "23": 4,
+        "26": 16,
+        "28": 4
+      }
+    },
+    {
+      "code": "REI",
+      "name": "权益型房地产投资信托",
+      "en": "Equity Real Estate Investment Trust",
+      "page": 50,
+      "totals": [
+        29,
+        38,
+        33
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 4,
+        "1": 4,
+        "5": 3,
+        "2": 3,
+        "4": 2,
+        "9": 1,
+        "15": 5,
+        "18": 3,
+        "14": 2,
+        "16": 3,
+        "12": 14,
+        "17": 5,
+        "13": 6,
+        "24": 4,
+        "25": 3,
+        "22": 10,
+        "23": 7,
+        "26": 3,
+        "27": 6
+      }
+    },
+    {
+      "code": "REM",
+      "name": "房地产管理与开发",
+      "en": "Real Estate Management & Development",
+      "page": 51,
+      "totals": [
+        29,
+        37,
+        34
+      ],
+      "points": {
+        "8": 1,
+        "0": 7,
+        "6": 2,
+        "3": 3,
+        "1": 4,
+        "5": 3,
+        "2": 4,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 5,
+        "18": 3,
+        "14": 2,
+        "16": 3,
+        "12": 13,
+        "17": 5,
+        "13": 6,
+        "24": 5,
+        "25": 3,
+        "22": 10,
+        "23": 7,
+        "26": 3,
+        "27": 6
+      }
+    },
+    {
+      "code": "REX",
+      "name": "餐饮与休闲设施",
+      "en": "Restaurants & Leisure Facilities",
+      "page": 52,
+      "totals": [
+        32,
+        27,
+        41
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 4,
+        "1": 4,
+        "5": 2,
+        "2": 6,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 3,
+        "18": 1,
+        "20": 4,
+        "14": 5,
+        "16": 2,
+        "12": 7,
+        "17": 2,
+        "13": 1,
+        "19": 2,
+        "24": 6,
+        "25": 5,
+        "22": 11,
+        "23": 6,
+        "26": 7,
+        "28": 2,
+        "27": 4
+      }
+    },
+    {
+      "code": "RTS",
+      "name": "零售",
+      "en": "Retailing",
+      "page": 53,
+      "totals": [
+        36,
+        30,
+        34
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 4,
+        "1": 5,
+        "5": 2,
+        "2": 6,
+        "7": 2,
+        "4": 3,
+        "9": 1,
+        "10": 2,
+        "15": 3,
+        "18": 1,
+        "20": 4,
+        "14": 5,
+        "16": 1,
+        "12": 10,
+        "17": 2,
+        "13": 2,
+        "19": 2,
+        "24": 6,
+        "25": 4,
+        "22": 8,
+        "23": 4,
+        "26": 10,
+        "28": 2
+      }
+    },
+    {
+      "code": "SEM",
+      "name": "半导体与半导体设备",
+      "en": "Semiconductors & Semiconductor Equipment",
+      "page": 54,
+      "totals": [
+        37,
+        38,
+        25
+      ],
+      "points": {
+        "8": 1,
+        "0": 7,
+        "6": 2,
+        "3": 3,
+        "1": 5,
+        "5": 2,
+        "2": 7,
+        "7": 2,
+        "4": 5,
+        "9": 1,
+        "10": 2,
+        "15": 4,
+        "18": 3,
+        "14": 4,
+        "16": 4,
+        "12": 10,
+        "17": 2,
+        "13": 8,
+        "19": 3,
+        "24": 6,
+        "25": 2,
+        "22": 11,
+        "23": 3,
+        "26": 2,
+        "28": 1
+      }
+    },
+    {
+      "code": "SOF",
+      "name": "软件",
+      "en": "Software",
+      "page": 55,
+      "totals": [
+        36,
+        26,
+        38
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 4,
+        "1": 8,
+        "5": 2,
+        "7": 2,
+        "4": 7,
+        "9": 1,
+        "15": 3,
+        "18": 5,
+        "14": 2,
+        "16": 3,
+        "12": 11,
+        "13": 2,
+        "24": 6,
+        "25": 4,
+        "22": 12,
+        "23": 4,
+        "26": 6,
+        "28": 6
+      }
+    },
+    {
+      "code": "STL",
+      "name": "钢铁",
+      "en": "Steel",
+      "page": 56,
+      "totals": [
+        30,
+        37,
+        33
+      ],
+      "points": {
+        "8": 1,
+        "0": 7,
+        "6": 2,
+        "3": 3,
+        "1": 7,
+        "5": 2,
+        "2": 3,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 3,
+        "18": 3,
+        "14": 8,
+        "16": 6,
+        "12": 12,
+        "17": 4,
+        "13": 1,
+        "24": 4,
+        "25": 5,
+        "22": 6,
+        "23": 8,
+        "26": 2,
+        "27": 8
+      }
+    },
+    {
+      "code": "TCD",
+      "name": "贸易公司与经销商",
+      "en": "Trading Companies & Distributors",
+      "page": 57,
+      "totals": [
+        37,
+        22,
+        41
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 5,
+        "1": 7,
+        "5": 3,
+        "2": 7,
+        "4": 2,
+        "9": 1,
+        "15": 4,
+        "18": 2,
+        "14": 2,
+        "16": 2,
+        "12": 11,
+        "13": 1,
+        "24": 7,
+        "25": 6,
+        "22": 14,
+        "23": 7,
+        "26": 4,
+        "28": 3
+      }
+    },
+    {
+      "code": "TEX",
+      "name": "纺织、服装与奢侈品",
+      "en": "Textiles, Apparel & Luxury Goods",
+      "page": 58,
+      "totals": [
+        30,
+        37,
+        33
+      ],
+      "points": {
+        "8": 1,
+        "0": 7,
+        "6": 2,
+        "3": 3,
+        "1": 4,
+        "5": 2,
+        "2": 6,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 3,
+        "18": 2,
+        "20": 3,
+        "14": 3,
+        "16": 3,
+        "12": 8,
+        "17": 3,
+        "13": 7,
+        "19": 5,
+        "24": 5,
+        "25": 6,
+        "22": 7,
+        "23": 6,
+        "26": 6,
+        "28": 3
+      }
+    },
+    {
+      "code": "THQ",
+      "name": "计算机、外设与办公电子设备",
+      "en": "Computers & Peripherals and Office Electronics",
+      "page": 59,
+      "totals": [
+        36,
+        37,
+        27
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 3,
+        "1": 6,
+        "5": 2,
+        "2": 6,
+        "7": 2,
+        "4": 4,
+        "9": 1,
+        "15": 4,
+        "18": 3,
+        "14": 5,
+        "16": 1,
+        "12": 10,
+        "17": 1,
+        "13": 10,
+        "19": 3,
+        "24": 5,
+        "25": 3,
+        "22": 9,
+        "23": 3,
+        "26": 4,
+        "28": 3
+      }
+    },
+    {
+      "code": "TLS",
+      "name": "电信服务",
+      "en": "Telecommunication Services",
+      "page": 60,
+      "totals": [
+        36,
+        25,
+        39
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 4,
+        "1": 7,
+        "5": 2,
+        "2": 4,
+        "7": 2,
+        "4": 5,
+        "9": 1,
+        "15": 3,
+        "18": 3,
+        "14": 3,
+        "16": 2,
+        "12": 9,
+        "17": 2,
+        "13": 3,
+        "24": 5,
+        "25": 5,
+        "22": 12,
+        "23": 3,
+        "26": 5,
+        "28": 6,
+        "27": 3
+      }
+    },
+    {
+      "code": "TOB",
+      "name": "烟草",
+      "en": "Tobacco",
+      "page": 61,
+      "totals": [
+        35,
+        31,
+        34
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 3,
+        "3": 5,
+        "1": 5,
+        "5": 2,
+        "2": 6,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 4,
+        "18": 1,
+        "20": 4,
+        "14": 2,
+        "16": 2,
+        "12": 9,
+        "17": 4,
+        "19": 5,
+        "24": 6,
+        "25": 5,
+        "22": 11,
+        "23": 7,
+        "26": 3,
+        "33": 2
+      }
+    },
+    {
+      "code": "TRA",
+      "name": "交通运输与基础设施",
+      "en": "Transportation and Transportation Infrastructure",
+      "page": 62,
+      "totals": [
+        29,
+        29,
+        42
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 3,
+        "1": 6,
+        "5": 2,
+        "2": 3,
+        "4": 3,
+        "9": 1,
+        "15": 4,
+        "18": 1,
+        "14": 1,
+        "16": 1,
+        "12": 12,
+        "17": 3,
+        "13": 7,
+        "24": 5,
+        "25": 5,
+        "22": 10,
+        "23": 8,
+        "32": 4,
+        "26": 4,
+        "28": 3,
+        "27": 3
+      }
+    },
+    {
+      "code": "TRT",
+      "name": "酒店、度假村与邮轮",
+      "en": "Hotels, Resorts & Cruise Lines",
+      "page": 63,
+      "totals": [
+        32,
+        30,
+        38
+      ],
+      "points": {
+        "8": 1,
+        "0": 8,
+        "6": 2,
+        "3": 5,
+        "1": 6,
+        "5": 2,
+        "2": 3,
+        "7": 2,
+        "4": 2,
+        "9": 1,
+        "15": 4,
+        "18": 2,
+        "20": 4,
+        "14": 5,
+        "16": 3,
+        "12": 8,
+        "17": 3,
+        "13": 1,
+        "24": 6,
+        "25": 6,
+        "22": 8,
+        "23": 6,
+        "26": 4,
+        "28": 3,
+        "27": 5
+      }
+    },
+    {
+      "code": "TSV",
+      "name": "信息技术服务",
+      "en": "IT services",
+      "page": 64,
+      "totals": [
+        37,
+        27,
+        36
+      ],
+      "points": {
+        "8": 1,
+        "0": 9,
+        "6": 2,
+        "3": 5,
+        "1": 8,
+        "5": 2,
+        "7": 2,
+        "4": 7,
+        "9": 1,
+        "15": 3,
+        "18": 5,
+        "14": 2,
+        "16": 3,
+        "12": 12,
+        "13": 2,
+        "24": 7,
+        "25": 3,
+        "22": 12,
+        "23": 4,
+        "26": 5,
+        "28": 5
+      }
+    }
+  ],
+  "sources": [
+    [
+      "行业权重",
+      [
+        [
+          "2026 年完整版权重表",
+          "https://portal.s1.spglobal.com/survey/documents/CSA_Weights.pdf"
+        ],
+        [
+          "分行业英文手册",
+          "https://portal.s1.spglobal.com/survey/documents/CSA_Handbook.pdf"
+        ]
+      ],
+      "2026 年"
+    ],
+    [
+      "方法学手册",
+      [
+        [
+          "中文版 · 评估准则与问题",
+          "https://portal.s1.spglobal.com/survey/documents/CSA_Methodology_Handbook_Chinese.pdf"
+        ],
+        [
+          "AIR · 航空公司",
+          "https://portal.s1.spglobal.com/survey/documents/CSA_Methodology%20Handbook_AIR.pdf"
+        ],
+        [
+          "TOB · 烟草",
+          "https://portal.s1.spglobal.com/survey/documents/CSA_Methodology%20Handbook_TOB.pdf"
+        ],
+        [
+          "TCD · 贸易公司与经销商",
+          "https://portal.s1.spglobal.com/survey/documents/CSA_Methodology%20Handbook_TCD.pdf"
+        ]
+      ],
+      "2026 年 6 月"
+    ],
+    [
+      "评分方法",
+      [
+        [
+          "ESG 分数与 CSA 分数",
+          "https://portal.s1.spglobal.com/survey/documents/spglobal_esg_scores_methodology.pdf"
+        ],
+        [
+          "媒体与利益相关方分析",
+          "https://portal.s1.spglobal.com/survey/documents/MSA_Methodology_Guidebook.pdf"
+        ],
+        [
+          "银行单题计分示例 · 附录二第 20 页",
+          "https://portal.s1.spglobal.com/survey/documents/spglobal_esg_scores_methodology.pdf#page=20"
+        ]
+      ],
+      "标普全球"
+    ]
+  ]
+}

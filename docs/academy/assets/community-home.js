@@ -13,10 +13,11 @@ window.HaloCommunityHome = function({embedded, standards, pageHref, reportPageHr
     return '<a href="'+esc(url)+'"'+links.anchor(url)+' class="'+style+'" data-item="'+esc(id)+'" title="'+esc(title)+'">'+html+'</a>';
   }
   const names = {
-    msci:['MSCI','ESG 评级方法论'], csa:['S&P Global','CSA 可持续评估'],
+    msci:['MSCI','ESG 评级方法论'], csa:['标普全球','CSA 企业可持续发展评估'],
+    hkex:['港交所','ESG 报告守则'], mof:['财政部','企业可持续披露准则'],
     ecovadis:['EcoVadis','可持续评级方法学'], guozheng:['国证 ESG','评价体系与指标'],
     gri:['GRI','可持续发展报告标准'], ifrs:['ISSB','IFRS S1 和 S2 准则'],
-    sasb:['SASB','行业可持续会计标准'], ashare:['A 股','可持续发展报告指引']
+    sasb:['SASB','行业可持续会计标准'], ashare:['A 股','可持续发展报告指引与指南']
   };
   const aiTitles = {
     'esg-research':'用智能体完成一份可溯源的 ESG 调研报告',
@@ -30,8 +31,17 @@ window.HaloCommunityHome = function({embedded, standards, pageHref, reportPageHr
   const articleOrder = Object.keys(aiTitles);
   const priority = article => articleOrder.includes(article.id) ? articleOrder.indexOf(article.id) : articleOrder.length;
   const orgAliases = {'中国上市公司协会':'中上协','上海证券交易所':'上交所'};
+  const priorityIds = ['msci','csa','hkex','ashare','mof'];
+  const summaries = {
+    csa:'62 个行业 · 34 项评估准则 · 2026 年行业权重',
+    ashare:'沪深北三所 · 21 项议题 · 编制指南',
+    hkex:'披露责任 · 34 项关键绩效指标 · 气候披露',
+    mof:'基本准则 · 气候准则 · 9 项行业应用指南'
+  };
+  const ordered = [...priorityIds.map(id=>standards.find(x=>x.id===id)).filter(Boolean),
+    ...standards.filter(x=>!priorityIds.includes(x.id))];
   const groups = [
-    standards.map(x=>({...x,kind:x.type,text:x.summary||x.detail,keywords:names[x.id]?.join(' '),url:pageHref('standard.html',{id:x.id})})),
+    ordered.map(x=>({...x,kind:x.type,text:summaries[x.id]||x.summary||x.detail,keywords:names[x.id]?.join(' '),url:pageHref('standard.html',{id:x.id})})),
     [],
     tools,
     articles.filter(x=>x.id).sort((a,b)=>priority(a)-priority(b))
@@ -80,12 +90,14 @@ window.HaloCommunityHome = function({embedded, standards, pageHref, reportPageHr
     }
   }
   function covers(mode){
-    const ids=mode?['gri','ifrs','sasb','ashare']:['msci','csa','ecovadis','guozheng'];
+    const ids=mode===0?priorityIds:mode===1?['hkex','ashare','mof','gri','ifrs','sasb']:['msci','csa','ecovadis','guozheng'];
+    el('covers').dataset.mode=String(mode);
     el('covers').innerHTML=ids.map((id,index)=>{
       const i=groups[0].findIndex(x=>x.id===id);
       if(i<0)return '';
       const [title,desc]=names[id];
-      return entryControl('0-'+i,'cover c'+index,coverArt(index)+'<strong>'+esc(title)+'</strong><span>'+esc(desc)+'</span>',groups[0][i].title);
+      const art=priorityIds.includes(id)?priorityIds.indexOf(id):index%4;
+      return '<a class="cover c'+art+'" href="'+esc(groups[0][i].url)+'">'+coverArt(art,index)+'<strong>'+esc(title)+'</strong><span>'+esc(desc)+'</span></a>';
     }).join('');
   }
   function featured(){
@@ -213,8 +225,8 @@ window.HaloCommunityHome = function({embedded, standards, pageHref, reportPageHr
   document.querySelector('[data-profile]').href=pageHref('profile.html');
   featured();
   refreshNews();
-  function coverArt(j){
-   const palette=[['#245dec','#7ab3ff'],['#008978','#40ceb0'],['#da6027','#ffb25b'],['#6651c2','#bc99fe']][j];
+  function coverArt(j,index){
+   const palette=[['#245dec','#7ab3ff'],['#008978','#40ceb0'],['#da6027','#ffb25b'],['#6651c2','#bc99fe'],['#137aa3','#61c8da']][j];
    let lines='';
    for(let i=0;i<=32;i++){
     const t=i/32,S=Math.sin,C=Math.cos,pi=Math.PI;
@@ -226,9 +238,10 @@ window.HaloCommunityHome = function({embedded, standards, pageHref, reportPageHr
      shape='<ellipse cx="'+(125+24*S(a-1.2))+'" cy="'+(91-20*C(a-1.2))+'" rx="'+(58+8*S(a))+'" ry="'+(17+13*S(a))+'" transform="rotate('+(-71+122*t)+' '+(125+24*S(a-1.2))+' '+(91-20*C(a-1.2))+')"/>';
     }
     if(j===3)shape='<path d="M '+(17+15*t)+' 145 L '+(76+65*t)+' '+(74-62*t)+' L '+(114+54*t)+' '+(93-53*t)+' L 194 '+(20+31*t)+'"/>';
+    if(j===4)shape='<path d="M '+(40+t*82)+' 130 Q '+(78+t*125)+' '+(70-146*t)+' 180 '+(50+56*t)+'"/>';
     lines+=shape
    }
-   return '<svg class="print" aria-hidden="true" viewBox="0 0 174 124" preserveAspectRatio="xMaxYMax meet"><defs><linearGradient id="ink'+j+'" x1="0" y1="1" x2=".92" y2=".15"><stop stop-color="'+palette[1]+'" stop-opacity=".16"/><stop offset=".46" stop-color="'+palette[0]+'" stop-opacity=".90"/><stop offset="1" stop-color="'+palette[1]+'"/></linearGradient></defs><g stroke="url(#ink'+j+')" fill="none" stroke-width="'+(j===2?'1.08':'1.21')+'">'+lines+'</g></svg>'
+   return '<svg class="print" aria-hidden="true" viewBox="0 0 174 124" preserveAspectRatio="xMaxYMax meet"><defs><linearGradient id="ink'+index+'" x1="0" y1="1" x2=".92" y2=".15"><stop stop-color="'+palette[1]+'" stop-opacity=".16"/><stop offset=".46" stop-color="'+palette[0]+'" stop-opacity=".90"/><stop offset="1" stop-color="'+palette[1]+'"/></linearGradient></defs><g stroke="url(#ink'+index+')" fill="none" stroke-width="'+(j===2?'1.08':'1.21')+'">'+lines+'</g></svg>'
   }
   function skyline(shenzhen){
    const bg=shenzhen?'#e2f5f0':'#e5ecff',mid=shenzhen?'#7fc9b5':'#93b4ec',dark=shenzhen?'#288877':'#4a70bf';

@@ -78,7 +78,40 @@ const hubLayers={
 };
 function refs(block,esc){const items=block.references||[];if(!items.length)return'';return `<div class="kd-refs"><span>依据</span>${items.map(item=>`<a href="${esc(item.url||'#')}" target="_blank" rel="noreferrer">${esc(item.title||item.id||'参考来源')}${item.locator?` · ${esc(item.locator)}`:''} ↗</a>`).join('')}</div>`;}
 function englishPair(chinese,english,esc){return `<div class="bilingual"><div class="cn-content">${para(chinese,esc)}</div>${english?`<button class="en-trigger" type="button" aria-expanded="false">EN</button><div class="en-popover" lang="en">${para(english,esc)}</div>`:''}</div>`;}
-function officialBlock(block,key,esc,renderBlock,sectionTitle){const variants=block.exchangeVariants||[];if(!variants.length)return renderBlock(block,key);const order={SSE:0,SZSE:1,BSE:2},short={SSE:'上交所',SZSE:'深交所',BSE:'北交所'};variants.sort((a,b)=>(order[a.exchange]??9)-(order[b.exchange]??9));const groups=[];variants.forEach(item=>{const g=groups.find(x=>x.exchange===item.exchange);if(g)g.items.push(item);else groups.push({exchange:item.exchange,items:[item]});});const preferred=groups.findIndex(g=>g.exchange==='SSE'),active=preferred<0?0:preferred;const titleIsArticle=/^第[一二三四五六七八九十百]+条$/.test(String(sectionTitle||''));const tabs=`<div class="kd-exchange-tabs" role="tablist" aria-label="查看交易所依据">${groups.map((g,index)=>`<button type="button" role="tab" data-kd-exchange="${esc(g.exchange)}" aria-selected="${index===active}">${esc(short[g.exchange]||g.items[0].exchangeName)}</button>`).join('')}</div>`;const itemHtml=(item,first)=>`<div class="kd-rule-item"><div class="kd-rule-meta">${item.article&&!titleIsArticle?`<b>第${esc(item.article)}条</b>`:''}${item.comparisonStatus==='identical'?'<i>三所正文一致</i>':''}${first?tabs:''}</div>${englishPair(item.content||block.content_cn,item.officialEnglish?.content||'',esc)}<div class="kd-source-line">${item.sourceUrl?`<a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">中文原件 ↗</a>`:''}${item.officialEnglish?.sourceUrl?`<a href="${esc(item.officialEnglish.sourceUrl)}" target="_blank" rel="noreferrer">英文原件 ↗</a>`:''}${item.englishBindingNote?`<span title="${esc(item.englishBindingNote)}">英文版本说明 ⓘ</span>`:''}</div></div>`;return `<div class="kd-rule-card" data-kd-rule>${groups.map((g,index)=>`<section class="kd-exchange-panel" data-kd-panel="${esc(g.exchange)}"${index===active?'':' hidden'}>${g.items.map((item,i)=>itemHtml(item,i===0)).join('')}</section>`).join('')}</div>`;}
+function officialBlock(block, key, esc, renderBlock, sectionTitle) {
+  const variants = block.exchangeVariants || [];
+  if (!variants.length) return renderBlock(block, key);
+  const { articles, render, links } = window.AShareClauses;
+  const groups = articles(variants);
+  const titleIsArticle = /^第[一二三四五六七八九十百]+条$/.test(String(sectionTitle || ''));
+  return (
+    '<div class="kd-rule-card" data-kd-rule>' +
+    groups
+      .map((group) => {
+        const article = group[0].article;
+        const head =
+          titleIsArticle || article === 46
+            ? ''
+            : '<div class="kd-rule-meta"><b>第 ' + esc(article) + ' 条</b></div>';
+
+        let first = true;
+        const body = render(group, esc, (text, v) => {
+          const english = first
+            ? text.includes('\n')
+              ? v.officialEnglish?.content
+              : window.AShareClauses.excerpt(v)
+            : '';
+          first = false;
+          return english ? englishPair(text, english, esc) : para(text, esc);
+        });
+        return '<div class="kd-rule-item">' + head + body + '</div>';
+      })
+      .join('') +
+    '<div class="kd-source-line">' +
+    links(groups[0], esc) +
+    '</div></div>'
+  );
+}
 function quoteTail(item,esc,bodyKey,includeAfter=false){
  const body=item?.[bodyKey]||'',values=item?.items||[],after=includeAfter?(item?.after||''):'';
  const last=after?'after':values.length?'items':body?'body':'';
@@ -230,7 +263,7 @@ function questionGroupsSection(detail,esc,renderBlock,rich){const groups=detail.
 
 function sourcesSection(standard,primaryUrl,esc){const files=standard.officialFiles||[],exchange=['ashare','hkex'].includes(standard.id),note=standard.id==='mof'?'页面按准则原文与应用指南分层；征求意见稿内容尚未生效，正式披露请核对财政部现行文件。':exchange?'页面将交易所原文、官方编制指南、权威标准解读和 AI 辅助梳理分层标识；正式披露请核对适用交易所与现行文件。':'页面内容以官方文本为依据整理；句末“原文”可悬浮核对，正式工作请回到发布机构现行文件。';return `<section class="kd-sources" id="sources"><span>来源与版本</span><h2>官方发布文件</h2><div class="kd-file-list">${files.map(file=>`<a class="${file.url===primaryUrl?'is-current':''}" href="${esc(file.url)}" target="_blank" rel="noreferrer"><b>${esc(file.name)}</b><small>${file.url===primaryUrl?'本页主要条文来源':'查看官方文件'} ↗</small></a>`).join('')}</div><p>${note}</p></section>`;}
 window.renderKnowledgeDetailV3=function({standard,item,group,detail,sections,relations,guideAssets=[],esc,renderBlock,rich,href}){const L=hubLayers[standard.id]||(standard.id==='mof'?mofLayers:sourceLayers),visualMode=String(detail.visualMode||'').replace(/[^a-z0-9_-]/gi,'');mofLevel=standard.id==='mof';const systemBackLabel={'mof':'财政部准则体系','ashare':'A股知识体系','hkex':'港交所ESG体系','csa':'标普全球CSA','gri':'GRI 标准','sasb':'SASB 行业标准','ifrs':'ISSB 准则体系','ecovadis':'EcoVadis 方法论','guozheng':'国证 ESG 体系','sbti':'SBTi 科学碳目标','ghg':'GHG Protocol 核算体系','tcfd':'TCFD 气候披露','cdp':'CDP 披露与评分','assurance':'ESG 鉴证与审验','tnfd':'TNFD 自然披露','esrs':'欧盟 ESRS','sustainalytics':'Sustainalytics ESG风险评级','cass':'CASS-ESG 指南','oecd':'OECD 负责任商业行为','iso26000':'ISO 26000 社会责任指南','csddd':'CSDDD 尽调指令','eubr':'欧盟电池法规','eudr':'欧盟零毁林法规'};const statusText=String(detail.status||item.status||'').trim();const statusBadge=standard.id==='mof'&&statusText?`<b class="kd-status${/征求意见/.test(statusText)?' is-draft':' is-live'}">${esc(statusText)}</b>`:'';const normalizeLayer=value=>['original','guide'].includes(value)?value:'practical',visibleSections=visualMode==='kpi-workbook'?sections.filter(section=>section.id!=='知识点总览'):sections,indexed=visibleSections.map((section,index)=>({section,index,layer:normalizeLayer(section.learningLayer||(section.blocks||[])[0]?.learningLayer||'practical')})),byLayer=layer=>indexed.filter(value=>value.layer===layer),allItems=(standard.groups||[]).flatMap(current=>current.items||[]),relationInfo=relationData(relations),presentLayers=new Set(indexed.map(value=>value.layer)),alwaysSectionToc=['csddd','eubr','eudr'].includes(standard.id),sectionToc=alwaysSectionToc||indexed.length>=4?indexed.map(({section,index})=>[`source-${index+1}`,section.title]):null,toc=(visualMode==='kpi-workbook'?indexed.map(({section,index})=>[`source-${index+1}`,section.title]):sectionToc||(standard.id==='csa'?[['quick','标准速览']]:[['original',L.original.eyebrow],['guide',L.guide.eyebrow],['practical',layerDisplayTitle(L.practical,'practical')]].filter(([id])=>presentLayers.has(id)))).concat([['questions','问题组与证据'],['relations','相关文件']]).filter(([id])=>id==='relations'?relationInfo.internal.length||relationInfo.external.length:id==='questions'?(detail.questionGroups||[]).some(g=>(g.questions||[]).length):true);return `<div class="kd-page" data-system="${esc(standard.id)}"${visualMode?` data-layout="${esc(visualMode)}"`:''}${indexed.length>=9?' data-density="long"':''}><div class="kd-shell"><main class="kd-main"><nav class="kd-crumb"><a href="${href('standard.html',{id:standard.id})}">${esc(standard.title)}</a>${visualMode?'':`<span>/</span><b>${esc(group?.title||'')}</b>`}</nav><header class="kd-head">${visualMode?'':`<span>${esc(detail.eyebrow||item.eyebrow||'披露议题')}${statusBadge}</span>`}<h1>${esc(detail.title||item.title)}</h1><p>${esc(item.summary||detail.summary||'')}</p></header>${visualMode==='kpi-workbook'?kpiOverview(indexed,esc):''}${standard.id==='csa'?csaQuickSection(sections,esc):layerSection('original',byLayer('original'),esc,renderBlock,guideAssets,L.original)+layerSection('guide',byLayer('guide'),esc,renderBlock,guideAssets,L.guide)+layerSection('practical',byLayer('practical'),esc,renderBlock,guideAssets,L.practical)}${questionGroupsSection(detail,esc,renderBlock,rich)}${relationSection(relations,standard,allItems,href,esc)}${detail.translationNote?`<p class="kd-translation-note">${esc(detail.translationNote)}</p>`:''}</main><aside class="kd-sidebar"><a class="kd-back" href="${href('standard.html',{id:standard.id})}">← 返回${esc(systemBackLabel[standard.id]||standard.title)}</a><span>本页目录</span><nav>${toc.map(([id,label])=>`<a href="#${id}">${esc(label)}</a>`).join('')}</nav></aside></div></div>`;};
-window.bindKnowledgeDetailV3=function(root){root.querySelectorAll('[data-kd-rule]').forEach(card=>{const buttons=[...card.querySelectorAll('[data-kd-exchange]')],panels=[...card.querySelectorAll('[data-kd-panel]')];buttons.forEach(button=>button.addEventListener('click',()=>{buttons.forEach(item=>item.setAttribute('aria-selected',String(item===button)));panels.forEach(panel=>{panel.hidden=panel.dataset.kdPanel!==button.dataset.kdExchange;});}));});};
+
 /* —— 悬浮显示原文：全局单例浮层 —— */
 let kdTipEl=null,kdTipTimer=0,kdTipBtn=null;
 function kdTipBuild(data){

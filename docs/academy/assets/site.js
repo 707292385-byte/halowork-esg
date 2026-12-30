@@ -49,9 +49,16 @@ function toc(items){return `<aside class="toc-slot"><nav class="toc-dock"><butto
 function bindToc(){const dock=root.querySelector('.toc-dock'),toggle=root.querySelector('.toc-toggle');if(dock&&toggle)toggle.addEventListener('click',()=>{const open=dock.classList.toggle('is-open');toggle.setAttribute('aria-expanded',String(open));});const links=[...root.querySelectorAll('.toc-link')],targets=links.map(link=>document.querySelector(link.getAttribute('href'))).filter(Boolean);links.forEach(link=>link.addEventListener('click',()=>dock&&dock.classList.remove('is-open')));if('IntersectionObserver'in window&&targets.length){const observer=new IntersectionObserver(entries=>{const active=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top)[0];if(active)links.forEach(link=>link.classList.toggle('active',link.getAttribute('href')===`#${active.target.id}`));},{rootMargin:'-12% 0px -76% 0px'});targets.forEach(target=>observer.observe(target));}}
 
 function knowledgeCategory(id){if(id==='greenfinance')return 'assessment';if(id==='carbonpricing')return 'disclosure';return id==='msci'?'rating':id==='csa'?'assessment':id==='sbti'?'target':id==='ghg'?'accounting':id==='assurance'?'assurance':['ecovadis','guozheng','sustainalytics'].includes(id)?'rating':['tcfd','tnfd'].includes(id)?'disclosure':['cdp'].includes(id)?'assessment':['oecd','iso26000'].includes(id)?'guidance':['csddd','eubr','eudr'].includes(id)?'supply':'disclosure';}
+const leadingCards = {
+  msci: ['MSCI', 'ESG 评级方法', '163 个子行业 · 33 个议题'],
+  csa: ['标普全球', 'CSA 企业可持续发展评估', '62 个行业 · 34 项准则'],
+  hkex: ['港交所', 'ESG 报告守则', '披露责任 · 34 项指标'],
+  ashare: ['A 股', '可持续发展报告指引与指南', '沪深北三所 · 21 项议题'],
+  mof: ['财政部', '企业可持续披露准则', '基本准则 · 气候 · 9 个行业']
+};
 async function renderHome(){
   const manifest=await json('data/manifest.json');
-  window.HaloCatalog.knowledge(root,manifest.standards,knowledgeCategory,href);
+  window.HaloCatalog.knowledge(root,manifest.standards,knowledgeCategory,href,leadingCards);
 }
 
 function darkHero(title,description,meta,eyebrow){return `<section class="topic-dark-hero"><span class="eyeline">${esc(eyebrow)}</span><h1>${esc(title)}</h1><p>${esc(description)}</p><div class="hero-facts">${meta.filter(Boolean).map(value=>`<span>${esc(value)}</span>`).join('')}</div></section>`;}
@@ -215,6 +222,16 @@ if (msciRoute) {
   return;
 }
 
+const readingStandard = originalPage === 'standard' ? params.get('id') : params.get('standard');
+const deepReading = ['ashare','hkex'].includes(readingStandard) && originalPage==='topic' &&
+  (params.get('detail')==='1' || /^#(?:guide|original|practical|source-|sse-casebook)/.test(location.hash));
+if (!deepReading && ['standard','topic'].includes(originalPage) &&
+    ['csa','ashare','hkex','mof'].includes(readingStandard)) {
+  import('./academy-reader.js?v=20261230-reading')
+    .then(({ renderReader }) => renderReader({ id:readingStandard, page:originalPage, params, href }))
+    .catch(() => errorState('暂时无法载入知识内容，请刷新页面重试。'));
+  return;
+}
 if(originalPage==='home'){
   renderHome().catch(()=>window.HaloCatalog.failed(root));
   return;

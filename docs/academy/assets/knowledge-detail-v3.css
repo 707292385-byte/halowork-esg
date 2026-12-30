@@ -259,3 +259,52 @@ details[open]>summary .st-caret{transform:rotate(-135deg) translateY(-2px);}
 .kd-page[data-system=greenfinance] .kd-content-card.kd-source-authority>header,
 .kd-page[data-system=greenfinance] .kd-content-card.kd-source-curated>header,
 .kd-page[data-system=greenfinance] .kd-content-card.kd-source-mixed>header{background:#fff;border-bottom-color:#e5e9e7}
+.venueDelta {
+  margin: 14px 0;
+  padding: 14px 18px;
+  border-inline-start: 3px solid #c47820;
+  border-radius: 6px;
+  background: #fff7e9;
+  color: #3f372c;
+}
+.venueDelta > strong {
+  font-size: 15px;
+  color: #874109;
+  font-weight: 650;
+}
+.venueDelta > div {
+  display: grid;
+  grid-template-columns: 9em minmax(0, 1fr);
+  align-items: baseline;
+  gap: 10px;
+  padding: 10px 0 0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.venueDelta > div + div {
+  margin-top: 10px;
+  border-top: 1px solid #ecdcc5;
+}
+.venueDelta b {
+  color: #85490f;
+  font-weight: 650;
+}
+.venueDelta p,
+#clauseText .venueDelta p {
+  margin: 0;
+  color: #43372b;
+}
+@media (max-width: 660px) {
+  .venueDelta {
+    padding: 12px 14px;
+  }
+  .venueDelta > div {
+    display: block;
+  }
+  .venueDelta b {
+    display: block;
+    margin-bottom: 3px;
+  }
+}
+
+.venueDelta mark { color:#753705;background:#ffdfaa;border-radius:3px;font-weight:650; }

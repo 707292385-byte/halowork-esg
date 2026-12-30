@@ -112,12 +112,12 @@ header .wrap {
 nav {
   gap: 32px;
 }
-.tabs button {
-  position: relative;
-  color: var(--muted);
-  padding: 9px 0;
-  font-size: 14px;
-  font-weight: 500;
+/* Shared by all five readers. Keep choices identifiable before hover. */
+:root {
+  --choice-border: #c5d6d2;
+  --choice-hover: #edf7f4;
+  --choice-ink: #21534c;
+  --link-rule: #8cbdb5;
 }
 button[aria-pressed='true'] {
   color: var(--ink);
@@ -125,14 +125,45 @@ button[aria-pressed='true'] {
 button[aria-pressed='true']:not(.tabs button) {
   font-weight: 650;
 }
-.tabs button[aria-pressed='true']:after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: calc(50% - 10px);
-  width: 20px;
-  height: 2px;
-  background: #08aa97;
+.tabs {
+  gap: 4px;
+  padding: 3px;
+  background: #f1f5f4;
+  border: 1px solid #dce6e3;
+  border-radius: 9px;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.tabs button {
+  color: var(--choice-ink);
+  border: 1px solid transparent;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.45;
+  min-height: 32px;
+}
+.tabs button:hover {
+  background: white;
+  border-color: var(--choice-border);
+}
+.tabs button[aria-pressed='true'] {
+  background: var(--green);
+  color: white;
+}
+@media (pointer: coarse) {
+  #read :is(.tabs, .clauseTabs) button {
+    min-height: 44px;
+  }
+}
+#read :is(button, a, select, summary):focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+#read .note {
+  text-decoration: underline dotted;
+  text-underline-offset: 2px;
 }
 main {
   padding-top: 25px;
@@ -338,12 +369,6 @@ section + section {
   flex-wrap: wrap;
   gap: 7px;
 }
-.tabs {
-  gap: 22px;
-}
-.tabs button {
-  padding: 7px 0;
-}
 .meter {
   background: #edf1f6;
   display: block;
@@ -428,9 +453,6 @@ footer {
   .fork:before,
   .fork:after {
     height: 36px;
-  }
-  .tabs {
-    gap: 15px;
   }
   .grades {
     font-size: 11px;
@@ -566,9 +588,6 @@ footer {
   }
   .line {
     align-items: center;
-  }
-  .tabs {
-    gap: 18px;
   }
   .title {
     margin-bottom: 12px;
@@ -914,10 +933,8 @@ button.study {
   .chapter .title {
     gap: 3px 12px;
   }
-  .chapter .tabs {
-    gap: 14px;
-  }
   .chapter .tabs button {
+    padding-inline: 8px;
     font-size: 13px;
   }
   .compare.single > div {
@@ -977,12 +994,6 @@ button.study {
   gap: 8px 24px;
   margin-bottom: 16px;
 }
-#topics .tabs {
-  gap: 26px;
-}
-#topics .tabs button {
-  padding: 7px 1px;
-}
 #topicReader {
   --accent: #006b5d;
   --wash: #edf8f5;
@@ -1041,9 +1052,15 @@ button.study {
   padding: 5px 7px;
   text-align: left;
 }
+.directoryGroup button[aria-pressed='false'] {
+  text-decoration: underline;
+  text-decoration-color: #b3c6c3;
+  text-underline-offset: 4px;
+}
 .directoryGroup button:hover {
   color: var(--accent);
   background: white;
+  text-decoration-color: currentColor;
 }
 .directoryGroup button[aria-pressed='true'] {
   color: white;
@@ -1297,9 +1314,6 @@ button.study {
   #topics .title {
     margin-bottom: 10px;
   }
-  #topics .tabs {
-    gap: 18px;
-  }
   .issueName h3 {
     font-size: 21px;
   }
@@ -1307,12 +1321,6 @@ button.study {
 @media (max-width: 620px) {
   #topics .title {
     gap: 6px 15px;
-  }
-  #topics .tabs {
-    gap: 14px;
-  }
-  #topics .tabs button {
-    font-size: 14px;
   }
   .compactPick {
     max-width: 100%;
@@ -1390,10 +1398,6 @@ button.study {
 @media (max-width: 420px) {
   #topics .title {
     display: block;
-  }
-  #topics .tabs {
-    gap: 23px;
-    margin-top: 4px;
   }
   #topics .tabs button {
     padding-bottom: 6px;
@@ -1523,11 +1527,11 @@ button.study {
     gap: 4px 10px;
   }
   #topics .tabs {
-    gap: 13px;
     margin-top: 0;
   }
   #topics .tabs button {
     font-size: 13px;
+    padding-inline: 6px;
   }
 }
 #score .title {
