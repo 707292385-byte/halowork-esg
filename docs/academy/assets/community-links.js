@@ -10,7 +10,7 @@ window.HaloLinks = (() => {
         kind:'查看行业平均权重，对比两个行业',keywords:'行业查询 GICS'},
       {key:'topics',prefix:'MSCI ',label:'议题查询',url:msci+'#topics',
         kind:'按环境、社会、治理查看关键议题与评估内容',keywords:'议题评估 评级指标'},
-      {key:'materiality',prefix:'双重',label:'重要性评估',url:pageHref('materiality.html'),
+      {key:'materiality',prefix:'双重',label:'重要性评估',url:pageHref('materiality.html',{v:'20261230-1'}),
         kind:'选择议题、手动调分并生成双重重要性矩阵',keywords:'影响重要性 财务重要性'}
     ].map(x=>({...x,title:x.prefix+x.label,keywords:x.prefix.trim()+x.label+' '+x.keywords}));
   }
