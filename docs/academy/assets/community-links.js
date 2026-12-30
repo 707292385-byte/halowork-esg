@@ -11,7 +11,7 @@ window.HaloLinks = (() => {
       {key:'topics',prefix:'MSCI ',label:'议题查询',url:msci+'#topics',
         kind:'按环境、社会、治理查看关键议题与评估内容',keywords:'议题评估 评级指标'},
       {key:'materiality',prefix:'双重',label:'重要性评估',url:pageHref('materiality.html'),
-        kind:'识别议题、收集问卷并生成重要性矩阵',keywords:'影响重要性 财务重要性'}
+        kind:'选择议题、手动调分并生成双重重要性矩阵',keywords:'影响重要性 财务重要性'}
     ].map(x=>({...x,title:x.prefix+x.label,keywords:x.prefix.trim()+x.label+' '+x.keywords}));
   }
   function news({observations,insights},pageHref,cardPublisher) {

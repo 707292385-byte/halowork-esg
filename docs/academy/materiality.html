@@ -3,17 +3,76 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="双重重要性评估：从行业与披露标准识别议题，形成评分结果与动态重要性矩阵">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
-  <title>双重重要性评估｜Xiao〇 ESG社区</title>
-  <link rel="stylesheet" href="assets/materiality.css?v=20261023-14">
-</head>
-<body>
-  <main id="materiality-app" aria-label="双重重要性评估工具">
-    <div class="dm-loading">正在加载议题库…</div>
-  </main>
+  <meta name="description" content="选择 ESG 议题，手动调整影响重要性与财务重要性得分，生成双重重要性矩阵图。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
+  <title>双重重要性评估 · Halo ESG 社区</title>
+  <link rel="stylesheet" href="assets/materiality.css?v=20261230-1">
   <script src="assets/materiality-topics.js?v=20261023-03" defer></script>
-  <script src="assets/vendor/jszip.min.js?v=3.10.1" defer></script>
-  <script src="assets/materiality.js?v=20261023-13" defer></script>
+  <script src="assets/materiality.js?v=20261230-1" defer></script>
+</head>
+<body id="materiality-app">
+  <header>
+    <a id="home" class="brand" href="community.html" aria-label="返回 Halo ESG 社区">
+      <svg aria-hidden="true" viewBox="0 0 40 40"><defs><linearGradient id="ring"><stop stop-color="#09ae9b"/><stop offset=".48" stop-color="#45dccc"/><stop offset="1" stop-color="#6184eb"/></linearGradient></defs><circle cx="20" cy="20" r="14" fill="none" stroke="url(#ring)" stroke-width="7"/></svg>
+      <span>Halo ESG</span>
+    </a>
+    <span class="crumb">双重重要性评估</span><span class="spacer"></span>
+    <nav class="steps" aria-label="评估步骤">
+      <button data-step="1"><i>1</i>选择议题</button>
+      <button data-step="2"><i>2</i>调整得分</button>
+      <button data-step="3"><i>3</i>生成矩阵</button>
+    </nav>
+  </header>
+  <main>
+    <div class="heading">
+      <h1 id="title" tabindex="-1">选择议题</h1><span id="total" class="muted"></span>
+      <span class="spacer"></span>
+      <button type="button" class="outline" id="add"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>添加议题</button>
+      <button type="button" class="outline" id="labels" hidden>显示编号</button>
+    </div>
+    <div class="workspace">
+      <nav class="nav" aria-label="筛选议题" id="filters"></nav>
+      <section id="picker" class="list" aria-label="议题库">
+        <div class="bar">
+          <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" aria-label="搜索议题" placeholder="搜索议题"></label>
+          <div class="switch"><button data-show="all">全部</button><button data-show="yes">已选</button><button data-show="no">未选</button></div>
+        </div>
+        <label class="batch flex"><input type="checkbox" id="batch"><span id="batchLabel"></span></label>
+        <div class="scroller" id="list"></div>
+      </section>
+      <aside id="chosen" aria-label="已选议题">
+        <div class="bar"><h2>已选议题</h2><span id="count" class="muted"></span><span class="spacer"></span><button id="clear" class="text">清空选择</button></div>
+        <div id="summary" class="scroller"></div>
+      </aside>
+      <section class="chart" id="chart" hidden aria-label="双重重要性矩阵">
+        <div class="flex chart-title"><h2>重要性矩阵</h2>
+          <div class="flex legend"><span>双重重要</span><span>单一重要</span><span>不重要</span></div>
+        </div>
+        <div data-matrix-wrap id="plot"></div>
+        <div class="thresholds" id="thresholds"></div>
+      </section>
+      <aside id="scores" hidden aria-label="议题评分">
+        <div class="bar"><h2 id="tableTitle">议题评分</h2><span class="spacer"></span><span id="tip" class="muted"></span></div>
+        <div class="columns muted"><span>议题</span><span>影响</span><span>财务</span><span>评估结果</span></div>
+        <div id="scoreRows" class="scroller"></div>
+      </aside>
+    </div>
+  </main>
+  <footer>
+    <button id="previous" class="outline" hidden>上一步</button><span id="status" role="status"></span><span class="spacer"></span>
+    <button id="next" class="primary" disabled>下一步，调整得分</button>
+  </footer>
+  <dialog id="custom" aria-labelledby="customTitle">
+    <form id="addForm">
+      <h2 id="customTitle">添加议题</h2>
+      <label>议题名称<input type="text" required maxlength="48" id="newName" placeholder="输入议题名称"></label>
+      <fieldset><legend>议题分类</legend><label><input type="radio" name="group" value="E" checked>环境</label><label><input type="radio" name="group" value="S">社会</label><label><input type="radio" name="group" value="G">治理</label></fieldset>
+      <div class="flex"><span class="spacer"></span><button type="button" class="outline" id="cancel">取消</button><button class="primary">添加并选中</button></div>
+    </form>
+  </dialog>
+  <dialog id="preview" aria-label="高清矩阵图">
+    <div class="bar"><h2>高清矩阵图</h2><span class="spacer"></span><button id="closePreview" class="outline">关闭</button></div>
+    <img id="picture" alt="双重重要性矩阵图">
+  </dialog>
 </body>
 </html>
