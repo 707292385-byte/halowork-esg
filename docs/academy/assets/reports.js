@@ -1,159 +1,498 @@
-(function(){
+(function () {
 'use strict';
-const PUBLIC_REPORTS_URL='https://707292385-byte.github.io/aiesg-workbench-downloads/academy/reports.html';
-if(location.protocol==='file:'){
-  const target=new URL(PUBLIC_REPORTS_URL);
-  new URLSearchParams(location.search).forEach((value,key)=>target.searchParams.append(key,value));
-  target.hash=location.hash;
+if (location.protocol==='file:') {
+  const target = new URL('https://esg.haloworkai.com/academy/reports.html');
+  target.search = location.search;
+  target.hash = location.hash;
   location.replace(target.href);
   return;
 }
-const EMBEDDED=new URLSearchParams(location.search).get('embed')==='1';
-function initialize(DATA){const LIVE=false;const TOKEN='';
-const $=id=>document.getElementById(id);const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const num=x=>(x||0).toLocaleString('zh-CN');const norm=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/\s+/g,'');
-const COMP=new Map(DATA.companies.map(c=>[c.id,c]));const BYID=new Map(DATA.reports.map(r=>[r.id,r]));const BYCOMP=new Map();for(const r of DATA.reports){if(!BYCOMP.has(r.c))BYCOMP.set(r.c,[]);BYCOMP.get(r.c).push(r);r.search=norm([r.short,r.code,r.t,COMP.get(r.c)?.name,COMP.get(r.c)?.full,...(COMP.get(r.c)?.aliases||[]),...(COMP.get(r.c)?.codes||[])].join(' '));}for(const c of DATA.companies)c.search=norm([c.name,c.full,...c.aliases,...c.codes].join(' '));
-const state={page:1,size:25,view:'reports',company:null,industries:new Set(),selected:new Set(),filtered:[],visibleCompanies:[],pending:[],folder:'',queue:null,downloaded:new Set()};let timer;
-function sizeLabel(bytes,exact=false){if(!bytes)return'未知';return(exact?'':'约 ')+(bytes/1048576>=1?(bytes/1048576).toFixed(1)+' MB':(bytes/1024).toFixed(0)+' KB');}
-function safeUrl(url){try{const u=new URL(url);return u.protocol==='https:'&&(/(^|\.)cninfo\.com\.cn$/.test(u.hostname)||/(^|\.)hkexnews\.hk$/.test(u.hostname))?u.href:'#';}catch{return'#';}}
-function toast(text){$('toast').textContent=text;$('toast').style.display='block';clearTimeout(timer);timer=setTimeout(()=>$('toast').style.display='none',4500);}
-function industryMatch(ind){if(!state.industries.size)return true;return [...state.industries].some(key=>{if(key==='unknown')return !ind[1];const parts=key.split('|');return ind[0]===parts[0]&&ind.slice(1,Number(parts[1])+1).join(' / ')===parts.slice(2).join('|');});}
-function renderIndustries(){const level=Number($('industry-level').value),q=norm($('industry-search').value),items=new Map();for(const c of DATA.companies)for(const ind of c.industries){if(!ind[level])continue;const name=ind.slice(1,level+1).join(' / ');const key=ind[0]+'|'+level+'|'+name;if(!q||norm(name).includes(q))items.set(key,{system:ind[0],name});}let last='',html='';for(const [key,v]of [...items].sort((a,b)=>a[1].system.localeCompare(b[1].system,'zh')||a[1].name.localeCompare(b[1].name,'zh'))){if(v.system!==last){html+='<div class="industry-group">'+esc(v.system)+'</div>';last=v.system;}html+='<label class="industry-option"><input type="checkbox" value="'+esc(key)+'" '+(state.industries.has(key)?'checked':'')+'><span>'+esc(v.name)+'</span></label>';}html+='<label class="industry-option"><input type="checkbox" value="unknown" '+(state.industries.has('unknown')?'checked':'')+'><span>行业待补充</span></label>';$('industry-list').innerHTML=html;}
-function filteredReports(){const q=norm($('query').value),m=$('market').value,y=$('year').value,lang=$('language').value,kind=$('kind').value,from=$('from-date').value,to=$('to-date').value;return DATA.reports.filter(r=>(!state.company||r.c===state.company)&&(!q||r.search.includes(q))&&(!m||r.m===m)&&(!y||(y==='unknown'?r.y==null:String(r.y)===y))&&(!lang||r.l===lang)&&(!kind||r.k===kind)&&(!from||r.d>=from)&&(!to||r.d<=to)&&industryMatch(r.ind));}
-function compare(a,b){switch($('sort').value){case'date-asc':return a.d.localeCompare(b.d)||a.id.localeCompare(b.id);case'company':return(COMP.get(a.c)?.name||a.short).localeCompare(COMP.get(b.c)?.name||b.short,'zh')||b.d.localeCompare(a.d);case'size-desc':return(b.sz||0)-(a.sz||0)||b.d.localeCompare(a.d);case'year-desc':return(b.y||0)-(a.y||0)||b.d.localeCompare(a.d);default:return b.d.localeCompare(a.d)||a.id.localeCompare(b.id);}}
-function apply(reset=true){if(reset){state.page=1;state.selected.clear();}state.filtered=filteredReports().sort(compare);const counts=new Map(),latest=new Map();for(const r of state.filtered){counts.set(r.c,(counts.get(r.c)||0)+1);if(!latest.has(r.c)||r.d>latest.get(r.c))latest.set(r.c,r.d);}const q=norm($('query').value),m=$('market').value;const reportFilter=$('year').value||$('language').value||$('kind').value||$('from-date').value||$('to-date').value;state.visibleCompanies=DATA.companies.filter(c=>(!state.company||c.id===state.company)&&(!q||c.search.includes(q)||counts.has(c.id))&&(!m||c.codes.some(x=>x.startsWith(m.toUpperCase()+':')))&&c.industries.some(ind=>industryMatch(ind))&&(!reportFilter||counts.has(c.id))).map(c=>({c,count:counts.get(c.id)||0,latest:latest.get(c.id)||''})).sort((a,b)=>$('sort').value==='company'?a.c.name.localeCompare(b.c.name,'zh'):b.count-a.count||a.c.name.localeCompare(b.c.name,'zh'));render();syncUrl();}
-function openCompany(id){state.company=id;state.view='reports';$('query').value='';apply();const c=COMP.get(id);$('company-title').textContent=c.name;$('company-description').textContent=[c.full,c.codes.join(' · ')].filter(Boolean).join('　');$('company-context').style.display='flex';window.scrollTo({top:0,behavior:'smooth'});}
-function reportRow(r){const c=COMP.get(r.c),checked=state.selected.has(r.id);return'<tr><td class="check-col"><input type="checkbox" class="report-check" data-id="'+esc(r.id)+'" aria-label="选择'+esc(r.t)+'" '+(checked?'checked':'')+'></td><td><button class="link company-name" data-company="'+esc(r.c)+'">'+esc(c.name||r.short)+'</button><span class="sub">'+esc(r.code.split(';').slice(0,2).join(' / '))+(r.code.split(';').length>2?' 等 '+r.code.split(';').length+' 个代码':'')+' · '+(r.m==='a'?'A股':'港股')+'</span>'+(r.short!==c.name?'<span class="sub">披露简称：'+esc(r.short)+'</span>':'')+'</td><td><a class="report-title" href="'+esc(safeUrl(r.url))+'" target="_blank" rel="noopener noreferrer">'+esc(r.t)+'</a><div class="meta"><span class="tag">'+esc(r.k)+'</span><span>'+ (r.l==='en'?'英文':'中文')+'</span>'+(r.rev?'<span class="tag revision">修订版</span>':'')+'</div></td><td>'+esc(r.ind[1]||'待补充')+'<span class="sub">'+esc(r.ind[2]||r.ind[0])+'</span></td><td class="numeric">'+(r.y||'未注明')+'</td><td class="numeric">'+esc(r.d)+'</td><td class="numeric">'+sizeLabel(r.sz,r.sizeExact)+'</td><td><div class="actions"><a href="'+esc(safeUrl(r.url))+'" target="_blank" rel="noopener noreferrer">查看</a><button class="link" data-download="'+esc(r.id)+'">下载</button>'+(LIVE&&state.downloaded.has(r.id)?'<a target="_blank" rel="noreferrer" href="/local-report?id='+encodeURIComponent(r.id)+'&token='+encodeURIComponent(TOKEN)+'">本地查看</a>':'')+'</div><a class="sub" href="'+esc(safeUrl(r.source))+'" target="_blank" rel="noopener noreferrer">来源</a></td></tr>';}
-function companyRow(o){const c=o.c;return'<tr><td><button class="link company-name" data-company="'+esc(c.id)+'">'+esc(c.name)+'</button><span class="sub">'+esc(c.full)+'</span></td><td>'+esc(c.codes.join(' · '))+'</td><td>'+c.industries.map(i=>esc(i[0]+' · '+(i[1]||'待补充'))).join('<br>')+'</td><td class="numeric">'+num(o.count)+'</td><td>'+esc(o.latest||'—')+'</td><td><button class="link" data-company="'+esc(c.id)+'">查看报告</button><button class="link" data-company-download="'+esc(c.id)+'" '+(!o.count?'disabled':'')+'>导出清单</button></td></tr>';}
-function render(){const isReports=state.view==='reports',items=isReports?state.filtered:state.visibleCompanies;const pages=Math.max(1,Math.ceil(items.length/state.size));state.page=Math.min(state.page,pages);const shown=items.slice((state.page-1)*state.size,state.page*state.size);$('report-table').hidden=!isReports;$('company-table').hidden=isReports;$('report-rows').innerHTML=isReports?shown.map(reportRow).join(''):'';$('company-rows').innerHTML=!isReports?shown.map(companyRow).join(''):'';$('empty').hidden=items.length>0;$('report-table').style.display=isReports&&items.length?'table':'none';$('company-table').style.display=!isReports&&items.length?'table':'none';$('reports-tab').classList.toggle('active',isReports);$('companies-tab').classList.toggle('active',!isReports);$('result-count').textContent=isReports?num(state.filtered.length)+' 份报告 · '+num(new Set(state.filtered.map(r=>r.c)).size)+' 家企业':num(items.length)+' 家企业 · '+num(state.filtered.length)+' 份报告';$('page-summary').textContent=items.length?'显示 '+num((state.page-1)*state.size+1)+'–'+num(Math.min(state.page*state.size,items.length))+'，共 '+num(items.length)+' 条':'0 条结果';$('page-number').textContent=state.page+' / '+pages;$('prev').disabled=state.page<=1;$('next').disabled=state.page>=pages;$('download-filtered').disabled=!state.filtered.length;$('download-selected').disabled=!state.selected.size;$('download-selected').textContent='导出所选'+(state.selected.size?' ('+num(state.selected.size)+')':'');$('select-page').checked=!!shown.length&&isReports&&shown.every(r=>state.selected.has(r.id));$('select-page').indeterminate=isReports&&shown.some(r=>state.selected.has(r.id))&&!shown.every(r=>state.selected.has(r.id));$('chips').innerHTML=[...state.industries].map(key=>'<button class="chip" data-remove-industry="'+esc(key)+'">'+esc(key==='unknown'?'行业待补充':key.split('|').slice(2).join('|'))+' ×</button>').join('');}
-function exportCSV(reports=state.filtered){if(EMBEDDED){toast('请点击右上方“独立打开”，再导出清单。');return;}const rows=[['报告名称','证券简称（披露时）','证券代码','公司全称','市场','行业体系','一级行业','二级行业','三级行业','报告年度','发布日期','报告大小（字节）','大小依据','语言','报告类型','报告链接','来源链接']];for(const r of reports)rows.push([r.t,r.short,r.code,COMP.get(r.c)?.full,r.m==='a'?'A股':'港股',...r.ind,r.y??'',r.d,r.sz??'',r.sizeExact?'实际文件':'来源估计',r.l==='zh'?'中文':'英文',r.k,r.url,r.source]);const csv='\ufeff'+rows.map(row=>row.map(v=>{let s=String(v??'');if(/^[=+\-@\t\r]/.test(s))s="'"+s;return'"'+s.replaceAll('"','""')+'"';}).join(',')).join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='ESG报告清单_'+new Date().toISOString().slice(0,10)+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);}
 
-function currentUrl(){
-  const url=new URL(location.href);
-  for(const [id,key] of [['query','q'],['market','market'],['year','year'],['language','language'],['kind','kind'],['from-date','from'],['to-date','to'],['sort','sort']]){
-    const value=$(id).value;
-    if(value&&!(id==='sort'&&value==='date-desc'))url.searchParams.set(key,value);else url.searchParams.delete(key);
+const $ = id => document.getElementById(id);
+const params = new URLSearchParams(location.search);
+const embedded = params.get('embed') === '1';
+const standalone = new URL(location.href);
+standalone.searchParams.delete('embed');
+$('standalone-link').href = standalone.href;
+if (embedded) {
+  document.body.classList.add('embedded');
+  for (const a of document.querySelectorAll('a[data-page]')) a.search = '?embed=1';
+  window.parent.postMessage({type:'aiesg-community-navigation',page:'reports.html'},'*');
+  let lastActivity = 0;
+  function notifyActivity() {
+    if (Date.now() - lastActivity < 5000) return;
+    lastActivity = Date.now();
+    window.parent.postMessage({type:'aiesg:community-activity'},'*');
   }
-  url.searchParams.delete('industry');
-  for(const key of state.industries)url.searchParams.append('industry',key);
-  if(state.company)url.searchParams.set('company',state.company);else url.searchParams.delete('company');
-  return url;
+  for (const event of ['pointerdown','keydown','scroll','touchstart']) {
+    document.addEventListener(event, notifyActivity, {passive:true,capture:true});
+  }
 }
-function syncUrl(){
-  const url=currentUrl();
-  history.replaceState(null,'',url);
-  url.searchParams.delete('embed');
-  $('standalone-link').href=url.href;
+
+const esc = x => String(x ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num = n => n.toLocaleString('zh-CN');
+const norm = x => String(x || '').normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const icon = name => '<svg class="ic" aria-hidden="true"><use href="#'+name+'"/></svg>';
+const industryName = name => (name || '待补充').replaceAll('(HS)','');
+function sizeLabel(bytes, exact) {
+  if (!bytes) return '大小未知';
+  return (exact ? '' : '约 ') + (bytes >= 1048576 ? (bytes/1048576).toFixed(1)+' MB' : (bytes/1024).toFixed(0)+' KB');
 }
-function showTools(){ $('download-dialog').showModal(); }
-function singleDownload(id){
-  const url=safeUrl(BYID.get(id)?.url);
-  if(url==='#'){toast('报告链接暂不可用');return;}
-  window.open(url,'_blank','noopener');
-  toast('原文已打开，请使用浏览器的下载或保存按钮。');
+function safeUrl(url) {
+  try {
+    const u = new URL(url);
+    if (u.protocol === 'https:' && /(^|\.)(cninfo\.com\.cn|hkexnews\.hk)$/.test(u.hostname)) return u.href;
+  } catch (error) { /* Invalid source links are omitted. */ }
+  return '';
 }
-$('industry-list').addEventListener('change',e=>{
-  if(e.target.type==='checkbox'){
-    e.target.checked?state.industries.add(e.target.value):state.industries.delete(e.target.value);
+let timer;
+function toast(message) {
+  $('toast').textContent = message;
+  $('toast').hidden = false;
+  clearTimeout(timer);
+  timer = setTimeout(() => $('toast').hidden = true, 4200);
+}
+for (const dialog of document.querySelectorAll('dialog')) {
+  dialog.querySelector('[data-close]').onclick = () => dialog.close();
+  dialog.addEventListener('click', e => {
+    if (e.target !== dialog) return;
+    const box = dialog.getBoundingClientRect();
+    if (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom) dialog.close();
+  });
+}
+$('tools-button').onclick = () => $('download-dialog').showModal();
+$('help-button').onclick = () => $('help-dialog').showModal();
+
+function initialize(data) {
+  const companies = new Map(data.companies.map(c => [c.id,c]));
+  const industryOptions = new Map();
+  const industryKeys = new Map();
+  function keysFor(ind) {
+    if (!industryKeys.has(ind)) {
+      const keys = ind[1] ? [] : ['unknown'];
+      for (const level of [1,2,3]) {
+        if (!ind[level]) continue;
+        const path = ind.slice(1,level+1).join(' / ');
+        const key = ind[0]+'|'+level+'|'+path;
+        keys.push(key);
+        industryOptions.set(key, {system:ind[0], level, path:industryName(path), name:industryName(ind[level])});
+      }
+      industryKeys.set(ind,keys);
+    }
+    return industryKeys.get(ind);
+  }
+  for (const c of companies.values()) {
+    c.search = norm([c.name,c.full,...c.aliases,...c.codes].join(' '));
+    c.industries.forEach(keysFor);
+  }
+  const byYear = r => String(r.y ?? 'unknown');
+  const years = new Set();
+  for (const r of data.reports) {
+    r.search = norm([r.short,r.code,r.t].join(' ')) + companies.get(r.c).search;
+    r.keys = keysFor(r.ind);
+    years.add(byYear(r));
+  }
+  const yearValues = [...years].sort((a,b) => (Number(b)||0) - (Number(a)||0));
+  const yearName = year => year === 'unknown' ? '未注明' : year || '全部';
+  for (const year of yearValues) $('year').add(new Option(yearName(year),year));
+  $('year-choices').innerHTML = ['', ...yearValues.slice(0,6)].map(year =>
+    '<button data-year="'+esc(year)+'">'+esc(yearName(year))+' <span></span></button>').join('');
+  $('as-of').textContent = '收录至 '+data.to;
+  const industries = new Set(params.getAll('industry').filter(k => k==='unknown' || industryOptions.has(k)));
+  const selected = new Set();
+  const fields = {query:'q',market:'market',year:'year',language:'language',kind:'kind'};
+  let page = 1, view = params.get('view') === 'companies' ? 'companies' : 'reports';
+  let company = companies.get(params.get('company')), previous = null;
+  let filtered = [], visibleCompanies = [], shown = [], debounce;
+  let from = '', to = '';
+  if (company) view = 'reports';
+  for (const [id,key] of Object.entries(fields)) {
+    if (params.has(key)) $(id).value = params.get(key);
+    if ($(id).selectedIndex === -1) $(id).selectedIndex = 0;
+  }
+  $('from-date').value = params.get('from') || '';
+  $('to-date').value = params.get('to') || '';
+  from = $('from-date').value;
+  to = $('to-date').value;
+  const reportSorts = new Map(Array.from($('sort').options, o => [o.value,o.textContent]));
+  const companySorts = new Map([['count','报告最多'],['company','企业名称'],['date-desc','最新发布']]);
+  function setSort(key) {
+    const choices = view === 'reports' ? reportSorts : companySorts;
+    $('sort').replaceChildren(...Array.from(choices, ([v,label])=>new Option(label,v)));
+    if (choices.has(key)) $('sort').value = key;
+  }
+  setSort(params.get('sort'));
+  function syncUrl() {
+    const url = new URL(location.href);
+    const set = (key,value) => value ? url.searchParams.set(key,value) : url.searchParams.delete(key);
+    for (const [id,key] of Object.entries(fields)) set(key,$(id).value);
+    set('from',from);
+    set('to',to);
+    set('view',view === 'companies' ? view : '');
+    set('sort',$('sort').selectedIndex ? $('sort').value : '');
+    set('company',company?.id);
+    url.searchParams.delete('industry');
+    for (const key of industries) url.searchParams.append('industry',key);
+    if (url.href !== location.href) history.replaceState(null,'',url);
+    url.searchParams.delete('embed');
+    $('standalone-link').href = url.href;
+  }
+
+  const sortedIndustries = [...industryOptions].sort(([,a],[,b]) =>
+    b.system.localeCompare(a.system,'zh') || a.path.localeCompare(b.path,'zh'));
+  function renderIndustries() {
+    const level = Number($('industry-level').value), q = norm($('industry-search').value);
+    let system = '', html = '';
+    function row(key,value,path) {
+      return '<label class="industry-option" title="'+esc(path)+'"><input type="checkbox" value="'+esc(key)+'" '+
+        (industries.has(key)?'checked':'')+'><span>'+esc(value)+'</span></label>';
+    }
+    for (const [key,item] of sortedIndustries) {
+      if (level !== item.level || !norm(item.system+item.path).includes(q)) continue;
+      if (system !== item.system) {
+        system = item.system;
+        html += '<h3>'+esc(system)+'行业</h3>';
+      }
+      html += row(key,level === 1 ? item.name : item.path,item.path);
+    }
+    if ('行业待补充'.includes(q)) html += row('unknown','行业待补充','行业待补充');
+    $('industry-list').innerHTML = html || '<p>未找到相关行业</p>';
+  }
+  function updateYearMenu() {
+    const year = $('year');
+    const quickYears = new Set([...$('year-choices').children]
+      .filter(b => getComputedStyle(b).display !== 'none').map(b => b.dataset.year));
+    for (const option of year.options) {
+      option.hidden = quickYears.has(option.value);
+    }
+    year.classList.toggle('other', !quickYears.has(year.value));
+  }
+  for (const max of [430,600]) matchMedia('(max-width: '+max+'px)').addEventListener('change',updateYearMenu);
+  function renderFilters(counts) {
+    const current = $('year').value;
+    for (const button of $('year-choices').children) {
+      const y = button.dataset.year;
+      button.setAttribute('aria-pressed',String(y === current));
+      button.querySelector('span').textContent = num(counts.get(y) || 0);
+    }
+    updateYearMenu();
+    $('clear-industries').disabled = !industries.size;
+    $('filter-count').textContent = industries.size + ['market','kind','language'].filter(id => $(id).value).length + Number(!!(from||to)) || '';
+    $('date-button').classList.toggle('applied', !!(from||to));
+    let chips = '';
+    function chip(id,text) {
+      return '<button data-remove="'+esc(id)+'" aria-label="移除'+esc(text)+'">'+esc(text)+icon('close')+'</button>';
+    }
+    for (const id of ['market','kind','language']) {
+      const active = !!$(id).value;
+      $(id).classList.toggle('applied',active);
+      if (active) chips += '<span class="mobile-chip">'+chip(id,$(id).selectedOptions[0].textContent)+'</span>';
+    }
+    if (from || to) chips += chip('date','发布于 '+(from||'不限')+' 至 '+(to||'不限'));
+    for (const key of industries) chips += chip(key,key==='unknown'?'行业待补充':industryOptions.get(key).path);
+    $('chips').innerHTML = chips;
+    $('company-context').hidden = !company;
+    $('companies-tab').hidden = !!company;
+    if (company) {
+      $('company-title').textContent = company.name;
+      $('company-description').textContent = [company.full,company.codes.join(' · ')].filter(Boolean).join('　');
+    }
+  }
+  function apply(reset = true) {
+    clearTimeout(debounce);
+    if (reset) { page = 1; selected.clear(); }
+    const query = norm($('query').value), market = $('market').value, lang = $('language').value;
+    const year = $('year').value, kind = $('kind').value, sort = $('sort').value;
+    const matches = keys => !industries.size || keys.some(k=>industries.has(k));
+    const counts = new Map(), latest = new Map(), yearCounts = new Map();
+    filtered = [];
+    for (const r of data.reports) {
+      if ((company && r.c !== company.id) || (query && !r.search.includes(query)) ||
+          (market && r.m !== market) || (lang && r.l !== lang) || (kind && r.k !== kind) ||
+          (from && r.d < from) || (to && r.d > to) || !matches(r.keys)) continue;
+      const y = byYear(r);
+      yearCounts.set(y,(yearCounts.get(y)||0)+1);
+      yearCounts.set('',(yearCounts.get('')||0)+1);
+      if (year && y !== year) continue;
+      filtered.push(r);
+      counts.set(r.c,(counts.get(r.c)||0)+1);
+      if (!latest.has(r.c) || r.d > latest.get(r.c)) latest.set(r.c,r.d);
+    }
+    const needReport = year || lang || kind || from || to;
+    visibleCompanies = data.companies.filter(c => (!company || c === company) &&
+      (!query || c.search.includes(query) || counts.has(c.id)) &&
+      (!market || c.codes.some(code=>code.startsWith(market.toUpperCase()+':'))) &&
+      c.industries.some(ind=>matches(keysFor(ind))) && (!needReport || counts.has(c.id))
+    ).map(c=>({c,count:counts.get(c.id)||0,latest:latest.get(c.id)||''}));
+    if (view === 'reports') {
+      filtered.sort((a,b) => {
+        switch (sort) {
+          case 'date-asc': return a.d.localeCompare(b.d) || a.id.localeCompare(b.id);
+          case 'company': return companies.get(a.c).name.localeCompare(companies.get(b.c).name,'zh') || b.d.localeCompare(a.d);
+          case 'size-desc': return (b.sz||0)-(a.sz||0) || b.d.localeCompare(a.d);
+          case 'year-desc': return (b.y||0)-(a.y||0) || b.d.localeCompare(a.d);
+          default: return b.d.localeCompare(a.d) || a.id.localeCompare(b.id);
+        }
+      });
+    } else {
+      visibleCompanies.sort((a,b) => (sort === 'count' ? b.count-a.count : sort === 'date-desc' ? b.latest.localeCompare(a.latest) : 0)
+        || a.c.name.localeCompare(b.c.name,'zh'));
+    }
+    renderFilters(yearCounts);
+    render();
+    syncUrl();
+  }
+  function action(label, glyph, attrs) {
+    return '<button class="icon" title="'+label+'" aria-label="'+label+'" '+attrs+'>'+icon(glyph)+'</button>';
+  }
+  function companyButton(c) {
+    return '<button class="company-name" title="'+esc(c.full||c.name)+'" data-company="'+esc(c.id)+'">'+esc(c.name)+'</button>';
+  }
+  function reportRow(r) {
+    const c = companies.get(r.c), url = safeUrl(r.url), source = safeUrl(r.source);
+    const market = r.m==='a'?'A股':'港股';
+    const industry = industryName(r.ind[1]);
+    const code = r.code.split(';').join(' / ');
+    const codes = '<span class="market '+(r.m==='a'?'cn':'hk')+'">'+market+'</span>'+esc(code);
+    const attrs = 'target="_blank" rel="noopener noreferrer"';
+    const title = url ? '<a class="report-title" href="'+esc(url)+'" '+attrs+' title="'+esc(r.t)+'">'+esc(r.t)+'</a>' : esc(r.t);
+    const meta = [r.k, r.l==='en'?'英文':'中文', r.rev?'修订版':'',sizeLabel(r.sz,r.sizeExact)].filter(Boolean).join(' · ');
+    const download = url ? action('下载报告','download','data-download="'+esc(r.id)+'"') : '';
+    const origin = source ? '<a class="icon" href="'+esc(source)+'" '+attrs+' title="查看披露来源" aria-label="查看披露来源">'+icon('source')+'</a>' : '';
+    return '<tr><td class="check-col"><input type="checkbox" class="report-check" data-id="'+esc(r.id)+'" aria-label="选择'+esc(r.t)+'"'+(selected.has(r.id)?' checked':'')+'></td>'+
+      '<td class="issuer">'+companyButton(c)+'<span class="sub" title="'+esc(market+' '+code+' · 披露简称 '+r.short)+'">'+codes+'</span></td>'+
+      '<td class="document"><div class="file">'+icon('pdf')+'<div>'+title+'<span class="sub">'+esc(meta)+'</span></div></div></td>'+
+      '<td class="industry" title="'+esc(industryName(r.ind.join(' / ')))+'">'+esc(industry)+'<span class="sub">'+esc(industryName(r.ind[2]||r.ind[0]))+'</span></td>'+
+      '<td class="year'+(r.y?'':' missing')+'">'+esc(r.y||'未注明')+'</td><td class="date">'+esc(r.d)+'</td>'+
+      '<td class="actions"><div>'+download+origin+'</div></td></tr>';
+  }
+  function companyRow({c,count,latest}) {
+    const names = c.industries.map(i=>industryName(i[1])).join(' / ');
+    const id = esc(c.id);
+    return '<tr><td class="issuer">'+companyButton(c)+'<span class="sub" title="'+esc(c.full)+'">'+esc(c.full)+'</span></td>'+
+      '<td class="codes" title="'+esc(c.codes.join(' · '))+'">'+esc(c.codes.join(' · '))+'</td>'+
+      '<td class="industry" title="'+esc(names)+'">'+esc(names)+'</td><td class="total">'+num(count)+' 份</td>'+
+      '<td class="date">'+esc(latest||'—')+'</td><td class="actions"><div>'+
+      action('查看企业报告','report','data-company="'+id+'"')+
+      action('导出企业报告清单','export','data-company-download="'+id+'"'+(!count?' disabled':''))+'</div></td></tr>';
+  }
+  function updateSelection() {
+    const checked = shown.filter(r=>selected.has(r.id)).length;
+    $('select-page').checked = checked > 0 && checked === shown.length;
+    $('select-page').indeterminate = checked > 0 && checked < shown.length;
+    $('download-selected').parentElement.hidden = !selected.size || view !== 'reports';
+    $('download-selected').textContent = '导出所选 ('+num(selected.size)+')';
+  }
+  function render() {
+    const isReports = view === 'reports', items = isReports ? filtered : visibleCompanies;
+    const size = Number($('page-size').value), pages = Math.max(1,Math.ceil(items.length/size));
+    page = Math.min(page,pages);
+    const start = (page-1)*size;
+    shown = items.slice(start,start+size);
+    $('report-table').hidden = !isReports || !items.length;
+    $('company-table').hidden = isReports || !items.length;
+    $('report-rows').innerHTML = isReports ? shown.map(reportRow).join('') : '';
+    $('company-rows').innerHTML = isReports ? '' : shown.map(companyRow).join('');
+    $('empty').hidden = !!items.length;
+    $('reports-tab').setAttribute('aria-pressed',String(isReports));
+    $('companies-tab').setAttribute('aria-pressed',String(!isReports));
+    $('stat-reports').textContent = num(filtered.length);
+    $('stat-companies').textContent = num(visibleCompanies.length);
+    $('result-count').textContent = num(filtered.length)+' 份报告 · '+num(visibleCompanies.length)+' 家企业';
+    $('page-summary').parentElement.hidden = !items.length;
+    $('page-summary').textContent = num(start+1)+'–'+num(start+shown.length)+' / '+num(items.length);
+    $('page-number').textContent = page+' / '+num(pages);
+    $('prev').disabled = page <= 1;
+    $('next').disabled = page >= pages;
+    $('download-filtered').disabled = !filtered.length;
+    $('apply-filter').textContent = '查看 '+num(items.length)+(isReports?' 份报告':' 家企业');
+    updateSelection();
+  }
+
+  function exportCSV(reports) {
+    if (embedded) { toast('请点击右上方“独立打开”，再导出清单。'); return; }
+    const rows = [['报告名称','证券简称（披露时）','证券代码','公司全称','市场','行业体系','一级行业','二级行业','三级行业','报告年度','发布日期','报告大小（字节）','大小依据','语言','报告类型','报告链接','来源链接']];
+    for (const r of reports) rows.push([r.t,r.short,r.code,companies.get(r.c).full,r.m==='a'?'A股':'港股',...r.ind,r.y??'',r.d,r.sz??'',r.sizeExact?'实际文件':'来源估计',r.l==='zh'?'中文':'英文',r.k,r.url,r.source]);
+    const csv = '\ufeff'+rows.map(row => row.map(v => {
+      let s = String(v??'');
+      if (/^[=+\-@\t\r]/.test(s)) s = "'"+s;
+      return '"'+s.replaceAll('"','""')+'"';
+    }).join(',')).join('\r\n');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+    a.download = 'ESG报告清单_'+new Date().toISOString().slice(0,10)+'.csv';
+    a.click();
+    setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+  }
+
+  $('report-layout').addEventListener('click',e=>{
+    const button = e.target.closest('button');
+    if (!button) return;
+    const attr = button.dataset;
+    if (attr.company) {
+      if (company) { $('company-context').scrollIntoView(); return; }
+      previous = {view,page,sort:$('sort').value,q:$('query').value,scroll:window.scrollY};
+      company = companies.get(attr.company);
+      view = 'reports';
+      setSort('date-desc');
+      $('query').value = '';
+      apply();
+      window.scrollTo(0,0);
+    } else if (attr.download) {
+      const url = safeUrl(shown.find(r => r.id === attr.download)?.url);
+      if (!url) { toast('报告链接暂不可用'); return; }
+      window.open(url,'_blank','noopener');
+      toast('请在原文页面下载或保存报告。');
+    } else if (attr.companyDownload) {
+      exportCSV(filtered.filter(r=>r.c === attr.companyDownload));
+    }
+  });
+  $('exit-company').onclick = () => {
+    company = null;
+    view = previous?.view || 'reports';
+    page = previous?.page || 1;
+    $('query').value = previous?.q || '';
+    setSort(previous?.sort);
+    selected.clear();
+    apply(false);
+    window.scrollTo(0,previous?.scroll || 0);
+    previous = null;
+  };
+  $('download-selected').onclick = () => exportCSV(filtered.filter(r=>selected.has(r.id)));
+  $('download-filtered').onclick = () => exportCSV(filtered);
+  $('select-page').onchange = e => {
+    for (const r of shown) e.target.checked ? selected.add(r.id) : selected.delete(r.id);
+    for (const box of $('report-rows').querySelectorAll('.report-check')) box.checked = e.target.checked;
+    updateSelection();
+  };
+  $('clear-selected').onclick = () => { selected.clear(); render(); };
+  $('report-rows').onchange = e => {
+    const box = e.target;
+    if (box.matches('.report-check')) {
+      box.checked ? selected.add(box.dataset.id) : selected.delete(box.dataset.id);
+      updateSelection();
+    }
+  };
+  $('chips').onclick = e => {
+    const b = e.target.closest('[data-remove]');
+    if (!b) return;
+    const key = b.dataset.remove;
+    if (key === 'date') from = to = '';
+    else if (industries.delete(key)) renderIndustries();
+    else $(key).value = '';
+    apply();
+  };
+  $('industry-list').onchange = e => {
+    const box = e.target;
+    box.checked ? industries.add(box.value) : industries.delete(box.value);
+    apply();
+  };
+  $('industry-search').oninput = renderIndustries;
+  $('industry-level').onchange = () => { renderIndustries(); $('industry-list').scrollTop = 0; };
+  $('clear-industries').onclick = () => { industries.clear(); renderIndustries(); apply(); };
+  $('year-choices').onclick = e => {
+    const b = e.target.closest('[data-year]');
+    if (b) { $('year').value = b.dataset.year; apply(); }
+  };
+  $('query').oninput = () => { clearTimeout(debounce); debounce = setTimeout(apply,160); };
+  for (const id of ['market','year','language','kind']) $(id).onchange = () => apply();
+  $('sort').onchange = () => { page = 1; apply(false); };
+  function go(n) {
+    page = n;
+    render();
+    document.querySelector('.results').scrollIntoView({block:'start'});
+  }
+  $('page-size').onchange = () => go(1);
+  $('prev').onclick = () => go(page-1);
+  $('next').onclick = () => go(page+1);
+  for (const type of ['reports','companies']) $(type+'-tab').onclick = () => {
+    if (view === type) return;
+    view = type;
+    page = 1;
+    setSort();
+    apply(false);
+  };
+  function reset() {
+    for (const id of [...Object.keys(fields),'industry-search']) $(id).value = '';
+    $('industry-level').value = '1';
+    company = previous = null;
+    from = to = '';
+    industries.clear();
+    setSort();
+    renderIndustries();
+    $('industry-list').scrollTop = 0;
     apply();
   }
-});
-$('chips').onclick=e=>{const b=e.target.closest('[data-remove-industry]');if(b){state.industries.delete(b.dataset.removeIndustry);renderIndustries();apply();}};
-$('industry-search').oninput=renderIndustries;
-$('industry-level').onchange=renderIndustries;
-$('clear-industries').onclick=()=>{state.industries.clear();renderIndustries();apply();};
-let debounce;
-$('query').oninput=()=>{clearTimeout(debounce);debounce=setTimeout(()=>apply(),180);};
-for(const id of ['market','year','language','kind','from-date','to-date','sort'])$(id).onchange=()=>apply();
-$('page-size').onchange=()=>{state.size=Number($('page-size').value);state.page=1;render();};
-$('prev').onclick=()=>{state.page--;render();};
-$('next').onclick=()=>{state.page++;render();};
-$('reports-tab').onclick=()=>{state.view='reports';state.page=1;render();};
-$('companies-tab').onclick=()=>{state.view='companies';state.page=1;render();};
-$('reset').onclick=()=>{
-  for(const id of ['query','market','year','language','kind','from-date','to-date','industry-search'])$(id).value='';
-  $('sort').value='date-desc';state.company=null;
-  $('company-context').style.display='none';state.industries.clear();renderIndustries();apply();
-};
-$('toggle-filter').onclick=()=>$('sidebar').classList.toggle('open');
-$('exit-company').onclick=()=>{state.company=null;$('company-context').style.display='none';apply();};
-$('select-page').onchange=e=>{for(const r of state.filtered.slice((state.page-1)*state.size,state.page*state.size))e.target.checked?state.selected.add(r.id):state.selected.delete(r.id);render();};
-document.addEventListener('change',e=>{
-  if(e.target.classList.contains('report-check')){
-    e.target.checked?state.selected.add(e.target.dataset.id):state.selected.delete(e.target.dataset.id);render();
-  }
-});
-document.addEventListener('click',e=>{
-  const target=e.target.closest('[data-company],[data-download],[data-company-download]');
-  if(!target)return;
-  if(target.dataset.company)openCompany(target.dataset.company);
-  else if(target.dataset.download)singleDownload(target.dataset.download);
-  else exportCSV(state.filtered.filter(r=>r.c===target.dataset.companyDownload));
-});
-$('download-selected').onclick=()=>exportCSV(state.filtered.filter(r=>state.selected.has(r.id)));
-$('download-filtered').onclick=()=>exportCSV();
-$('download-all').onclick=showTools;
-$('tools-button').onclick=showTools;
-$('company-download').onclick=()=>exportCSV();
-$('cancel-download').onclick=()=>$('download-dialog').close();
-$('help-button').onclick=()=>$('help-dialog').showModal();
-$('close-help').onclick=()=>$('help-dialog').close();
-for(const id of ['download-dialog','help-dialog'])$(id).addEventListener('click',e=>{if(e.target===$(id))$(id).close();});
-$('stat-reports').textContent=num(DATA.reports.length);
-$('stat-companies').textContent=num(DATA.companies.length);
-for(const year of [2021,2022,2023,2024,2025])$('stat-year-'+year).textContent=num(DATA.years[String(year)]);
-for(const year of [2025,2024,2023,2022,2021]){
-  const o=document.createElement('option');o.value=year;o.textContent=year+' 年度';$('year').appendChild(o);
+  $('reset').onclick = $('empty-reset').onclick = reset;
+  $('clear-filter').onclick = () => {
+    for (const id of ['market','kind','language','industry-search']) $(id).value = '';
+    from = to = '';
+    industries.clear();
+    renderIndustries();
+    apply();
+  };
+  const drawer = $('filter-dialog');
+  $('toggle-filter').onclick = () => {
+    $('mobile-fields').append($('fields'),$('sidebar'));
+    drawer.showModal();
+  };
+  drawer.onclose = () => {
+    $('filter-slot').append($('fields'));
+    $('side-slot').append($('sidebar'));
+  };
+  $('apply-filter').onclick = () => drawer.close();
+  matchMedia('(max-width: 820px)').addEventListener('change',e => {
+    if (!e.matches && drawer.open) drawer.close();
+  });
+  $('date-button').onclick = () => {
+    $('from-date').value = from;
+    $('to-date').value = to;
+    $('date-error').hidden = true;
+    $('date-dialog').showModal();
+  };
+  $('clear-date').onclick = () => {
+    $('from-date').value = $('to-date').value = '';
+    $('date-error').hidden = true;
+  };
+  $('apply-date').onclick = () => {
+    const a = $('from-date').value, b = $('to-date').value;
+    if (a && b && a > b) { $('date-error').hidden = false; return; }
+    from = a;
+    to = b;
+    $('date-dialog').close();
+    apply();
+  };
+  renderIndustries();
+  apply();
 }
-const params=new URLSearchParams(location.search);
-for(const [id,key] of [['query','q'],['market','market'],['year','year'],['language','language'],['kind','kind'],['from-date','from'],['to-date','to'],['sort','sort']]){
-  if(params.has(key))$(id).value=params.get(key);
-}
-if(!$('sort').value)$('sort').value='date-desc';
-const validIndustries=new Set(['unknown']);
-for(const c of DATA.companies)for(const ind of c.industries)for(const level of [1,2,3]){
-  if(ind[level])validIndustries.add(ind[0]+'|'+level+'|'+ind.slice(1,level+1).join(' / '));
-}
-for(const key of params.getAll('industry'))if(validIndustries.has(key))state.industries.add(key);
-renderIndustries();
-if(COMP.has(params.get('company')))openCompany(params.get('company'));else apply();
-if(EMBEDDED){
-  document.body.classList.add('embedded');
-  $('back-community').href='community.html?embed=1';
-  window.parent.postMessage({type:'aiesg-community-navigation',page:'reports.html'},'*');
-  let lastActivity=0;
-  const notifyActivity=()=>{const now=Date.now();if(now-lastActivity<5000)return;lastActivity=now;window.parent.postMessage({type:'aiesg:community-activity'},'*');};
-  for(const event of ['pointerdown','keydown','scroll','touchstart'])document.addEventListener(event,notifyActivity,{passive:true,capture:true});
-}
-syncUrl();
 
-}
-let loading=false;
-async function start(){
-  if(loading)return;loading=true;
-  document.getElementById('retry-load').hidden=true;
-  document.getElementById('load-title').textContent='正在载入报告';
-  document.getElementById('load-message').textContent='首次打开需要读取报告索引，请稍候。';
-  try{
-    const data=await ReportCatalogue.load((done,total)=>{
-      const bar=document.getElementById('load-progress');bar.max=total;bar.value=done;
-      document.getElementById('load-message').textContent='正在载入报告，请稍候… '+Math.round(done/total*100)+'%';
+let loading = false;
+async function start() {
+  if (loading) return;
+  loading = true;
+  $('retry-load').hidden = true;
+  $('load-title').textContent = '正在载入报告';
+  $('load-progress').hidden = false;
+  $('load-progress').removeAttribute('value');
+  $('load-message').textContent = '';
+  try {
+    const data = await ReportCatalogue.load((done,total)=>{
+      $('load-progress').max = total;
+      $('load-progress').value = done;
+      $('load-message').textContent = Math.round(done/total*100)+'%';
     });
     initialize(data);
-    document.getElementById('load-state').hidden=true;
-    document.getElementById('report-layout').hidden=false;
-    document.body.dataset.reportsReady='true';
-  }catch(error){
-    document.getElementById('load-title').textContent='报告暂时未能载入';
-    document.getElementById('load-message').textContent='请检查网络后重试，已读取的部分会保留。';
-    document.getElementById('retry-load').hidden=false;
-  }finally{loading=false;}
+    $('load-state').hidden = true;
+    $('report-layout').hidden = false;
+    document.body.dataset.reportsReady = 'true';
+  } catch (error) {
+    console.error('报告载入失败',error);
+    $('load-progress').hidden = true;
+    $('load-title').textContent = '报告暂时未能载入';
+    $('load-message').textContent = '请检查网络后重试';
+    $('retry-load').hidden = false;
+  } finally { loading = false; }
 }
-document.getElementById('tools-button').onclick=()=>document.getElementById('download-dialog').showModal();
-document.getElementById('cancel-download').onclick=()=>document.getElementById('download-dialog').close();
-document.getElementById('help-button').onclick=()=>document.getElementById('help-dialog').showModal();
-document.getElementById('close-help').onclick=()=>document.getElementById('help-dialog').close();
-if(EMBEDDED){document.body.classList.add('embedded');document.getElementById('back-community').href='community.html?embed=1';}
-const independent=new URL(location.href);independent.searchParams.delete('embed');document.getElementById('standalone-link').href=independent.href;
-document.getElementById('retry-load').onclick=start;
+$('retry-load').onclick = start;
 start();
 })();

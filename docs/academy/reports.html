@@ -1,11 +1,141 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ESG 报告查询 · Xiao〇社区</title><meta name="description" content="A股与港股ESG报告查询，支持企业、行业、年度筛选及报告查看下载。"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'"><link rel="stylesheet" href="assets/reports.css?v=20260928-01"><script src="assets/reports-data.js?v=20260928-01" defer></script><script src="assets/reports.js?v=20261023-01" defer></script><link rel="stylesheet" href="assets/report-download.css?v=20261027-carousel-v1"><script src="assets/report-download.js?v=20261027-01" defer></script></head><body><div class="report-shell"><nav class="report-nav"><a id="back-community" href="community.html">← Xiao〇社区</a><a class="standalone" id="standalone-link" href="reports.html" target="_blank" rel="noopener">独立打开 ↗</a></nav>
-<header class="header"><div class="identity"><div class="mark">〇</div><div><div class="eyebrow">XIAO〇 · ESG REPORTS</div><h1>ESG 报告查询</h1><small>从企业披露，找到工作中的参考。</small></div></div><div class="header-actions"><button id="tools-button">批量下载工具</button><button id="help-button">使用说明</button></div></header>
-<section class="load-state" id="load-state" role="status"><strong id="load-title">正在载入报告</strong><p id="load-message">首次打开需要读取报告索引，请稍候。</p><progress id="load-progress" max="9" value="0"></progress><button id="retry-load" hidden>重新载入</button></section><div class="layout" id="report-layout" hidden><aside class="sidebar" id="sidebar"><div class="side-title">行业筛选 <button class="link" id="clear-industries">清空</button></div><input type="search" id="industry-search" placeholder="搜索行业名称" aria-label="搜索行业名称"><label class="small" for="industry-level">行业层级</label><select id="industry-level"><option value="1">一级行业</option><option value="2">二级行业</option><option value="3">三级行业</option></select><div class="industry-list" id="industry-list"></div></aside>
-<main class="main"><div class="stats"><div class="stat total-stat"><span>企业数量</span><strong id="stat-companies">—</strong></div><div class="stat total-stat"><span>报告数量</span><strong id="stat-reports">—</strong></div><div class="annual-stats" aria-label="分年度报告数量"><div class="stat year-stat" title="2021年度报告数量"><span>2021年度</span><strong id="stat-year-2021">—</strong></div><div class="stat year-stat" title="2022年度报告数量"><span>2022年度</span><strong id="stat-year-2022">—</strong></div><div class="stat year-stat" title="2023年度报告数量"><span>2023年度</span><strong id="stat-year-2023">—</strong></div><div class="stat year-stat" title="2024年度报告数量"><span>2024年度</span><strong id="stat-year-2024">—</strong></div><div class="stat year-stat" title="2025年度报告数量"><span>2025年度</span><strong id="stat-year-2025">—</strong></div></div></div>
-<div class="context" id="company-context"><div><h2 id="company-title"></h2><p id="company-description"></p></div><div><button id="company-download" class="primary">导出企业清单</button> <button id="exit-company">返回全部</button></div></div>
-<div class="search-row"><input class="searchbox" type="search" id="query" placeholder="搜索企业名称、证券代码或报告名称" aria-label="搜索企业名称、证券代码或报告名称"><select id="market" aria-label="市场"><option value="">全部市场</option><option value="a">A 股</option><option value="hk">港股</option></select><button class="mobile-filter" id="toggle-filter">行业筛选</button></div>
-<div class="filter-row"><select id="year" aria-label="报告年度"><option value="">全部报告年度</option></select><select id="language" aria-label="报告语言"><option value="">全部语言</option><option value="zh">中文</option><option value="en">英文</option></select><select id="kind" aria-label="报告类型"><option value="">全部报告类型</option><option>ESG报告</option><option>年报含ESG</option><option>摘要</option></select><label for="from-date">发布于</label><input type="date" id="from-date" aria-label="发布开始日期"><span>至</span><input type="date" id="to-date" aria-label="发布结束日期"><button class="link" id="reset">重置筛选</button></div><div class="chips" id="chips"></div>
-<section class="panel"><div class="toolbar"><div class="tabs"><button id="reports-tab" class="active">报告</button><button id="companies-tab">企业</button></div><div class="tools"><button id="download-selected" disabled>导出所选</button><button id="download-filtered" class="primary">导出筛选清单</button><button id="download-all">批量下载工具</button></div></div><div class="result-caption"><span id="result-count"></span><select id="sort" aria-label="排序"><option value="date-desc">发布日期：从新到旧</option><option value="date-asc">发布日期：从旧到新</option><option value="company">企业名称</option><option value="size-desc">报告大小：从大到小</option><option value="year-desc">报告年度：从新到旧</option></select></div><div class="table-wrap"><table id="report-table"><thead><tr><th class="check-col"><input type="checkbox" id="select-page" aria-label="选择当前页报告"></th><th class="company-col">企业 / 证券代码</th><th>报告名称</th><th class="industry-col">行业</th><th class="year-col">年度</th><th class="date-col">发布日期</th><th class="size-col">报告大小</th><th class="action-col">操作</th></tr></thead><tbody id="report-rows"></tbody></table><table id="company-table" hidden><thead><tr><th class="company-col">企业</th><th>证券代码</th><th class="industry-col">行业</th><th class="year-col">报告数</th><th class="date-col">最新发布</th><th class="action-col">操作</th></tr></thead><tbody id="company-rows"></tbody></table></div><div class="empty" id="empty" hidden><strong>没有符合条件的结果</strong>试试其他企业名称，或清空部分筛选条件。</div><div class="pagination"><span id="page-summary"></span><div class="right"><select id="page-size" aria-label="每页数量"><option value="25">每页 25 条</option><option value="50">每页 50 条</option><option value="100">每页 100 条</option></select><button id="prev">上一页</button><span id="page-number"></span><button id="next">下一页</button></div></div></section>
-<p class="embedded-note">需要导出清单时，可先点击右上方“独立打开”。</p><p class="footnote">报告年度依据标题识别；未注明年度的报告单独保留。标记“约”的大小来自公告，下载后以实际文件为准。</p></main></div>
-<dialog class="modal" id="download-dialog" aria-labelledby="download-title"><h2 id="download-title">批量下载工具</h2><div data-report-download></div><div class="buttons"><button id="cancel-download">关闭</button></div></dialog>
-<dialog class="modal" id="help-dialog" aria-labelledby="help-title"><h2 id="help-title">使用说明</h2><p>搜索企业简称、全称、历史名称、证券代码或报告名称；行业可搜索并多选。年度筛选为2021—2025。</p><p>点击企业名称查看其报告；点击“查看”或“下载”打开原文，并使用浏览器的保存功能。</p><p>“导出筛选清单”包含所有分页。勾选报告后可导出所选；按企业、行业或全库批量下载请使用便携工具。</p><div class="buttons"><button id="close-help" class="primary">知道了</button></div></dialog><div class="toast" id="toast" role="status"></div><footer class="report-footer"><span>© 2026 Xiao〇 · ESG 报告查询</span><span>报告原文版权归披露企业所有</span></footer></div></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<meta name="description" content="按企业、证券代码、行业和年度查询 A 股与港股 ESG 报告，阅读原文或导出报告清单。">
+<title>ESG 报告查询 · Halo ESG 社区</title>
+<link rel="icon" href="assets/halo-ring.svg">
+<link rel="stylesheet" href="assets/report-download.css?v=20261027-carousel-v1">
+<link rel="stylesheet" href="assets/reports.css?v=20261230-1">
+<script src="assets/reports-data.js?v=20260928-01" defer></script>
+<script src="assets/reports.js?v=20261230-1" defer></script>
+<script src="assets/report-download.js?v=20261027-01" defer></script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden">
+<defs>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="report" viewBox="0 0 24 24"><path d="M10 21H5.5A1.5 1.5 0 0 1 4 19.5v-15A1.5 1.5 0 0 1 5.5 3H14l5 5v2M13 3v6h6M8 9h1M8 13h2"/><circle cx="16" cy="16" r="4"/><path d="m19 19 3 3"/></symbol>
+<symbol id="house" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v10H3ZM10 20v-6h4v6"/></symbol>
+<symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4.5 21v-1.5a6 6 0 0 1 6-6h3a6 6 0 0 1 6 6V21"/></symbol>
+<symbol id="desktop" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M12 17v3m-4 0h8"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/></symbol>
+<symbol id="reset-icon" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></symbol>
+<symbol id="export" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 11v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8"/></symbol>
+<symbol id="filter" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4.1 2L12 12.5V14m0 3v.1"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+<symbol id="source" viewBox="0 0 24 24"><path d="M13 4h7v7m0-7L9 15M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/></symbol>
+<symbol id="pdf" viewBox="0 0 24 24"><path d="M6.5 2.5H14l5 5V20a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 20V4a1.5 1.5 0 0 1 1.5-1.5ZM14 3v5h5M9 12h6m-6 4h4"/></symbol>
+<symbol id="prev-icon" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+<symbol id="next-icon" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="sort-icon" viewBox="0 0 24 24"><path d="M7 4v16m-4-4 4 4 4-4m6 4V4m-4 4 4-4 4 4"/></symbol>
+</defs></svg>
+<header class="top">
+  <div class="wrap bar">
+    <a href="community.html" class="brand" aria-label="Halo ESG 社区首页" data-page>Hal<img src="assets/halo-ring.svg" alt="o"><span>ESG</span><b>社区</b></a>
+    <nav aria-label="社区导航">
+      <a href="community.html" id="back-community" data-page class="home"><svg class="ic" aria-hidden="true"><use href="#house"/></svg>返回社区</a>
+      <span aria-current="page" class="reports"><svg class="ic" aria-hidden="true"><use href="#report"/></svg>报告查询</span>
+      <a href="profile.html" class="author" data-page><svg class="ic" aria-hidden="true"><use href="#person"/></svg>关于 Xiao〇</a>
+      <a href="https://haloworkai.com/" target="_blank" rel="noopener" class="work"><svg class="ic" aria-hidden="true"><use href="#desktop"/></svg>HaloWork 工作台</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="heading">
+    <h1>ESG 报告查询</h1>
+    <button id="help-button" class="icon" aria-label="使用说明" title="使用说明"><svg class="ic" aria-hidden="true"><use href="#help"/></svg></button>
+    <span id="as-of"></span>
+    <a id="standalone-link" href="reports.html" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#source"/></svg>独立打开</a>
+    <button id="tools-button" class="primary"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>批量下载工具</button>
+  </div>
+  <div id="load-state" role="status"><h2 id="load-title">正在载入报告</h2><progress id="load-progress"></progress><p id="load-message"></p><button id="retry-load" hidden>重新载入</button></div>
+  <div id="report-layout" hidden>
+    <div class="filters">
+      <label class="lookup"><svg class="ic" aria-hidden="true"><use href="#search"/></svg><input id="query" type="search" autocomplete="off" placeholder="企业、代码或报告名称" aria-label="搜索企业名称、证券代码或报告名称"></label>
+      <button id="toggle-filter" aria-haspopup="dialog"><svg class="ic" aria-hidden="true"><use href="#filter"/></svg>筛选<span id="filter-count"></span></button>
+      <div id="filter-slot">
+        <div id="fields">
+          <select id="market" aria-label="市场"><option value="">全部市场</option><option value="a">A 股</option><option value="hk">港股</option></select>
+          <select id="kind" aria-label="报告类型"><option value="">全部类型</option><option>ESG报告</option><option>年报含ESG</option><option>摘要</option></select>
+          <select id="language" aria-label="报告语言"><option value="">全部语言</option><option value="zh">中文</option><option value="en">英文</option></select>
+          <button id="date-button" aria-haspopup="dialog"><svg class="ic" aria-hidden="true"><use href="#calendar"/></svg>发布日期<svg class="ic" aria-hidden="true"><use href="#down"/></svg></button>
+        </div>
+      </div>
+      <button id="reset" title="重置筛选" aria-label="重置筛选"><svg class="ic" aria-hidden="true"><use href="#reset-icon"/></svg>重置</button>
+    </div>
+    <div class="years"><span>报告年度</span><div id="year-choices" role="group" aria-label="报告年度"></div><div class="year-list"><select id="year" aria-label="报告年度"><option value="">全部报告年度</option></select><span aria-hidden="true">更多年度</span></div></div>
+    <div id="chips"></div>
+    <div id="company-context" hidden>
+      <div><h2 id="company-title"></h2><p id="company-description"></p></div>
+      <button id="exit-company"><svg class="ic" aria-hidden="true"><use href="#prev-icon"/></svg>返回列表</button>
+    </div>
+    <div class="directory">
+      <div id="side-slot">
+        <aside id="sidebar">
+          <div class="side-head"><h2>行业筛选</h2><button id="clear-industries">清空</button></div>
+          <label class="lookup"><svg class="ic" aria-hidden="true"><use href="#search"/></svg><input type="search" id="industry-search" placeholder="搜索行业" aria-label="搜索行业"></label>
+          <select aria-label="行业层级" id="industry-level"><option value="1">一级行业</option><option value="2">二级行业</option><option value="3">三级行业</option></select>
+          <div id="industry-list"></div>
+        </aside>
+      </div>
+      <section class="results" aria-label="查询结果">
+        <div class="toolbar">
+          <button id="reports-tab">报告 <span id="stat-reports"></span></button>
+          <button id="companies-tab">企业 <span id="stat-companies"></span></button>
+          <span id="result-count" class="sr-only" role="status"></span>
+          <label class="sort" title="排序"><svg class="ic" aria-hidden="true"><use href="#sort-icon"/></svg><select id="sort" aria-label="排序"><option value="date-desc">最新发布</option><option value="date-asc">最早发布</option><option value="company">企业名称</option><option value="size-desc">文件最大</option><option value="year-desc">年度最新</option></select></label>
+          <button id="download-filtered" title="导出筛选结果中的全部报告清单" aria-label="导出报告清单"><svg class="ic" aria-hidden="true"><use href="#export"/></svg><span>导出清单</span></button>
+        </div>
+        <div class="table-wrap">
+          <table id="report-table" aria-label="报告列表">
+            <thead><tr><th class="check-col"><input type="checkbox" id="select-page" aria-label="选择当前页报告"></th><th class="company-col">企业 / 证券代码</th><th>报告名称</th><th class="industry-col">所属行业</th><th class="year-col">年度</th><th class="date-col">发布日期</th><th class="actions-col">操作</th></tr></thead>
+            <tbody id="report-rows"></tbody>
+          </table>
+          <table id="company-table" aria-label="企业列表" hidden>
+            <thead><tr><th>企业名称</th><th>证券代码</th><th>所属行业</th><th>报告数量</th><th>最近发布</th><th class="actions-col">操作</th></tr></thead>
+            <tbody id="company-rows"></tbody>
+          </table>
+        </div>
+        <div id="empty" hidden><h2>没有匹配的结果</h2><p>换个关键词，或调整筛选条件。</p><button id="empty-reset">重置筛选</button></div>
+        <div class="selection" hidden><button id="clear-selected">取消选择</button><button id="download-selected"></button></div>
+        <div class="pages">
+          <span id="page-summary"></span><select id="page-size" aria-label="每页数量"><option value="25">每页 25 条</option><option value="50">每页 50 条</option><option value="100">每页 100 条</option></select>
+          <button id="prev" aria-label="上一页"><svg class="ic" aria-hidden="true"><use href="#prev-icon"/></svg></button><span id="page-number"></span><button id="next" aria-label="下一页"><svg class="ic" aria-hidden="true"><use href="#next-icon"/></svg></button>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="wrap">报告原文版权归披露企业所有</footer>
+<dialog id="download-dialog" aria-labelledby="download-title">
+  <header><h2 id="download-title">批量下载工具</h2><button class="icon" aria-label="关闭" id="cancel-download" data-close><svg class="ic" aria-hidden="true"><use href="#close"/></svg></button></header>
+  <div data-report-download></div>
+</dialog>
+<dialog id="help-dialog" aria-labelledby="help-title">
+  <header><h2 id="help-title">使用说明</h2><button class="icon" aria-label="关闭" id="close-help" data-close><svg class="ic" aria-hidden="true"><use href="#close"/></svg></button></header>
+  <h3>查询报告</h3><p>输入企业简称、全称、历史名称、证券代码或报告名称。选择报告年度，也可以按发布日期筛选。年度按报告标题识别。</p>
+  <h3>查找同行</h3><p>在申万或恒生行业中勾选一个或多个行业。切换到「企业」，点击企业名称查看该企业的报告。</p>
+  <h3>阅读与下载</h3><p>点击标题阅读报告，点击下载图标打开原文后另存。报告大小标有「约」时为公告估算值。</p>
+  <h3>导出清单</h3><p>「导出清单」包含筛选出的全部报告及链接。勾选后可跨页导出所选报告。批量下载文件请使用「批量下载工具」。</p>
+</dialog>
+<dialog id="date-dialog" aria-labelledby="date-title">
+  <header><h2 id="date-title">发布日期</h2><button class="icon" aria-label="关闭" id="close-date" data-close><svg class="ic" aria-hidden="true"><use href="#close"/></svg></button></header>
+  <div class="dates"><label>开始日期<input type="date" id="from-date"></label><label>结束日期<input type="date" id="to-date"></label></div>
+  <p role="alert" id="date-error" hidden>结束日期不能早于开始日期</p>
+  <div class="dialog-actions"><button id="clear-date">清空</button><button class="primary" id="apply-date">确定</button></div>
+</dialog>
+<dialog id="filter-dialog" aria-labelledby="filter-title">
+  <header><h2 id="filter-title">筛选</h2><button class="icon" aria-label="关闭" id="close-filter" data-close><svg class="ic" aria-hidden="true"><use href="#close"/></svg></button></header>
+  <div id="mobile-fields"></div>
+  <div class="dialog-actions"><button id="clear-filter">重置</button><button class="primary" id="apply-filter">查看结果</button></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>
