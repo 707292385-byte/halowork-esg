@@ -1,5 +1,12 @@
 'use strict';
 
+// The community link can be followed before the homepage adds its workbench flag.
+if(window.parent!==window && !new URLSearchParams(location.search).has('embed')){
+  const url=new URL(location.href);
+  url.searchParams.set('embed','1');
+  history.replaceState(history.state,'',url.href);
+}
+
 window.HaloCases = function({embedded, pageHref, reportPageHref, escapeHtml: esc}) {
   const el = id => document.getElementById(id);
   const cases = window.HaloShowcase.cases;
