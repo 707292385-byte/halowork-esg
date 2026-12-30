@@ -224,9 +224,18 @@ if (msciRoute) {
 
 const readingStandard = originalPage === 'standard' ? params.get('id') : params.get('standard');
 const deepReading = ['ashare','hkex'].includes(readingStandard) && originalPage==='topic' &&
-  (params.get('detail')==='1' || /^#(?:guide|original|practical|source-|sse-casebook)/.test(location.hash));
+  (params.get('detail')==='1' || /^#(?:original|practical|source-|sse-casebook)/.test(location.hash) ||
+   (readingStandard === 'hkex' && /^#guide/.test(location.hash)) ||
+   (readingStandard === 'ashare' && /^#guide-/.test(location.hash)));
+if (readingStandard === 'ashare' && ['standard','topic'].includes(originalPage) && !deepReading) {
+  const reader = new URL('./ashare-reader.js?v=20261231-ashare', document.currentScript.src);
+  import(reader.href)
+    .then(({ renderReader }) => renderReader({ page:originalPage, params, href }))
+    .catch(() => errorState('未能载入 A 股指引与编制指南，请刷新页面重试。'));
+  return;
+}
 if (!deepReading && ['standard','topic'].includes(originalPage) &&
-    ['csa','ashare','hkex','mof'].includes(readingStandard)) {
+    ['csa','hkex','mof'].includes(readingStandard)) {
   import('./academy-reader.js?v=20261230-reading')
     .then(({ renderReader }) => renderReader({ id:readingStandard, page:originalPage, params, href }))
     .catch(() => errorState('暂时无法载入知识内容，请刷新页面重试。'));
