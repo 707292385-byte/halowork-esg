@@ -1,0 +1,133 @@
+/* All knowledge readers, including the standalone article and dialog views. */
+body[data-page] {
+  --reading-title: var(--accent, #006559);
+  --reading-link: #1556b6;
+}
+body[data-page='reader-mof'] { --reading-title: #155b80; }
+body[data-page='msci-reader'] { --reading-title: #214b8a; }
+
+/* Match the HKEX knowledge card in both the full reader and older section links. */
+body[data-page='reader-hkex'], body[data-page='knowledge-detail']:has(.kd-page[data-system='hkex']) {
+  --accent: #126da0;
+  --reading-title: #183f5c;
+  --tint: #eef5fb;
+  --wash: #f3f7fb;
+  --choice-border: #cedde9;
+}
+.kd-page[data-system='hkex'] {
+  --kd: var(--reading-title);
+  --kd-soft: var(--tint);
+  background: #f6f8fa;
+}
+.kd-page[data-system='hkex'] :is(.kd-main, .kd-sidebar, .kd-sec, .kd-sec h2, .kd-content-card,
+  .kd-content-card > header, .kd-card-grid article, .kd-flow article, .kd-guide-table, .data-table, th, td) {
+  border-color: #dce5ed;
+}
+.kd-page[data-system='hkex'] :is(.kd-crumb b, .kd-crumb span),
+.kd-page[data-system='hkex'] ~ .reader-end-nav button {
+  color: var(--reading-title);
+}
+.kd-page[data-system='hkex'] ~ :is(.reader-end-nav, .reader-float),
+.kd-page[data-system='hkex'] ~ :is(.reader-end-nav, .reader-float) :is(a, button) {
+  border-color: var(--choice-border);
+}
+.kd-page[data-system='hkex'] ~ :is(.reader-end-nav, .reader-float) :is(a, button):hover {
+  background: var(--tint);
+  border-color: var(--accent);
+}
+.kd-page[data-system='hkex'] .kd-sidebar nav a:not(:hover) {
+  border-color: var(--choice-border);
+}
+.kd-page[data-system='hkex'] .kd-source-curated > header {
+  background: var(--wash);
+}
+.kd-page[data-system='hkex'] .kd-content-card.kd-source-ai {
+  border-color: var(--choice-border);
+  border-left-color: var(--accent);
+  background: white;
+}
+.kd-page[data-system='hkex'] .kd-source-ai > header {
+  background: var(--tint);
+  border-bottom-color: var(--choice-border);
+}
+.kd-page[data-system='hkex'] .kd-source-ai .kd-provenance {
+  display: inline-block;
+  background: #d6e9fa;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 11px;
+}
+
+/* Keep the contrast of controls, chart keys, rating scales and inverse headings. */
+body[data-page] :is(main, dialog, #tip, .kd-qtip)
+  :where(article, section, div, p, em, b, strong, small, span, li, dd, dt, th, td, label, figcaption, caption, blockquote, output, summary, time):not(
+    :where(a, a *, button *, nav *, svg *, [role="button"] *, .issbRoot, .issbRoot *, .mapRoot, .mapRoot *,
+      .ribbon *, .path li > span, .track b, .tree > strong, .kd-flow article > span, .grade, .grade *, .grades *, mark, mark *)) {
+  color: #000 !important;
+}
+body[data-page] :is(main, dialog) :is(h1,h2,h3,h4,h5,h6) {
+  color: var(--kd, var(--reading-title)) !important;
+}
+body[data-page] :is(main, dialog) :is(h1,h2,h3,h4,h5,h6) :is(b,strong,.tail):not(a *) {
+  color: inherit !important;
+}
+body[data-page] :is(main, dialog, footer, header, #tip, .kd-qtip)
+  a[href]:not(.brand, [role="button"], .skip),
+body[data-page] :is(main, dialog) button:is(.ref, .readLink) {
+  color: var(--reading-link) !important;
+  text-decoration: underline !important;
+  text-decoration-color: currentColor !important;
+  text-underline-offset: .19em;
+  text-decoration-thickness: 1px !important;
+}
+body[data-page] :is(main, dialog) a[href]:not(.brand, [role="button"]) :is(b,strong,span,small) {
+  color: inherit !important;
+}
+body[data-page] :is(main,dialog) :is(a.note, button.note, button.kd-q-btn) {
+  display: inline-block;
+  font: 500 10px/1.15 system-ui, sans-serif !important;
+  margin: 0 0 0 .28em;
+  padding: 0 1px;
+  background: transparent;
+  white-space: nowrap;
+  vertical-align: super;
+  color: var(--reading-link) !important;
+  text-underline-offset: 2px;
+}
+body[data-page] :is(main,dialog) :is(button.note, button.kd-q-btn) {
+  text-decoration: underline dotted !important;
+  cursor: help;
+}
+body[data-page] :is(main,dialog) a.note { cursor: pointer; }
+body[data-page] main a:is(.kd-back, .local, .button, .reader-next) {
+  background: #eef5fc;
+  border-color: #c4d6ee;
+}
+body[data-page] main .units button.note {
+  font: inherit !important;
+  line-height: 1.5 !important;
+  white-space: normal;
+  vertical-align: baseline;
+  color: #000 !important;
+}
+body[data-page] main :is(.issbStandard, .issbGuide) { padding-inline: clamp(12px, 1.1vw, 18px); }
+body[data-page] main .issbStandard h3 a { font-size: 15px; }
+body[data-page] main .issbStandard h3 strong { margin-bottom: 8px; }
+body[data-page] main .readLink small { color: inherit; }
+body[data-page] :is(.kd-qtip, #hint, #tip) {
+  background: #fff;
+  color: #000;
+}
+body[data-page] :is(.kd-qtip, #hint, #tip) :is(p, b, span, div, small) { color: #000 !important; }
+body[data-page] :is(main,dialog) a[href]:focus-visible {
+  outline: 2px solid var(--reading-link);
+  outline-offset: 3px;
+}
+body[data-page] :is(main,dialog) a[href]:hover {
+  text-decoration-thickness: 2px !important;
+}
+body[data-page='ashare-reader'] .refer a.note {
+  vertical-align: baseline;
+  font: inherit !important;
+  margin-left: 1em;
+}

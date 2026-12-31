@@ -82,9 +82,6 @@ export async function renderReader({ params, href, page }) {
     vote: [34, 9, 'in excess of 10% in the most recently reported election'],
     periodic: [3, 9, 'fully reviewed at least once a year'],
   };
-  let hold = null,
-    timer = 0;
-  const hint = $('#hint');
   const docTitles = {
     1: 'ESG 评级方法论',
     3: 'ESG 评级流程',
@@ -93,36 +90,8 @@ export async function renderReader({ params, href, page }) {
   const urlPage = (id, p) => url[id] + (p ? '#page=' + p : '');
   for (const a of all('#sources [data-doc]')) a.href = urlPage(a.dataset.doc, a.dataset.page);
 
-  function closeHint() {
-    clearTimeout(timer);
-    hint.hidden = true;
-    if (hold) hold.setAttribute('aria-expanded', 'false');
-    hold = null;
-  }
-  function showHint(b) {
-    closeHint();
-    hold = b;
-    const [n, p, q] = refs[b.dataset.ref];
-    $('#quote').textContent = q;
-    $('#doc').textContent = 'MSCI《' + docTitles[n] + '》第 ' + p + ' 页';
-    hint.hidden = false;
-    b.setAttribute('aria-expanded', 'true');
-    let r = b.getBoundingClientRect();
-    hint.style.left = Math.max(10, Math.min(innerWidth - hint.offsetWidth - 10, r.left - 90)) + 'px';
-    hint.style.top =
-      Math.max(
-        8,
-        r.bottom + 8 + hint.offsetHeight > innerHeight ? r.top - hint.offsetHeight - 8 : r.bottom + 8,
-      ) + 'px';
-  }
-  function later() {
-    clearTimeout(timer);
-    timer = setTimeout(() => {
-      if (hold !== document.activeElement && !hint.matches(':hover')) closeHint();
-    }, 200);
-  }
   function wireNotes(scope) {
-    scope.querySelectorAll('.note:not([aria-expanded])').forEach((b) => {
+    scope.querySelectorAll('button.note').forEach((b) => {
       const prev = b.previousSibling,
         tail = document.createElement('span');
       tail.className = 'tail';
@@ -132,38 +101,14 @@ export async function renderReader({ params, href, page }) {
         b.before(tail);
         tail.append(cut, b);
       }
-      b.setAttribute('aria-label', '查看英文原文片段和出处');
-      b.setAttribute('aria-controls', 'hint');
-      b.setAttribute('aria-expanded', 'false');
-      b.onmouseenter = b.onfocus = b.onclick = () => showHint(b);
-      b.onmouseleave = b.onblur = later;
+      const [id, page] = refs[b.dataset.ref];
+      b.outerHTML = AcademyReading.link(url[id], page, 'MSCI《' + docTitles[id] + '》');
     });
   }
-  hint.onmouseenter = () => clearTimeout(timer);
-  hint.onmouseleave = later;
-  document.addEventListener('pointerdown', (e) => {
-    if (!e.target.closest('#hint,.note')) closeHint();
-  });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeHint();
-  });
-  window.addEventListener('resize', closeHint);
-  window.addEventListener(
-    'scroll',
-    () => {
-      if (!hold) return;
-      const r = hold.getBoundingClientRect();
-      if (r.bottom < 0 || r.top > innerHeight) closeHint();
-      else if (hold === document.activeElement || hint.matches(':hover')) showHint(hold);
-      else closeHint();
-    },
-    { passive: true },
-  );
   const safe = (s) =>
     s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
   const methodOf = (t) => (t.kind === '治理' ? 'board' : t.kind === '机遇' ? 'clean' : 'carbon');
   function setMethod(method) {
-    closeHint();
     all('[data-method]').forEach((b) => {
       const selected = b.dataset.method === method;
       b.setAttribute('aria-pressed', String(selected));
@@ -237,7 +182,6 @@ export async function renderReader({ params, href, page }) {
   };
   const themeNames = (ts) => [...new Set(ts.map((t) => t.theme))];
   function setPillar(p, id, manual = true) {
-    closeHint();
     const ts = topics.filter((t) => t.p === p);
     const next = ts.find((t) => t.id === (id || selectedByPillar.get(p))) || ts[0];
     all('[data-pillar]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.pillar === p)));
@@ -271,7 +215,6 @@ export async function renderReader({ params, href, page }) {
     chooseTopic(next, manual);
   }
   function chooseTopic(t, manual = true) {
-    closeHint();
     selectedByPillar.set(t.p, t.id);
     pick.value = String(t.id);
     all('#topicIndex [data-topic]').forEach((btn) =>

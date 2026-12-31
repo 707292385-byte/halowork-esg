@@ -215,7 +215,7 @@ const msciRoute =
     ['overview', 'process', 'materiality'].includes(params.get('id')));
 if (msciRoute) {
   // The embedded community has an opaque origin. Resolve the module before importing it.
-  const readerUrl = new URL('./msci-reader.js?v=20261230-tabs1', document.currentScript.src);
+  const readerUrl = new URL('./msci-reader.js?v=20261231-reading', document.currentScript.src);
   import(readerUrl.href)
     .then(({ renderReader }) => renderReader({ page: originalPage, params, href }))
     .catch(() => errorState('未能载入 MSCI 评级方法，请刷新页面重试。'));
@@ -228,15 +228,23 @@ const deepReading = ['ashare','hkex'].includes(readingStandard) && originalPage=
    (readingStandard === 'hkex' && /^#guide/.test(location.hash)) ||
    (readingStandard === 'ashare' && /^#guide-/.test(location.hash)));
 if (readingStandard === 'ashare' && ['standard','topic'].includes(originalPage) && !deepReading) {
-  const reader = new URL('./ashare-reader.js?v=20261231-ashare', document.currentScript.src);
+  const reader = new URL('./ashare-reader.js?v=20261231-reading', document.currentScript.src);
   import(reader.href)
     .then(({ renderReader }) => renderReader({ page:originalPage, params, href }))
     .catch(() => errorState('未能载入 A 股指引与编制指南，请刷新页面重试。'));
   return;
 }
+const readingGuides = new Set(['gri', 'sasb', 'ifrs', 'ecovadis', 'guozheng', 'sbti', 'ghg', 'tcfd', 'cdp', 'assurance', 'tnfd', 'esrs', 'csddd', 'eubr', 'eudr', 'sustainalytics', 'cass', 'oecd', 'iso26000', 'carbonpricing', 'greenfinance']);
+if (readingGuides.has(readingStandard) && ['standard','topic'].includes(originalPage)) {
+  const reader = new URL('./study-reader.js?v=20261231-reading', document.currentScript.src);
+  import(reader.href)
+    .then(({ renderReader }) => renderReader({ id:readingStandard, page:originalPage, params, href }))
+    .catch(error => { console.error(error); errorState('未能载入知识内容，请刷新页面重试。'); });
+  return;
+}
 if (!deepReading && ['standard','topic'].includes(originalPage) &&
     ['csa','hkex','mof'].includes(readingStandard)) {
-  import('./academy-reader.js?v=20261230-reading')
+  import(new URL('./academy-reader.js?v=20261231-hk-blue', document.currentScript.src).href)
     .then(({ renderReader }) => renderReader({ id:readingStandard, page:originalPage, params, href }))
     .catch(() => errorState('暂时无法载入知识内容，请刷新页面重试。'));
   return;

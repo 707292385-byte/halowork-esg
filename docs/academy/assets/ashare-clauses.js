@@ -111,10 +111,16 @@
     return result + after.map((p) => format(p, group[0])).join('');
   }
   function links(group, esc) {
+    const pageUrl = (file) => {
+      const url = file?.sourceUrl;
+      const page = file?.pages?.[0];
+      if (!/\.pdf(?:\?|$)/i.test(url) || !Number.isSafeInteger(page) || page < 1) return url;
+      return url.split('#')[0] + '#page=' + page;
+    };
     return group
       .flatMap((v) => [
-        [v.sourceUrl, markets[v.exchange]],
-        [v.officialEnglish?.sourceUrl, markets[v.exchange] + '英文'],
+        [pageUrl(v), markets[v.exchange]],
+        [pageUrl(v.officialEnglish), markets[v.exchange] + '英文'],
       ])
       .filter(([url]) => /^https?:\/\//i.test(url || ''))
       .map(

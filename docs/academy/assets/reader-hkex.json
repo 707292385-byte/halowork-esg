@@ -17,7 +17,25 @@
         "董事会声明、汇报原则的应用和汇报范围均需交代。",
         "一般披露和关键绩效指标均受此约束，未披露时应说明理由。",
         "范围 1 和 2 排放单列为强制。其余要求按年度、板块及指数身份判断。"
-      ]
+      ],
+      "brief": {
+        "title": "刊发与例外",
+        "rows": [
+          [
+            "报告形式",
+            "按年刊发，与年报涵盖相同期间。可并入年报或单独刊发，两种形式均须在港交所及发行人网站登载。"
+          ],
+          [
+            "未披露的事项",
+            "逐条识别适用义务。“不遵守就解释”需要针对具体未披露事项给出经过审慎考虑的理由。"
+          ],
+          [
+            "气候宽免",
+            "合理资料、能力、商业敏感及财务影响宽免的适用条款和条件不同，不能将其理解为统一的过渡期。"
+          ]
+        ],
+        "example": false
+      }
     },
     {
       "id": "hkex-1-2",
@@ -38,7 +56,25 @@
         "说明统计标准、方法、假设、计算工具及转换因素来源。",
         "如实呈现正面和负面表现，避免只选取有利的数据和图表。",
         "说明会影响跨期比较的方法、指标或范围变化。"
-      ]
+      ],
+      "brief": {
+        "title": "跨期比较时怎样应用四项原则",
+        "rows": [
+          [
+            "议题变动",
+            "交代新增、调整或不再重点披露的议题如何产生，保留选择标准和重要持份者意见。"
+          ],
+          [
+            "数值变动",
+            "对照前后两期的统计边界、单位、转换因素和计算工具，区分经营变化与口径变化。"
+          ],
+          [
+            "表现评价",
+            "把进度落后的目标与进展较好的目标放在一起，说明两者的原因及影响。"
+          ]
+        ],
+        "example": true
+      }
     },
     {
       "id": "hkex-1-3",
@@ -57,7 +93,25 @@
         "声明需涵盖监督、评估和管理重要议题的方针，以及目标进度检视。",
         "说明哪些议题进入报告、数据如何计算、前后期间如何比较。",
         "交代哪些实体和业务纳入报告、如何选定，以及变更的范围和原因。"
-      ]
+      ],
+      "brief": {
+        "title": "三个容易混淆的范围",
+        "rows": [
+          [
+            "报告涵盖范围",
+            "列示纳入的实体和业务。按收入筛选时还应考虑低收入但风险显著的经营活动。"
+          ],
+          [
+            "气候披露的报告实体",
+            "与相关财务报表的报告实体衔接。识别风险时也应考虑供应商、客户等价值链环节。"
+          ],
+          [
+            "排放核算边界",
+            "说明所用核算方法及组织边界。区分集团内设施的直接排放、外购能源与其他价值链排放。"
+          ]
+        ],
+        "example": false
+      }
     },
     {
       "id": "hkex-2-1",
@@ -76,7 +130,25 @@
         "区分董事会的监督责任与工作组的编制分工。",
         "列出所覆盖的实体、业务和主要持份者，据此识别重要议题。",
         "为目标确定衡量方法，用报告期表现说明进度。"
-      ]
+      ],
+      "brief": {
+        "title": "编备工作如何衔接",
+        "rows": [
+          [
+            "报告期前",
+            "明确分工，核对今年的适用规定，列出要收集的指标、所属部门和统计范围。"
+          ],
+          [
+            "报告期内",
+            "开展重要性评估，确定目标，按期收集数据并分析异常，向董事会汇报进度。"
+          ],
+          [
+            "结账至刊发",
+            "核对合并范围与全年数据，处理缺项，完成审阅、审批和刊发。"
+          ]
+        ],
+        "example": true
+      }
     },
     {
       "id": "hkex-2-2",
@@ -95,7 +167,29 @@
         "从业务活动、运营地区和持份者关切识别潜在议题。",
         "说明选取重要议题的过程及所用准则。",
         "已开展持份者参与的，交代所选对象、过程和结果。"
-      ]
+      ],
+      "brief": {
+        "title": "从候选议题到披露范围",
+        "rows": [
+          [
+            "内部评估",
+            "按业务、运营地点、风险和法规逐项判断。例如缺水既会影响生产连续性，也会影响周边用水者。"
+          ],
+          [
+            "外部评估",
+            "识别受影响的群体，了解他们关注的影响及程度。比较不同群体的意见，避免以单一平均分掩盖显著影响。"
+          ],
+          [
+            "综合判断",
+            "可用矩阵对照双方看法，复核只有一方高度关注的事项，记录选择依据。董事会确定哪些事项重要。"
+          ],
+          [
+            "结果留存",
+            "保留候选清单、筛选标准、参与对象、意见摘要及最终决定，说明意见如何影响选择。"
+          ]
+        ],
+        "example": false
+      }
     },
     {
       "id": "hkex-2-3",
@@ -114,7 +208,25 @@
         "分别说明排放目标和废弃物减量目标，交代达标行动。",
         "区分能源使用效益目标和用水效益目标。",
         "说明采取的步骤，并在董事会声明中交代如何检视相关进度。"
-      ]
+      ],
+      "brief": {
+        "title": "从目标到进展披露",
+        "rows": [
+          [
+            "设定",
+            "可用 SMART 检查目标是否具体、可衡量、可实现、与业务相关且有时限。明确基准期、覆盖业务和计算口径。"
+          ],
+          [
+            "落实",
+            "把改造计划与时间表、负责部门及所需资源对应。记录进度，检查业务量变化是否影响强度指标。"
+          ],
+          [
+            "评价",
+            "同时列示基准值、实际值及目标值。说明进度差距和修订原因，并交代董事会如何检讨表现。"
+          ]
+        ],
+        "example": false
+      }
     },
     {
       "id": "hkex-5-1",
@@ -462,7 +574,61 @@
         "实体资产可能受灾害或长期气候变化影响，政策、市场和技术变化则可能带来转型风险。",
         "识别可能改变业务前景的产品、服务或运营机会。",
         "说明各时间跨度的定义及其与企业规划周期的关系。"
-      ]
+      ],
+      "guide": {
+        "i. 资料质素": {
+          "title": "资料质素",
+          "text": "好的披露应有助于判断企业前景。完整说明风险、机遇和判断依据，既写表现改善的原因，也说明不利情况及估算限制。"
+        },
+        "ii. 可比性": {
+          "title": "可比性",
+          "text": "相同事项采用可比较的口径。披露定义、计量方法和范围，帮助使用者识别跨期间或企业间真正的差异。"
+        },
+        "iii. 报告实体": {
+          "title": "报告实体",
+          "text": "以相关财务报表的报告实体为起点。集团合并范围、温室气体核算边界和价值链覆盖范围各有用途，需要分别交代。"
+        },
+        "iv. 报告时间": {
+          "title": "报告时间",
+          "text": "说明本期起止日期，与年报涵盖期间对齐。价值链数据存在时间差时，核对适用条件，并识别期间内的重大变化。"
+        },
+        "v. 重要性": {
+          "title": "重要性",
+          "text": "判断气候风险和机遇是否可合理预期影响现金流、融资渠道或资本成本。结合金额和事项性质考虑遗漏、错报或模糊表达对使用者决策的影响。"
+        },
+        "vi. 价值链概念": {
+          "title": "价值链",
+          "text": "从原料供应、生产运输到产品使用和处置，找出业务依赖的资源及关系。优先关注风险集中的地点、供应商和客户。"
+        },
+        "vii. 披露位置": {
+          "title": "披露位置",
+          "text": "将相关内容放在便于连贯阅读的位置。引用其他报告时，明确具体文件与位置，让读者能一并取得理解披露所需的信息。"
+        },
+        "viii. 判断与计量不确定性": {
+          "title": "判断与计量不确定性",
+          "text": "区分选择哪些信息时的重大判断与金额估算的不确定性。解释关键输入、假设、可用数据和估算限制。"
+        },
+        "ix. 与法律法规的互动": {
+          "title": "与法律法规的关系",
+          "text": "核对适用法例和监管要求。法例要求的其他信息应清楚区分，避免淹没理解气候风险所需的重要信息。"
+        },
+        "x. 汇总及分解": {
+          "title": "汇总及分解",
+          "text": "特征相近的数据可以汇总。若合并会掩盖某一业务或地区的重大风险，应分开呈列。"
+        },
+        "xi. 可比信息": {
+          "title": "比较信息",
+          "text": "让本期数字有上期参照。若文字说明有助于理解变化，一并说明上期做法与本期差异。"
+        },
+        "xii. 估计及差错": {
+          "title": "估计变化与差错",
+          "text": "区分获得新信息后更新估计，与此前已有可靠资料却遗漏或误用。说明变化原因及对比较数字的影响。"
+        },
+        "xiii. 关联信息": {
+          "title": "关联信息",
+          "text": "把治理、战略、风险管理和指标相互联系，并说明与财务报表的关系。例如受洪水威胁的资产、拟投入的改造资金和预期影响应能相互核对。"
+        }
+      }
     },
     {
       "id": "hkex-cd-2",
@@ -481,7 +647,24 @@
         "区分影响无法单独识别、计量不确定性过高，以及预计影响量化所需技能或资源不足等条件。",
         "即使适用量化宽免，仍要说明影响性质以及可能涉及的财务报表项目。",
         "判断综合列报能否提供有用信息，避免将单项量化宽免扩大到全部财务影响。"
-      ]
+      ],
+      "guide": {
+        "合理资料宽免": {
+          "title": "合理资料宽免",
+          "text": "在指定条文适用的范围内，使用汇报日无需付出不必要成本或努力即可取得的一切合理且有依据的资料。不能忽略已知信息，采用估算时应说明假设和依据。"
+        },
+        "能力宽免": {
+          "title": "能力宽免",
+          "text": "气候情景分析的方法要与企业面对的风险、可用技能和资源相称。缺少量化能力时可从定性分析起步，并定期重估。涉及预期财务影响时，另核对第 25 段附注。"
+        },
+        "商业敏感宽免": {
+          "title": "商业敏感宽免与适用条款",
+          "text": "仅限气候机遇。信息尚未公开，披露可合理预期会严重损害企业获取相关经济利益，且无法用汇总等方式避免损害，三个条件须同时满足。逐项说明使用了宽免，并在每个汇报日重新评估。",
+          "captions": {
+            "0": "四类宽免的适用条款"
+          }
+        }
+      }
     },
     {
       "id": "hkex-cd-3",
@@ -500,7 +683,21 @@
         "列明负责监督的机构或个人，说明职责授权和所需技能。",
         "说明多久获取一次信息，以及重大决策中如何权衡气候事项。",
         "交代受委派的管理岗位、监督方法及内部控制如何衔接。"
-      ]
+      ],
+      "guide": {
+        "技能及胜任能力": {
+          "title": "技能及胜任能力",
+          "text": "指出谁监督气候事项，怎样判断现有知识与经验足以评估气候战略。若存在缺口，说明将如何弥补。"
+        },
+        "董事会的角色及职责": {
+          "title": "董事会的角色及职责",
+          "text": "将气候职责落实到授权文件。说明汇报频率、审核重大交易时的权衡，以及董事会怎样检视目标进度和相关薪酬安排。"
+        },
+        "管理层的角色及职责": {
+          "title": "管理层的角色及职责",
+          "text": "说明授权给哪些职位或委员会，如何监督其工作，怎样把气候信息的收集、审核和汇报纳入现有内部控制。"
+        }
+      }
     },
     {
       "id": "hkex-cd-4",
@@ -519,7 +716,17 @@
         "识别可能影响企业前景的气候事件及政策、技术或市场变化。",
         "分别列出物理风险、转型风险及有利的业务机会。",
         "按短、中、长期说明何时可能出现影响，交代时间定义。"
-      ]
+      ],
+      "guide": {
+        "气候相关风险和机遇": {
+          "title": "气候相关风险和机遇",
+          "text": "物理风险可来自台风等突发事件，也可来自海平面上升等长期变化。转型风险可来自政策、技术和客户偏好变化。另查找节能、低碳产品及进入新市场的机遇。"
+        },
+        "时间范围": {
+          "title": "时间范围",
+          "text": "对每项风险和机遇说明预计何时产生影响。解释短、中、长期的定义与资产寿命、预算周期和战略规划怎样衔接。"
+        }
+      }
     },
     {
       "id": "hkex-cd-5",
@@ -538,7 +745,21 @@
         "定位供应集中地区、关键原料和供应环节的风险。",
         "识别风险和机遇集中的地理区域、设施及资产类型。",
         "说明业务模式和价值链目前及未来可能出现的变化。"
-      ]
+      ],
+      "guide": {
+        "业务模式和价值链": {
+          "title": "业务模式和价值链",
+          "text": "按原料、运营、配送和客户使用等环节定位受影响的地点与资产，区分已经出现的变化和预计变化。"
+        },
+        "气候相关风险的影响": {
+          "title": "气候相关风险的影响",
+          "text": "示例分别从物理风险和转型风险出发，对照企业自身业务及供应商、客户受到的影响。"
+        },
+        "气候相关机遇的影响": {
+          "title": "气候相关机遇的影响",
+          "text": "识别资源效率、能源来源、产品或市场变化带来的机会，说明怎样改变成本结构、收入来源和合作关系。"
+        }
+      }
     },
     {
       "id": "hkex-cd-6",
@@ -557,7 +778,45 @@
         "交代采用的情景、主要假设、评估范围和开展分析的时间。",
         "说明不同情景对业务模式和战略的影响，以及主要不确定因素。",
         "考虑可调配的财力、资产转用或退出和适应性投资。"
-      ]
+      ],
+      "guide": {
+        "气候韧性": {
+          "title": "气候韧性",
+          "text": "韧性关注企业面对不同气候变化时还能否实施战略。通过情景分析找出最容易受到冲击的业务、应对空间和关键不确定性。"
+        },
+        "策略的气候韧性": {
+          "title": "战略的气候韧性",
+          "text": "结合资金来源、资产重新部署、改造计划和投资能力，评估在不同时间范围内可以怎样调整战略及业务模式。"
+        },
+        "(i) 风险范围及业务范畴": {
+          "title": "确定分析范围",
+          "text": "明确纳入哪些地区、业务、设施与时间范围，以及选择这些对象的原因。分析深度要与风险和可用资源相称。"
+        },
+        "选择用于分析的情景": {
+          "title": "选择分析情景",
+          "text": "比较不同升温路径和政策转型假设。说明情景来源、选取理由，以及是否覆盖物理风险、转型风险和与最新国际气候协议一致的情景。"
+        },
+        "确定用于情景分析的变量": {
+          "title": "选择分析变量",
+          "text": "把温度、降雨、能源价格、碳价等外部变量对应到实际经营活动。再判断哪些变化会传导到收入、成本或资产价值。"
+        },
+        "开始气候相关情景分析": {
+          "title": "分析示例 · 界定业务范围",
+          "text": "先列明纳入分析的资产和地区。下表为指引中的示例范围。"
+        },
+        "情景分析的输入资料及方法": {
+          "title": "分析示例 · 情景、假设与测算",
+          "text": "先定性比较不同情景下的影响方向，再根据可得资料量化。下列情景、金额和假设用于说明分析方式，不构成统一阈值。",
+          "captions": {
+            "0": "选择情景",
+            "1": "定性分析 · 物理风险",
+            "2": "定性分析 · 转型风险",
+            "3": "量化分析 · 物理风险",
+            "4": "量化分析 · 转型风险",
+            "5": "需要更新分析的情形"
+          }
+        }
+      }
     },
     {
       "id": "hkex-cd-7",
@@ -576,7 +835,27 @@
         "将报告期财务影响与未来可能出现的资产减值、负债变化区分。",
         "解释风险和机遇如何影响当期及预计经营表现。",
         "结合投资、处置和资金安排，说明未来现金流如何变化。"
-      ]
+      ],
+      "guide": {
+        "财务状况、财务表现及现金流量": {
+          "title": "财务影响的传导",
+          "text": "损坏的资产可能涉及减值，新增防护工程可能形成资本开支，业务中断可能减少收入。分别对应财务状况、业绩和现金流量。"
+        },
+        "当前财务影响": {
+          "title": "当前财务影响",
+          "text": "解释本期已产生的财务影响，以及哪些事项可能在下一财年令资产或负债的账面金额出现重大调整。",
+          "captions": {
+            "0": "指引示例"
+          }
+        },
+        "预期财务影响": {
+          "title": "预期财务影响",
+          "text": "说明短、中、长期投资和处置计划、资金来源以及预计的收入成本变化。量化时可列单一金额或区间，采用宽免时仍须说明原因和相关财务项目。",
+          "captions": {
+            "0": "指引示例"
+          }
+        }
+      }
     },
     {
       "id": "hkex-cd-8",
@@ -595,7 +874,20 @@
         "列明已作出或计划中的业务调整，以及为此投入的资源。",
         "说明直接和间接行动。已有气候转型计划时，交代主要假设和依赖因素。",
         "对照前次披露的计划，提供定性及量化的进展信息。"
-      ]
+      ],
+      "guide": {
+        "策略和决策": {
+          "title": "战略和决策",
+          "text": "按已实施及计划实施的行动，说明经营方式、资本投向、产品组合和供应商安排怎样改变，并报告上期计划的进度。",
+          "captions": {
+            "0": "指引示例"
+          }
+        },
+        "气候相关转型计划": {
+          "title": "气候转型计划",
+          "text": "如已制定计划，说明关键假设、依赖条件、里程碑和资源。把直接减排措施与需要客户、供应商或基础设施配合的措施分列。"
+        }
+      }
     },
     {
       "id": "hkex-cd-9",
@@ -614,7 +906,29 @@
         "说明数据来源、业务范围和气候情景分析的使用情况。",
         "说明如何评估风险性质、发生可能性、影响程度及相对于其他风险的优先次序。",
         "说明监控方式和流程变化，以及如何纳入整体风险管理。"
-      ]
+      ],
+      "guide": {
+        "风险识别": {
+          "title": "风险识别",
+          "text": "说明采用的气候数据、风险清单、覆盖范围和识别方法，以及情景分析怎样帮助发现风险与机遇。"
+        },
+        "风险优次排列": {
+          "title": "风险排序与应对",
+          "text": "评估影响大小、发生可能性以及持续时间，说明所用阈值和与其他风险比较的方法，再选择相应的应对措施。"
+        },
+        "风险整合": {
+          "title": "风险整合",
+          "text": "把重大气候风险纳入企业风险登记、监控和汇报程序。交代风险责任人、更新频率以及与上期相比的程序变化。"
+        },
+        "气候管治": {
+          "title": "气候管治与识别方法",
+          "text": "气候风险受位置、时间和业务活动影响。对照行业和价值链环节确定关注点，明确重大事项何时提交管理层或董事会。"
+        },
+        "工具及汇报": {
+          "title": "工具与汇报",
+          "text": "说明数据由谁维护、如何审阅和升级汇报。下表对应指引中的风险管理披露示例，可用来检查程序是否说清楚。"
+        }
+      }
     },
     {
       "id": "hkex-cd-10",
@@ -633,7 +947,71 @@
         "披露绝对排放量和计量依据。除监管机构或另一上市交易所另有要求外，采用《温室气体核算体系》企业标准。",
         "报告以地域为基准的排放，并提供理解该排放所需的合同文书信息。",
         "说明计入的价值链排放类别，并披露计量方法、输入、假设及其变动。"
-      ]
+      ],
+      "guide": {
+        "温室气体排放": {
+          "title": "温室气体排放",
+          "text": "按范围 1、2、3 分开核算，使用公吨二氧化碳当量表达绝对总排放。说明计量方法、输入资料、假设、选择理由及变动。范围 1、2 强制披露，范围 3 按适用的 D 部分责任处理。"
+        },
+        "温室气体核算体系": {
+          "title": "核算标准与流程",
+          "text": "采用《温室气体核算体系》企业标准（2004），除非管辖机关或另一上市交易所要求使用不同方法。核算要兼顾相关性、完整性、一致性、透明度及准确性。",
+          "flow": [
+            "设定核算边界",
+            "选择计算方法",
+            "收集活动数据",
+            "量化排放"
+          ]
+        },
+        "组织边界和计量方法": {
+          "title": "组织边界和计量方法",
+          "text": "按持股比例或控制权确定纳入的经营活动。控制权法又分财务控制和营运控制。说明采用该方法的原因，处理合营及联营业务时保持一致。"
+        },
+        "营运边界": {
+          "title": "营运边界",
+          "text": "先判断设施或车辆是否在组织边界内，再把自有或控制来源的直接排放、外购能源和其他价值链排放分到相应范围。下表用发行人 X 说明。"
+        },
+        "选择计算方法": {
+          "title": "选择计算方法",
+          "text": "按排放源选择直接计量或计算法。使用计算法时，将活动数据与适用的排放因子相乘，并核对单位、时间与地区。"
+        },
+        "数据收集": {
+          "title": "收集数据",
+          "text": "用燃料采购单、计量表和公用事业账单等追溯活动量。保留排放因子来源、版本和适用范围。"
+        },
+        "量化范围2温室气体排放": {
+          "title": "量化范围 2 排放",
+          "text": "采用地域基准报告外购电力、热力、蒸汽及制冷的相关排放。提供理解这些排放所需的合同工具信息。"
+        },
+        "对应价值链中的业务活动": {
+          "title": "识别价值链活动",
+          "text": "把供应商、运输、员工出行、产品使用、处置与投资等活动映射到上下游，排除已计入范围 1、2 的排放。"
+        },
+        "识别相关范围3温室气体排放": {
+          "title": "筛选范围 3 类别",
+          "text": "对照《温室气体核算体系》价值链标准的 15 个类别，结合排放规模、影响力、风险和行业特点判断相关性。说明纳入计量的类别。"
+        },
+        "收集范围3温室气体排放数据": {
+          "title": "范围 3 数据与融资排放",
+          "text": "选择计量方法、数据和假设时，使用无需付出不必要成本或努力即可取得的合理且有依据的资料。第 15 类涉及投资。对资产管理、商业银行和保险业务，港交所另鼓励披露融资排放的额外资料，见第 29 段附注 3。",
+          "captions": {
+            "0": "选择原始数据或二手数据",
+            "1": "判断数据质量",
+            "2": "供应商资料缺口",
+            "3": "保密和报告期差异",
+            "4": "活动数据与排放系数",
+            "5": "示例 6.1 · 制造业公司先识别相关类别，列明数据收集计划和时间表"
+          }
+        },
+        "取得的进展": {
+          "title": "范围 3 示例 · 金融服务",
+          "text": "示例 6.2 说明怎样先量化选定的范围 3 类别，交代筛选依据、尚缺的数据及扩大覆盖的计划。"
+        },
+        "我们的方法": {
+          "title": "范围 3 示例 · 房地产",
+          "text": "示例 6.3 说明怎样检查所有类别的适用性，列出排放来源、计量方法、采用的因子和选择依据。"
+        }
+      }
     },
     {
       "id": "hkex-cd-11",
@@ -652,7 +1030,27 @@
         "三类分别列明涉及的资产或业务活动的金额及百分比。",
         "报告用于应对气候风险和机遇的资本开支、融资或投资金额。",
         "说明是否使用内部碳价及如何使用、气候因素是否及如何影响薪酬。未使用时也应交代。"
-      ]
+      ],
+      "guide": {
+        "跨行业指标": {
+          "title": "跨行业指标",
+          "text": "分别报告易受物理风险和转型风险影响、与气候机遇相关的资产或业务活动的金额及占比。资本开支、融资和投资另列金额。薪酬政策也要交代有无及如何纳入气候因素。",
+          "captions": {
+            "0": "指引示例"
+          }
+        },
+        "内部碳定价商业决策应用": {
+          "title": "内部碳价怎样用于决策",
+          "text": "说明在哪些决策中应用碳价、每公吨排放的价格和定价依据。未使用时，在适用条款下作出相应否定声明。",
+          "captions": {
+            "0": "指引示例"
+          }
+        },
+        "内部碳定价监测和评估": {
+          "title": "监测和评估内部碳价",
+          "text": "比较不同价格假设对项目收益和投资排序的影响。定期复核内部价格是否仍能反映外部政策与企业减排成本。"
+        }
+      }
     },
     {
       "id": "hkex-cd-12",
@@ -671,7 +1069,24 @@
         "说明指标、适用范围、基准期、目标期限和阶段性里程碑。",
         "交代目标是否经第三方验证、如何检讨、进度怎样以及修订原因。",
         "净排放目标还须列示总量目标。计划使用碳信用时，交代依赖程度、类型及认证等信息。"
-      ]
+      ],
+      "guide": {
+        "行业指标": {
+          "title": "行业指标的适用性",
+          "text": "第 36 段鼓励披露行业指标。第 41 段另要求编备第 21 至 26 段、第 37 至 38 段内容时，参考跨行业和行业指标，并考虑其适用性。"
+        },
+        "设定气候相关目标": {
+          "title": "设定与跟踪气候目标",
+          "text": "交代自定和法规要求的目标、基准期、覆盖范围、期限、阶段目标及进展。净排放目标还需另列总排放目标，说明依赖碳信用的程度、种类和验证方式。",
+          "captions": {
+            "0": "目标示例",
+            "1": "指引示例 · 排放目标",
+            "2": "目标设定",
+            "3": "实际进展",
+            "4": "条款对照"
+          }
+        }
+      }
     }
   ],
   "sources": [
@@ -729,5 +1144,305 @@
       ],
       "港交所"
     ]
-  ]
+  ],
+  "steps": [
+    {
+      "title": "组建工作组",
+      "head": "董事会监督什么，工作组执行什么？",
+      "page": 8,
+      "ref": "10、13",
+      "work": [
+        [
+          "董事会定方向",
+          "评估业务面临的 ESG 风险与机遇，决定优先事项、策略和目标。董事会对策略及汇报承担全部责任。"
+        ],
+        [
+          "跨部门分工",
+          "可由业务、财务、人力资源等部门组成工作组。明确授权、预算和汇报安排，分配议题评估、数据收集与复核工作。"
+        ],
+        [
+          "监督与审批",
+          "董事会检视风险管理和内部监控是否有效，定期核对目标进度，审批报告披露资料。"
+        ]
+      ],
+      "report": "董事会声明应说明监督方式、管理重要议题的方针，以及如何对照业务目标检讨进度。",
+      "en": "Step 1 Board and ESG working group"
+    },
+    {
+      "title": "了解守则",
+      "head": "哪些事项必须报告，哪些需要解释？",
+      "page": 9,
+      "ref": "2–3、9、16–17",
+      "work": [
+        [
+          "划分责任",
+          "B 部分为强制披露，C 部分为“不遵守就解释”。D 部分要按财政年度、上市板块和指数成分股情况判断气候披露责任。"
+        ],
+        [
+          "检查资料缺口",
+          "逐项查明是否已有政策、由谁监督、指标需要哪些数据。对照现有记录，确定缺失数据从哪里取得，谁来复核。"
+        ],
+        [
+          "确定验证安排",
+          "可选择独立验证。考虑验证机构的独立性与专业能力，约定核查的指标、边界及验证水平。"
+        ]
+      ],
+      "report": "未按“不遵守就解释”条文汇报时，要给出经审慎考虑的理由。取得独立验证时交代水平、范围和过程。",
+      "en": "Step 2 Understanding the requirements of the Guide"
+    },
+    {
+      "title": "界定范围",
+      "head": "哪些公司、设施和业务计入报告？",
+      "page": 11,
+      "ref": "15",
+      "work": [
+        [
+          "列出候选范围",
+          "可从年报涵盖的实体和业务出发，梳理子公司、经营场所及其主要活动。"
+        ],
+        [
+          "确定筛选依据",
+          "可按收入贡献或风险水平筛选。例如收入占比不高、污染风险突出的业务，也可能需要纳入。"
+        ],
+        [
+          "核对指标边界",
+          "不同层面或指标可有不同覆盖范围。分别交代纳入哪些业务，并核对与上期的差异。气候披露还须考虑 D 部分的报告实体要求。"
+        ]
+      ],
+      "report": "解释报告范围及选择实体或业务的过程。发生收购、出售或其他范围变化时，说明差异和原因。",
+      "en": "Step 3 Reporting boundary"
+    },
+    {
+      "title": "评估重要性",
+      "head": "哪些议题会影响业务和持份者？",
+      "page": 11,
+      "ref": "11、14",
+      "work": [
+        [
+          "从业务找议题",
+          "对照运营地区、战略、法规及风险记录，识别经营活动带来的影响，以及可能影响业务的 ESG 事项。"
+        ],
+        [
+          "了解持份者关切",
+          "识别受影响或能影响企业的群体。可通过访谈、问卷等了解他们看重哪些事项及原因，并与内部判断对照。"
+        ],
+        [
+          "排序与确认",
+          "可用矩阵呈现两方关注程度，提交董事会判断。气候事项还需考虑对短、中、长期现金流、融资渠道或资本成本的影响。"
+        ]
+      ],
+      "report": "披露识别过程和筛选标准。若开展持份者参与，说明主要持份者、参与过程和结果。矩阵是可选的表达方式。",
+      "en": "Step 4 Materiality assessment"
+    },
+    {
+      "title": "设定目标",
+      "head": "目标如何衡量，怎样持续跟踪？",
+      "page": 16,
+      "ref": "11、13、37–40",
+      "work": [
+        [
+          "选定方向",
+          "从重要影响出发。C 部分涉及排放、减废、能源使用效益和用水效益。目标可以是数值，也可以是方向性的前瞻陈述。"
+        ],
+        [
+          "明确衡量方法",
+          "把目标对应到具体业务和行动。量化目标应说明基准期、范围、指标单位和期限，区分总量与单位产出强度。"
+        ],
+        [
+          "跟踪偏差",
+          "按相同口径对比基准值、阶段目标与实际值。由董事会检视进度，说明目标与业务的关系及调整原因。"
+        ]
+      ],
+      "report": "交代目标及为达标采取的步骤。涉及气候目标时，另按适用的 D 部分要求说明设定方法、跟踪表现和排放目标细节。",
+      "en": "Step 5 Target setting"
+    },
+    {
+      "title": "撰写报告",
+      "head": "如何把政策、行动和实际表现写在一起？",
+      "page": 18,
+      "ref": "3–4、9、13–15",
+      "work": [
+        [
+          "交代报告基础",
+          "写明董事会如何监督，哪些实体和业务纳入，以及重要性、量化和一致性原则怎样应用。兼顾正负面表现。"
+        ],
+        [
+          "逐项呈现结果",
+          "把政策、执行措施、关键指标与目标进度对应起来。说明计算方法和转换因素来源，解释影响同比的变化。按条款核对未披露事项的理由。"
+        ],
+        [
+          "核准与刊发",
+          "核实数据、文字及独立验证范围，提交董事会审批。报告期与年报一致，可纳入年报或单独编制，单独报告与年报同时刊发。"
+        ]
+      ],
+      "report": "年报内的 ESG 内容与独立 ESG 报告都要在港交所及发行人网站登载。",
+      "en": "Step 6 Writing the ESG report"
+    }
+  ],
+  "gasRows": [
+    [
+      "煤气",
+      "氮氧化物、硫氧化物分别计算",
+      "消耗单位数 × 48 兆焦耳 × 相应系数 ÷ 1,000,000（千克）"
+    ],
+    [
+      "石油气",
+      "氮氧化物、硫氧化物分别计算",
+      "消耗单位数 × 46 兆焦耳 × 相应系数 ÷ 1,000,000（千克）"
+    ]
+  ],
+  "codeParts": [
+    {
+      "code": "A",
+      "label": "引言",
+      "title": "谁负责报告，按什么原则编备？",
+      "ref": "第 1 至 12 段",
+      "rows": [
+        [
+          "责任与刊发",
+          "董事会对 ESG 策略及汇报负总责。ESG 报告每年刊发，涵盖与年报相同的期间。可纳入年报或与年报同时单独刊发，均须登载于交易所及公司网站。",
+          "4、10",
+          "The board has overall responsibility for an issuer’s ESG strategy and reporting.\n\n(1) An issuer must publish its ESG report on an annual basis and regarding the same period covered in its annual report. An ESG report may be presented as information in the issuer’s annual report or in a separate report. Regardless of the format adopted, the ESG report must be published on the Exchange’s website and the issuer’s website.\n(d) The issuer shall publish the ESG report at the same time as the publication of the annual report."
+        ],
+        [
+          "四项汇报原则",
+          "按重要性选定议题，用可量化的数据说明表现，平衡呈现进展和不足，保持统计方法一致，方便跨年比较。",
+          "11",
+          "The following Reporting Principles underpin the preparation of an ESG report, informing the content of the report and how information is presented. An issuer should follow these Reporting Principles in the preparation of an ESG report:\n(1) Materiality: The threshold at which ESG issues determined by the board are sufficiently important to investors and other stakeholders that they should be reported.\n(2) Quantitative: KPIs in respect of historical data need to be measurable.\n(3) Balance: The ESG report should provide an unbiased picture of the issuer’s performance. The report should avoid selections, omissions, or presentation formats that may inappropriately influence a decision or judgment by the report reader. (4) Consistency: The issuer should use consistent methodologies to allow for meaningful comparisons of ESG data over time.",
+          "hkex-1-2"
+        ],
+        [
+          "国际准则与验证",
+          "同时符合 IFRS S1 和 S2 的 ESG 报告视为符合 D 部分。发行人可自愿寻求独立验证，取得验证后应说明验证水平、范围和过程。",
+          "8 至 9",
+          "This Code is not comprehensive and the issuer may refer to existing international ESG reporting guidance for its relevant industry or sector. The issuer may adopt international ESG reporting guidance, including the IFRS Sustainability Disclosure Standards, so long as it includes comparable disclosures to those required under this Code. ESG reports prepared in compliance with the IFRS S1 General Requirements for Disclosure of Sustainability-related Financial Information and IFRS S2 Climate-related Disclosures are considered to have complied with Part D of this Code. 9. The issuer may seek independent assurance to strengthen the credibility of the ESG information disclosed. Where independent assurance is obtained, the issuer should describe the level, scope and processes adopted for the assurance given clearly in the ESG report."
+        ],
+        [
+          "董事报告",
+          "业务审视须涵盖环境及气候政策与表现、重大法规遵守情况，以及与雇员、顾客、供应商等的关键关系。",
+          "12",
+          "Pursuant to paragraph 28(2)(d) of Appendix D2 of the Main Board Listing Rules, an issuer’s directors’ report for a financial year must contain a business review in accordance with Schedule 5 to the Companies Ordinance. The business review must include, to the extent necessary for an understanding of the development, performance or position of the issuer’s business: (i) a discussion of the issuer’s environmental (including climate-related) policies and performance; (ii) a discussion of the issuer’s compliance with the relevant laws and regulations that have a significant impact on the issuer; and (iii) an account of the issuer’s key relationships with its employees, customers and suppliers and others that have a significant impact on the issuer and on which the issuer’s success depends."
+        ]
+      ]
+    },
+    {
+      "code": "B",
+      "label": "强制披露规定",
+      "title": "所有发行人须在报告中说明什么？",
+      "ref": "第 13 至 15 段",
+      "rows": [
+        [
+          "董事会声明",
+          "说明董事会如何监督 ESG 事宜，如何评估、排序和管理重要议题及业务风险，以及如何检视目标进度和目标与业务的关系。",
+          "13",
+          "A statement from the board containing the following elements: (i) a disclosure of the board’s oversight of ESG issues; (ii) the board’s ESG management approach and strategy, including the process used to evaluate, prioritise and manage material ESG-related issues (including risks to the issuer’s businesses); and (iii) how the board reviews progress made against ESG-related goals and targets with an explanation of how they relate to the issuer’s businesses.",
+          "hkex-1-3"
+        ],
+        [
+          "重要性",
+          "说明识别和筛选重要因素的流程与准则。如已开展持份者参与，还要说明主要参与方、参与过程和结果。",
+          "14",
+          "Materiality: The ESG report should disclose: (i) the process to identify and the criteria for the selection of material ESG factors; (ii) if a stakeholder engagement is conducted, a description of significant stakeholders identified, and the process and results of the issuer’s stakeholder engagement.",
+          "hkex-2-2"
+        ],
+        [
+          "量化与一致性",
+          "交代排放量和能源消耗采用的标准、方法、假设、计算工具及转换因素来源。说明统计方法、指标的变更和其他影响可比性的因素。",
+          "14",
+          "Quantitative: Information on the standards, methodologies, assumptions and/or calculation tools used, and source of conversion factors used, for the reporting of emissions/energy consumption (where applicable) should be disclosed. Consistency: The issuer should disclose in the ESG report any changes to the methods or KPIs used, or any other relevant factors affecting a meaningful comparison."
+        ],
+        [
+          "汇报范围",
+          "说明报告涵盖哪些实体或业务、如何选定。范围有变时，说明与上期的差异和变更原因。",
+          "15",
+          "A narrative explaining the reporting boundaries of the ESG report and describing the process used to identify which entities or operations are included in the ESG report. If there is a change in the scope, the issuer should explain the difference and reason for the change."
+        ]
+      ]
+    },
+    {
+      "code": "C",
+      "label": "不遵守就解释",
+      "intro": "每个层面分别列出一般披露和关键绩效指标。未披露的条文须在 ESG 报告中说明经审慎考虑的理由。",
+      "ref": "第 3、6 段",
+      "quote": "Each Subject Area has various aspects (“Aspects”). Each Aspect sets out general disclosures (“General Disclosures”) and key performance indicators (“KPIs”) for issuers to report on in order to demonstrate how they have performed.\n\nAn issuer must report on the “comply or explain” provisions of this Code. If the issuer does not report on one or more of these provisions, it must provide considered reasons in its ESG report.",
+      "change": "自 2025 年起，温室气体排放与气候变化转入 D 部分。原 A1.2、A4 及 A4.1 已撤销。"
+    },
+    {
+      "code": "D",
+      "label": "气候相关披露",
+      "title": "如何披露气候风险与机遇？",
+      "ref": "第 16 至 41 段",
+      "rows": [
+        [
+          "管治",
+          "指出谁负责监督气候事宜、如何取得信息、多久听取汇报，以及管理层如何履行职责。",
+          "2(3)、19",
+          "(a) Governance – the governance process, controls and procedures an issuer uses to monitor, manage and oversee climate-related risks and opportunities;\n(a) the governance body(s) (which can include a board, committee or equivalent body charged with governance) or individual(s) responsible for oversight of climate-related risks and opportunities.\n(ii) how and how often the body(s) or individual(s) is informed about climate-related risks and opportunities;\n(b) management’s role in the governance processes, controls and procedures used to monitor, manage and oversee climate-related risks and opportunities",
+          "hkex-cd-3"
+        ],
+        [
+          "策略",
+          "识别短、中、长期风险与机遇，说明对业务模式、价值链、决策及财务的影响，并通过情景分析评估气候韧性。",
+          "2(3)、20 至 26",
+          "(b) Strategy – an issuer’s strategy for managing climate-related risks and opportunities;\nAn issuer shall disclose information that enables an understanding of the current and anticipated effects of climate-related risks and opportunities on the issuer’s business model and value chain.\nAn issuer shall disclose information that enables an understanding of the resilience of the issuer’s strategy and business model to climate-related changes, developments and uncertainties, taking into consideration the issuer’s identified climate-related risks and opportunities. An issuer shall use climate-related scenario analysis to assess its climate resilience using an approach that is commensurate with an issuer’s circumstances.",
+          "hkex-cd-4"
+        ],
+        [
+          "风险管理",
+          "说明如何识别、评估、排序和持续监察气候风险与机遇，以及这些流程如何纳入整体风险管理。",
+          "2(3)、27",
+          "(c) Risk management – the process an issuer uses to identify, assess, prioritise and monitor climate-related risks and opportunities; and\n(c) the extent to which, and how, the processes for identifying, assessing, prioritising and monitoring climate-related risks and opportunities are integrated into and inform the issuer’s overall risk management process.",
+          "hkex-cd-9"
+        ],
+        [
+          "指标及目标",
+          "报告温室气体排放、风险敞口、机遇、资本投放、内部碳价及薪酬安排等，并说明气候目标、进度与检讨方式。",
+          "2(3)、28 至 41",
+          "(d) Metrics and targets – the metrics and targets an issuer uses to understand its performance in relation to climate-related risks and opportunities, including progress towards any climate-related targets it has set, and any targets it is required to meet by law or regulation.\nAn issuer shall disclose its absolute gross greenhouse gas emissions generated during the reporting period, expressed as metric tons of CO2 equivalent, classified as: (a) Scope 1 greenhouse gas emissions; (b) Scope 2 greenhouse gas emissions; and (c) Scope 3 greenhouse gas emissions.",
+          "hkex-cd-10"
+        ]
+      ]
+    }
+  ],
+  "climateDuties": {
+    "common": [
+      "范围 1 和\n范围 2 排放",
+      "强制披露",
+      "17(1)",
+      "(1) An issuer must disclose its Scope 1 greenhouse gas emissions and Scope 2 greenhouse gas emissions pursuant to paragraphs 28(a), 28(b) and 29 on a mandatory basis."
+    ],
+    "others": "D 部分其余要求（含范围 3 排放）",
+    "issuers": [
+      [
+        "主板 · \n大型股",
+        "不遵守就解释",
+        "强制披露",
+        "主板附录 C2 · 第 17(2) 段",
+        "(2) An issuer that is a constituent of the Hang Seng Composite LargeCap Index (HSCLI) must report on the provisions set out in this part on a mandatory basis in respect of financial years commencing on or after 1 January 2026. Note: This paragraph 17(2) applies to an issuer that is a HSCLI constituent throughout the year immediately prior to the reporting year. Once an issuer becomes subject to mandatory disclosure of Part D of this Code, it must continue to be subject to mandatory disclosure of Part D of this Code even if it subsequently ceases to be a HSCLI constituent."
+      ],
+      [
+        "主板 · \n其他发行人",
+        "不遵守就解释",
+        "不遵守就解释",
+        "主板附录 C2 · 第 16 段",
+        "(1) Subject to paragraph 17, an issuer must report on the climate-related disclosures set out in this part in the ESG report on a “comply or explain” basis. An issuer who has yet to disclose information required under any of the provisions must provide considered reasons for non-disclosure."
+      ],
+      [
+        "GEM",
+        "鼓励披露",
+        "鼓励披露",
+        "GEM 附录 C2 · 第 16 段",
+        "Subject to paragraph 17, an issuer is encouraged to report on the climate-related disclosures set out in this part in the ESG report on a voluntary basis."
+      ]
+    ],
+    "industry": [
+      "行业指标",
+      "鼓励披露",
+      "36",
+      "An issuer is encouraged to disclose industry-based metrics that are associated with one or more particular business models, activities or other common features that characterise participation in an industry."
+    ],
+    "condition": "主板发行人在汇报年度的前一整年均为恒生综合大型股指数（HSCLI）成分股，即归入表中的大型股。一旦适用，日后退出指数仍须遵守。",
+    "reference": "编制第 21 至 26 段及第 37 至 38 段披露时，须参考跨行业指标和行业指标，并考虑其适用性。",
+    "quote": "In preparing disclosures to meet the requirements in paragraphs 21 to 26 and 37 to 38, an issuer shall refer to and consider the applicability of cross-industry metrics (see paragraphs 28 to 35) and (ii) industry-based metrics (see paragraph 36)."
+  }
 }

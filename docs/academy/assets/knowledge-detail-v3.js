@@ -10,6 +10,8 @@ function quoteMark(quote,esc,label){
  if(!quote)return '';
  const data=typeof quote==='string'?{text:quote}:quote;
  if(!data||!data.text)return '';
+ const direct=window.AcademyReading?.detail(data,label);
+ if(direct)return direct;
  const id='q'+(quoteStore.size+1);
  quoteStore.set(id,data);
  const hasRelated=Boolean(data.related&&data.related.text);
@@ -225,7 +227,7 @@ function guideVisual(value,esc,availableAssets=[],digest={}){
  }).join('');
  return `<div class="kd-gt">${lead.length?`<div class="kd-gt-lead">${renderItems(lead)}</div>`:''}${body}</div>`;
 }
-function practicalBlock(block,key,esc,renderBlock){let body='';if(block.type==='process_flow')body=processFlow(block,esc);else if(block.type==='four_pillars')body=pillarGrid(block,esc);else if(block.type==='card_grid')body=cardGrid(block,esc);else if(block.type==='external')body=externalGrid(block,esc);else if(block.type==='guidance')body=structuredGuidance(block.content_cn||block.content||'',esc);else{const next={...block,content_cn:block.content_cn||block.content||''};delete next.content;body=renderBlock(next,key);}body+=refs(block,esc);const role=String(block.presentation||'').replace(/[^a-z0-9_-]/gi,'');if(!role)return body;return `<section class="kd-visual-block is-${esc(role)}">${block.heading?`<h4>${esc(block.heading)}</h4>`:''}${body}</section>`;}
+function practicalBlock(block,key,esc,renderBlock){let body='';if(block.type==='process_flow')body=processFlow(block,esc);else if(block.type==='four_pillars')body=pillarGrid(block,esc);else if(block.type==='card_grid')body=cardGrid(block,esc);else if(block.type==='external')body=externalGrid(block,esc);else if(block.type==='guidance')body=structuredGuidance(block.content_cn||block.content||'',esc);else{const next={...block,content_cn:block.content_cn||block.content||''};delete next.content;body=renderBlock(next,key);}body+=refs(block,esc);const role=String(block.presentation||'').replace(/[^a-z0-9_-]/gi,'');if(!role)return body;const cite=block.quote?'':window.AcademyReading?.hkex(block.source)||'';return `<section class="kd-visual-block is-${esc(role)}">${block.heading?`<h4>${esc(block.heading)}${cite}</h4>`:''}${body}</section>`;}
 function provenanceMeta(layer,blocks){
  if(layer==='original')return{key:'official',label:'官方原文'};
  if(layer==='guide')return{key:'guide',label:'官方指南'};

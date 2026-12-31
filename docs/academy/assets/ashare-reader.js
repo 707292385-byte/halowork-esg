@@ -72,7 +72,7 @@ export async function renderReader({ page, params, href }) {
     method: 'guide',
     governance: 'guide/0/07-15',
   };
-  for (const link of document.querySelectorAll('link[rel="stylesheet"]'))
+  for (const link of document.querySelectorAll('link[rel="stylesheet"]:not([data-reader])'))
     if (link !== style) link.disabled = true;
   style.media = 'all';
   document.title = 'A 股可持续发展报告指引与编制指南 · Halo ESG 社区';
@@ -454,7 +454,7 @@ export async function renderReader({ page, params, href }) {
       '可持续发展报告指引 · 第 ' + mapped + ' 条',
       `<div class="tools">${tabs}${en ? '<button class="switchEn" aria-pressed="false">英文原文</button>' : ''}</div>
  <div class="original" tabindex="0">${esc(val)}</div>${en ? '<div class="english" lang="en">' + esc(en).replace(/\n{3,}/g, '\n\n') + '</div>' : ''}
- <div class="refer">${official(codes.indexOf(code), abbr[codes.indexOf(code)] + '指引原件')}</div>`,
+ <div class="refer">${official(codes.indexOf(code), abbr[codes.indexOf(code)] + '指引原件')} ${AcademyReading.law(code, mapped)}</div>`,
     );
   }
   const trim = (s) => s.replace(/\s+/g, '').toLowerCase();
